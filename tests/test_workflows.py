@@ -25,8 +25,21 @@ for first_character in "OoYyNn":
     ]
 
 WORKFLOWS = Path(".github/workflows")
+CHECKOUT_TIMEOUT_MINUTES = 10
 SCRIPTS = Path(".github/scripts")
 PINNED_ACTION = re.compile(r"^[^@\s]+@[0-9a-f]{40}$")
+PINNED_USES_LINE = re.compile(
+    r"^\s*(?:- )?uses: (?P<action>[^@\s]+)@[0-9a-f]{40} # v(?P<major>\d+)\.\d+\.\d+$"
+)
+# First major release of each action whose action.yml runs on node24.
+NODE24_MAJOR = {
+    "actions/cache": 5,
+    "actions/checkout": 5,
+    "actions/setup-python": 6,
+    "actions/upload-artifact": 6,
+    "actions/download-artifact": 7,
+    "peter-evans/create-pull-request": 8,
+}
 DIRTY_PATHS = (
     "papers",
     "papers.csv",
@@ -62,6 +75,15 @@ def test_actions_are_sha_pinned_and_jobs_and_steps_have_timeouts() -> None:
                 assert isinstance(step.get("timeout-minutes"), int)
                 if "uses" in step:
                     assert PINNED_ACTION.fullmatch(step["uses"])
+                # A full-history clone of a large corpus can take minutes.
+                if step.get("uses", "").startswith("actions/checkout@"):
+                    assert step["timeout-minutes"] == CHECKOUT_TIMEOUT_MINUTES
+                    assert job["timeout-minutes"] > CHECKOUT_TIMEOUT_MINUTES
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if "uses:" in line:
+                match = PINNED_USES_LINE.fullmatch(line)
+                assert match, line
+                assert int(match["major"]) >= NODE24_MAJOR[match["action"]], line
 
 
 def test_ci_triggers_and_permissions_are_read_only() -> None:
@@ -77,17 +99,104 @@ def test_all_python_workflows_use_locked_dependencies() -> None:
     for name in ("ci.yml", "nightly.yml", "format-corpus.yml"):
         text = (WORKFLOWS / name).read_text(encoding="utf-8")
         assert "uv==" in text
-        assert "uv sync --locked" in text
+        assert "uv sync --locked" in text or "setup-conversion.sh" in text
+        assert "uv tool install" not in text
+        assert "uv pip install" not in text
 
 
-def test_nightly_provisions_pinned_conversion_and_formatting_tools() -> None:
-    text = (WORKFLOWS / "nightly.yml").read_text(encoding="utf-8")
-    assert "marker-pdf==1.10.1" in text
-    assert "pypandoc-binary==1.15" in text
-    assert "prettier@3.6.2" in text
-    assert "pypandoc.get_pandoc_path()" in text
-    assert '"$HOME/.local/bin" >> "$GITHUB_PATH"' in text
-    assert text.index("marker-pdf==1.10.1") < text.index("nightly.sh")
+def test_conversion_environment_comes_from_the_lock() -> None:
+    # docling and pandoc are locked dependencies: an install that resolves
+    # anything at run time can break overnight when a dependency releases.
+    script = (SCRIPTS / "setup-conversion.sh").read_text(encoding="utf-8")
+    assert 'uv sync --locked --extra convert "$@"' in script
+    assert "uv tool install" not in script
+    assert "uv pip install" not in script
+    assert "uv run docling-tools models download layout tableformer rapidocr" in script
+    assert "DOCLING_ARTIFACTS_PATH=" in script
+    assert "prettier@3.6.2" in script
+    assert "pypandoc.get_pandoc_path()" in script
+    assert '"$HOME/.local/bin" >> "$GITHUB_PATH"' in script
+    assert (SCRIPTS / "setup-conversion.sh").stat().st_mode & stat.S_IXUSR
+
+
+@pytest.mark.parametrize(
+    ("cached", "failures", "exit_code", "downloads"),
+    [
+        ("false", 0, 0, 1),
+        ("false", 3, 0, 4),
+        ("false", 99, 7, 4),
+        ("true", 99, 0, 0),
+    ],
+    ids=["first-try", "recovers", "gives-up", "cache-hit"],
+)
+def test_conversion_setup_retries_the_model_download(
+    tmp_path: Path, cached: str, failures: int, exit_code: int, downloads: int
+) -> None:
+    bin_dir = tmp_path / "bin"
+    bin_dir.mkdir()
+    calls = tmp_path / "downloads"
+    calls.touch()
+    executables = {
+        "uv": (
+            'if [ "$2" = docling-tools ]; then\n'
+            f'  echo x >> "{calls}"\n'
+            f'  [ "$(wc -l < "{calls}")" -gt {failures} ] || exit 7\n'
+            "fi\n"
+            'if [ "$2" = python ]; then echo /bin/true; fi\n'
+        ),
+        "npm": "",
+        "sleep": "",
+    }
+    for name, body in executables.items():
+        path = bin_dir / name
+        path.write_text(f"#!/bin/sh\n{body}", encoding="utf-8")
+        path.chmod(0o755)
+    environment = {
+        "PATH": f"{bin_dir}:/usr/bin:/bin",
+        "HOME": str(tmp_path),
+        "GITHUB_ENV": str(tmp_path / "github_env"),
+        "GITHUB_PATH": str(tmp_path / "github_path"),
+        "DOCLING_MODELS_CACHED": cached,
+    }
+
+    result = subprocess.run(
+        ["bash", str((SCRIPTS / "setup-conversion.sh").resolve())],
+        cwd=tmp_path,
+        env=environment,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+
+    assert result.returncode == exit_code, result.stderr
+    assert len(calls.read_text(encoding="utf-8").splitlines()) == downloads
+
+
+def test_ci_proves_the_nightly_conversion_environment() -> None:
+    # The nightly and CI build the environment with the same script, and CI
+    # then converts real fixtures with it.
+    nightly = workflow("nightly.yml")["jobs"]["update"]["steps"]
+    conversion = workflow("ci.yml")["jobs"]["conversion"]["steps"]
+    setup = ".github/scripts/setup-conversion.sh"
+    nightly_runs = [step.get("run", "") for step in nightly]
+    assert setup in nightly_runs
+    assert nightly_runs.index(setup) < nightly_runs.index(".github/scripts/nightly.sh")
+    assert [step.get("run", "") for step in conversion][-2:] == [
+        f"{setup} --extra dev",
+        "uv run pytest -m conversion",
+    ]
+    # Both restore docling's models from the cache and tell the script whether
+    # it hit, so a hit makes no request to Hugging Face.
+    for steps in (nightly, conversion):
+        names = [step["name"] for step in steps]
+        restore = steps[names.index("Restore docling models")]
+        setup_step = steps[names.index("Set up the conversion environment")]
+        assert names.index(restore["name"]) < names.index(setup_step["name"])
+        assert restore["uses"].startswith("actions/cache@")
+        assert restore["with"]["path"] == "~/.cache/docling/models"
+        assert setup_step["env"] == {
+            "DOCLING_MODELS_CACHED": "${{ steps.docling-models.outputs.cache-hit }}"
+        }
 
 
 def test_nightly_has_non_overlapping_mutation_concurrency() -> None:
@@ -129,6 +238,8 @@ def test_alphaxiv_sync_is_read_only_and_configured() -> None:
     }
     assert data["permissions"] == {"contents": "read"}
     assert data["jobs"]["sync"]["if"] == "vars.ALPHAXIV_COLLECTION != ''"
+    # Dropped papers are found in the inventory's history.
+    assert data["jobs"]["sync"]["steps"][0]["with"]["fetch-depth"] == 0
 
     sync_step = data["jobs"]["sync"]["steps"][-1]
     assert sync_step["run"] == "uv run python -m papers_pipeline.alphaxiv_sync"
@@ -219,6 +330,8 @@ def _nightly_scenario(
     *,
     dirty_path: str | None,
     concurrent_push: bool = False,
+    conflicting_push: bool = False,
+    rejected_pushes: int = 0,
 ) -> tuple[int, int]:
     origin = tmp_path / "origin.git"
     work = tmp_path / "work"
@@ -235,8 +348,33 @@ def _nightly_scenario(
     _git(work, "commit", "-q", "-m", "initial")
     _git(work, "remote", "add", "origin", str(origin))
     _git(work, "push", "-q", "-u", "origin", "main")
+    # Reject the next pushes the way a brief GitHub outage does.
+    hook = origin / "hooks" / "pre-receive"
+    hook.write_text(
+        "#!/usr/bin/env bash\n"
+        # Builtins only: the script under test runs with a minimal PATH.
+        "count=0\n"
+        f'if [[ -f "{origin}/attempts" ]]; then read -r count < "{origin}/attempts"; fi\n'
+        f'echo "$((count + 1))" > "{origin}/attempts"\n'
+        f'if ((count < {rejected_pushes})); then echo "Internal Server Error" >&2; exit 1; fi\n',
+        encoding="utf-8",
+    )
+    hook.chmod(hook.stat().st_mode | stat.S_IXUSR)
 
     concurrent_command = ""
+    sleep_command = ""
+    if conflicting_push:
+        other = tmp_path / "other"
+        _git(tmp_path, "clone", "-q", "-b", "main", str(origin), str(other))
+        _git(other, "config", "user.name", "Other")
+        _git(other, "config", "user.email", "other@example.test")
+        concurrent_command = (
+            f'printf "conflict\\n" >> "{other}/papers.csv"\n'
+            f'git -C "{other}" commit -q -am "conflicting merge"\n'
+            f'git -C "{other}" push -q origin main\n'
+        )
+        # The conflicting commit is reverted upstream before the next attempt.
+        sleep_command = f'git -C "{other}" push -q --force origin HEAD~1:main\n'
     if concurrent_push:
         other = tmp_path / "other"
         _git(tmp_path, "clone", "-q", "-b", "main", str(origin), str(other))
@@ -272,6 +410,10 @@ def _nightly_scenario(
         encoding="utf-8",
     )
     uv.chmod(uv.stat().st_mode | stat.S_IXUSR)
+    # Retries wait between attempts; the test does not need to.
+    sleep = fake_bin / "sleep"
+    sleep.write_text(f"#!/usr/bin/env bash\n{sleep_command}", encoding="utf-8")
+    sleep.chmod(sleep.stat().st_mode | stat.S_IXUSR)
     script = SCRIPTS / "nightly.sh"
     git_executable = shutil.which("git")
     bash_executable = shutil.which("bash")
@@ -319,6 +461,39 @@ def test_nightly_pushes_consistent_commits_with_clean_or_ignored_cache(
     assert remote_count == 2
 
 
+@pytest.mark.parametrize(
+    ("rejected_pushes", "expected_commits"),
+    [
+        (2, 2),  # a short outage: a later attempt publishes the batch
+        (99, 1),  # the remote never recovers: the run fails without publishing
+    ],
+)
+def test_nightly_retries_a_rejected_push(
+    tmp_path: Path, rejected_pushes: int, expected_commits: int
+) -> None:
+    status, remote_count = _nightly_scenario(
+        tmp_path, dirty_path=None, rejected_pushes=rejected_pushes
+    )
+    assert status != 0
+    assert remote_count == expected_commits
+
+
+def test_nightly_aborts_a_failed_rebase_before_retrying(tmp_path: Path) -> None:
+    status, remote_count = _nightly_scenario(
+        tmp_path, dirty_path=None, conflicting_push=True
+    )
+
+    assert status != 0
+    assert remote_count == 2
+    assert not (tmp_path / "work" / ".git" / "REBASE_HEAD").exists()
+
+
+def test_nightly_script_publishes_every_batch_and_retries_the_final_push() -> None:
+    script = (SCRIPTS / "nightly.sh").read_text(encoding="utf-8")
+    assert "papers-pipeline nightly --config papers.yml --publish" in script
+    assert "PUSH_ATTEMPTS=5" in script
+
+
 def test_nightly_script_is_executable() -> None:
     script = SCRIPTS / "nightly.sh"
     assert script.stat().st_mode & stat.S_IXUSR
@@ -350,6 +525,17 @@ def test_template_update_opens_pr_and_never_pushes_main() -> None:
     publish = data["jobs"]["publish"]
     assert publish["needs"] == "validate"
     assert publish["if"] == "needs.validate.outputs.updated == 'true'"
+
+
+def test_template_update_runs_copier_without_the_corpus() -> None:
+    # Copier passes every skip-if-exists file to one git command; with the
+    # corpus in the tree that overflows and drops the repository's changes.
+    script = (SCRIPTS / "template-update.sh").read_text(encoding="utf-8")
+    remove = script.index("git rm -r --quiet --cached papers")
+    update = script.index("uv run --no-project copier update")
+    restore = script.index("restore_corpus\ntrap - EXIT")
+    assert remove < update < restore
+    assert "trap restore_corpus EXIT" in script[:update]
 
 
 def test_pr_workflows_remove_downloaded_patches_and_constrain_staging() -> None:
@@ -384,15 +570,17 @@ def test_template_update_withholds_write_credentials_until_pr_step() -> None:
     )
 
     publish = data["jobs"]["publish"]
-    assert publish["permissions"] == {
-        "contents": "write",
-        "pull-requests": "write",
+    assert publish["permissions"] == {"contents": "read"}
+    token_check = publish["steps"][0]
+    assert token_check["env"] == {
+        "TEMPLATE_UPDATE_TOKEN": "${{ secrets.TEMPLATE_UPDATE_TOKEN }}"
     }
+    assert "exit 1" in token_check["run"]
     pull_request_step = publish["steps"][-1]
-    assert pull_request_step["with"]["token"] == "${{ github.token }}"
+    assert pull_request_step["with"]["token"] == "${{ secrets.TEMPLATE_UPDATE_TOKEN }}"
     assert all(
         "GH_TOKEN" not in step.get("env", {}) and "token" not in step.get("with", {})
-        for step in publish["steps"][:-1]
+        for step in publish["steps"][1:-1]
     )
 
     checkout_steps = [
@@ -421,7 +609,7 @@ def test_template_update_validates_release_and_handles_noop_and_conflicts() -> N
     assert "updated=true" in text
     assert "newer than current release" in text
     assert "Copier update left conflicts" in text
-    assert "uv run copier update" in text
+    assert "uv run --no-project copier update" in text
     assert '--vcs-ref "$template_ref"' in text
     assert "--answers-file .copier-answers.yml" in text
     assert "uv lock" in text
