@@ -15,13 +15,16 @@ from papers_pipeline.models import (
 from papers_pipeline.state import load_state, save_state
 
 
-def paper(identifier: str = "arxiv:2401.00001") -> Paper:
+def paper(
+    identifier: str = "arxiv:2401.00001",
+    published: datetime = datetime(2024, 1, 2, tzinfo=timezone.utc),
+) -> Paper:
     return Paper(
         identifier=identifier,
         title="A Paper",
         abstract="An abstract",
         authors=("A. Author",),
-        published=datetime(2024, 1, 2, tzinfo=timezone.utc),
+        published=published,
         url="https://example.test/paper",
         source="arxiv",
         input_format="pdf",
@@ -30,11 +33,16 @@ def paper(identifier: str = "arxiv:2401.00001") -> Paper:
     )
 
 
-def test_inventory_round_trip_is_sorted(tmp_path: Path) -> None:
+def test_inventory_round_trip_is_chronological(tmp_path: Path) -> None:
     path = tmp_path / "papers.csv"
-    write_inventory(path, [paper("ss:2"), paper("arxiv:1")])
+    newer = datetime(2025, 1, 1, tzinfo=timezone.utc)
+    write_inventory(path, [paper("ss:2"), paper("arxiv:0", newer), paper("arxiv:1")])
 
-    assert [item.identifier for item in read_inventory(path)] == ["arxiv:1", "ss:2"]
+    assert [item.identifier for item in read_inventory(path)] == [
+        "arxiv:1",
+        "ss:2",
+        "arxiv:0",
+    ]
 
 
 def test_inventory_handles_empty_csv(tmp_path: Path) -> None:
@@ -94,6 +102,22 @@ def test_legacy_cursor_is_discarded_instead_of_reused_with_a_new_window(
     path.write_text("cursors:\n  arxiv: old-opaque\nfailures: {}\n", encoding="utf-8")
 
     assert load_state(path) == PipelineState()
+
+
+def test_state_without_fetched_through_loads_and_round_trips_it(
+    tmp_path: Path,
+) -> None:
+    path = tmp_path / ".papers-state.yml"
+    path.write_text("continuations: {}\nfailures: {}\n", encoding="utf-8")
+    fetched_at = datetime(2026, 9, 23, 2, 0, tzinfo=timezone.utc)
+
+    state = load_state(path)
+    save_state(
+        path, state.model_copy(update={"fetched_through": {"arxiv": fetched_at}})
+    )
+
+    assert state == PipelineState()
+    assert load_state(path).fetched_through == {"arxiv": fetched_at}
 
 
 def test_continuation_window_requires_utc() -> None:

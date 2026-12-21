@@ -5,11 +5,13 @@ import socket
 import ssl
 from dataclasses import dataclass
 from typing import Protocol, cast
-from urllib.parse import SplitResult, urljoin, urlsplit
+from urllib.parse import SplitResult, quote, urljoin, urlsplit
 
-from papers_pipeline.errors import InfrastructureError, PaperError
+from papers_pipeline.errors import PaperError, RateLimitedError, TransientError
 
 MAX_REDIRECTS = 5
+# RFC 3986 reserved characters and "%", so an already encoded URL is unchanged.
+URL_SAFE_CHARACTERS = "%:/?#[]@!$&'()*+,;="
 
 
 @dataclass(frozen=True)
@@ -109,8 +111,13 @@ class PinnedHttpConnector:
                 },
             )
             response = connection.getresponse()
+            location = response.getheader("Location")
             return HttpResponse(
-                response.status, response.read(), response.getheader("Location")
+                response.status,
+                response.read(),
+                # http.client decodes headers as Latin-1, which keeps the raw bytes.
+                location
+                and quote(location.encode("latin-1"), safe=URL_SAFE_CHARACTERS),
             )
         finally:
             connection.close()
@@ -144,6 +151,16 @@ class _PinnedHTTPSConnection(http.client.HTTPSConnection):
 
 
 class RemoteDownloader:
+    """Download one paper's conversion input from a validated public host.
+
+    Every failure here concerns a single paper's host (DNS, connection, any
+    HTTP error status), so it is a PaperError: the paper records a failure
+    (three strikes, then a fixme marker) and the batch and run continue.
+    Failures reset on success, so a transient outage costs one attempt.
+    HTTP 429 is a RateLimitedError instead, which defers the paper without
+    recording a failure.
+    """
+
     def __init__(
         self,
         *,
@@ -162,20 +179,30 @@ class RemoteDownloader:
                 raise PaperError(f"conversion input redirect without location: {url}")
             # Every hop goes through _get, so redirects are held to the same
             # origin and public-address checks as the original URL.
-            url = urljoin(url, response.location)
+            try:
+                url = urljoin(url, response.location)
+            except ValueError as error:
+                raise PaperError(
+                    f"invalid conversion input redirect: {response.location}"
+                ) from error
         raise PaperError(f"conversion input exceeded {MAX_REDIRECTS} redirects: {url}")
 
     async def _get(self, url: str, timeout: float) -> HttpResponse:
-        parts = urlsplit(url)
+        try:
+            parts = urlsplit(url)
+        except ValueError as error:
+            raise PaperError(f"invalid conversion input URL: {url}") from error
         host, port = _validate_origin(parts, url)
         try:
             addresses = _literal_or_resolved(host)
             if addresses is None:
                 addresses = await self._resolver.resolve(host, port)
-        except (OSError, ValueError) as error:
-            raise InfrastructureError(
+        except OSError as error:
+            raise TransientError(
                 f"conversion input resolution failed: {url}"
             ) from error
+        except ValueError as error:
+            raise PaperError(f"conversion input resolution failed: {url}") from error
 
         validated = _validate_addresses(addresses, url)
         # Stable preference avoids DNS-order-dependent behavior.
@@ -184,6 +211,7 @@ class RemoteDownloader:
         target = parts.path or "/"
         if parts.query:
             target = f"{target}?{parts.query}"
+        target = quote(target, safe=URL_SAFE_CHARACTERS, errors="surrogatepass")
         try:
             return await self._connector.get(
                 scheme=parts.scheme,
@@ -195,9 +223,9 @@ class RemoteDownloader:
                 timeout=timeout,
             )
         except (OSError, http.client.HTTPException) as error:
-            raise InfrastructureError(
-                f"conversion input network failure: {url}"
-            ) from error
+            raise TransientError(f"conversion input network failure: {url}") from error
+        except UnicodeError as error:
+            raise PaperError(f"conversion input network failure: {url}") from error
 
 
 def _validate_origin(parts: SplitResult, url: str) -> tuple[str, int]:
@@ -231,13 +259,11 @@ def _validate_addresses(
     addresses: tuple[str, ...], url: str
 ) -> tuple[ipaddress.IPv4Address | ipaddress.IPv6Address, ...]:
     if not addresses:
-        raise InfrastructureError(
-            f"conversion input resolution returned no addresses: {url}"
-        )
+        raise PaperError(f"conversion input resolution returned no addresses: {url}")
     try:
         parsed = tuple(ipaddress.ip_address(address) for address in addresses)
     except ValueError as error:
-        raise InfrastructureError(
+        raise PaperError(
             f"conversion input resolution returned an invalid address: {url}"
         ) from error
     if any(
@@ -262,13 +288,10 @@ def _host_header(host: str, port: int, scheme: str) -> str:
 
 def _classify_response(response: HttpResponse, url: str) -> bytes:
     status = response.status_code
-    # A host refusing or rate-limiting one paper (paywall, bot check, 429) fails
-    # that paper; failures are counted per paper and reset on success, so a
-    # transient block costs one attempt instead of stalling every run.
-    if status == 408:
-        raise InfrastructureError(f"conversion input HTTP 408: {url}")
-    if 400 <= status < 500:
-        raise PaperError(f"conversion input HTTP {status}: {url}")
+    if status == 429:
+        raise RateLimitedError(f"conversion input HTTP 429: {url}", url=url)
+    if status >= 500:
+        raise TransientError(f"conversion input HTTP {status}: {url}")
     if status >= 400:
-        raise InfrastructureError(f"conversion input HTTP {status}: {url}")
+        raise PaperError(f"conversion input HTTP {status}: {url}")
     return response.content
