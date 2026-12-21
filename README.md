@@ -34,15 +34,15 @@ The 30 most recent of 778 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-08T08:21:18+00:00 | arxiv:2612.12718v1 | [BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization](papers/arxiv-2612-12718v1--fe9f1d7c28d6.md)                                                          | arxiv  |
 | 2026-12-07T06:53:20+00:00 | arxiv:2612.10458v1 | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](papers/arxiv-2612-10458v1--5e6fef98bcfc.md)                                          | arxiv  |
 | 2026-12-07T05:56:09+00:00 | arxiv:2612.10395v1 | [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](papers/arxiv-2612-10395v1--52a8a8d216fa.md)                                                    | arxiv  |
-| 2026-12-06T17:33:11+00:00 | arxiv:2612.09905v1 | [ResearchWorld: Evaluating and Improving AI Research Agents](https://arxiv.org/abs/2612.09905v1)                                                                           | arxiv  |
+| 2026-12-06T17:33:11+00:00 | arxiv:2612.09905v1 | [ResearchWorld: Evaluating and Improving AI Research Agents](papers/arxiv-2612-09905v1--0d60827f7d2b.md)                                                                   | arxiv  |
 | 2026-12-06T10:02:15+00:00 | arxiv:2612.09581v1 | [Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth](papers/arxiv-2612-09581v1--cf3a18e765b0.md)                              | arxiv  |
-| 2026-12-06T07:57:21+00:00 | arxiv:2612.09490v1 | [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](https://arxiv.org/abs/2612.09490v1)                                                  | arxiv  |
+| 2026-12-06T07:57:21+00:00 | arxiv:2612.09490v1 | [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](papers/arxiv-2612-09490v1--e0e085f4e33a.md)                                          | arxiv  |
 | 2026-12-05T05:59:54+00:00 | arxiv:2612.08604v1 | [The Autonomous Research Compiler for Physics-Verified Device Design](papers/arxiv-2612-08604v1--871b2ed5805b.md)                                                          | arxiv  |
 | 2026-12-04T12:14:07+00:00 | arxiv:2612.07372v1 | [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](papers/arxiv-2612-07372v1--b97f1896dfa3.md)                                    | arxiv  |
 | 2026-12-04T04:39:51+00:00 | arxiv:2612.06859v1 | [How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](papers/arxiv-2612-06859v1--172fbc2713f6.md)                                              | arxiv  |
 | 2026-12-03T04:01:32+00:00 | arxiv:2612.04936v1 | [Copanion: Towards a Trustworthy Autonomous Research Agent](papers/arxiv-2612-04936v1--23fa752a8215.md)                                                                    | arxiv  |
 | 2026-12-02T16:55:51+00:00 | arxiv:2612.04162v1 | [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](papers/arxiv-2612-04162v1--ac9be74c83b8.md)                                     | arxiv  |
-| 2026-12-02T13:59:22+00:00 | arxiv:2612.03867v1 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867v1)                                     | arxiv  |
+| 2026-12-02T13:59:22+00:00 | arxiv:2612.03867v1 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](papers/arxiv-2612-03867v1--d80ccc851387.md)                             | arxiv  |
 
 <!-- papers-index:end -->
 
