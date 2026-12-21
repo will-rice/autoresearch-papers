@@ -1,0 +1,30 @@
+<svg id="S3.SS2.p2.pic1" class="ltx_picture" height="198.62" overflow="visible" version="1.1" viewbox="0 0 678 198.62" width="678"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,198.62) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#838993;" fill="#838993" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.19 L 0 193.43 C 0 196.3 2.32 198.62 5.19 198.62 L 672.81 198.62 C 675.68 198.62 678 196.3 678 193.43 L 678 5.19 C 678 2.32 675.68 0 672.81 0 L 5.19 0 C 2.32 0 0 2.32 0 5.19 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.04 5.19 L 1.04 147.77 L 676.96 147.77 L 676.96 5.19 C 676.96 2.9 675.1 1.04 672.81 1.04 L 5.19 1.04 C 2.9 1.04 1.04 2.9 1.04 5.19 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.89 185.96)"><foreignobject style="--ltx-fo-width:53.73em;--ltx-fo-height:0.56em;--ltx-fo-depth:2.4em;font-size:10pt;" height="40.9" overflow="visible" transform="matrix(1 0 0 -1 0 7.69)" width="743.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:53.73em;">
+<span id="S3.SS2.p2.pic1.1.1" class="ltx_p"><span id="S3.SS2.p2.pic1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:80%;--ltx-fg-color:#FFFFFF;">Anatomy of a Handoff: 54.8k-Token Drifted Tail vs. 1.8k-Token Deterministic <span id="S3.SS2.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">Carry</span> Seed</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.89 70.95)"><foreignobject style="--ltx-fo-width:96.34em;--ltx-fo-height:4.87em;--ltx-fo-depth:4.37em;font-size:10pt;" class="ltx_minipage" height="127.79" overflow="visible" transform="matrix(1 0 0 -1 0 67.36)" width="55.62em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<table id="S3.SS2.p2.pic1.2" class="ltx_tabular ltx_align_middle">
+<tbody class="ltx_tbody">
+<tr id="S3.SS2.p2.pic1.2.1" class="ltx_tr">
+<td id="S3.SS2.p2.pic1.2.1.1" class="ltx_td ltx_align_left" style="--ltx-bg-color:#FBEFE6;padding-bottom: 3.0pt;">
+<span id="S3.SS2.p2.pic1.2.1.1.1" class="ltx_inline-block ltx_align_top">
+<span id="S3.SS2.p2.pic1.2.1.1.1.1" class="ltx_p ltx_align_left"><span id="S3.SS2.p2.pic1.2.1.1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:80%;--ltx-fg-color:#C05400;--ltx-bg-color:#FBEFE6;">BEFORE: Naive Narrative Tail (54.8k tok)</span></span>
+</span></td>
+<td id="S3.SS2.p2.pic1.2.1.2" class="ltx_td ltx_nopad_l ltx_nopad_r ltx_align_left" style="--ltx-bg-color:#E6F5F1;padding-bottom: 3.0pt;">
+<span id="S3.SS2.p2.pic1.2.1.2.1" class="ltx_inline-block ltx_align_top">
+<span id="S3.SS2.p2.pic1.2.1.2.1.1" class="ltx_p ltx_align_left"><span id="S3.SS2.p2.pic1.2.1.2.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:80%;--ltx-fg-color:#007756;--ltx-bg-color:#E6F5F1;">AFTER: Deterministic <span id="S3.SS2.p2.pic1.2.1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">Carry</span> Seed (1.8k tok)</span></span>
+</span></td></tr>
+<tr id="S3.SS2.p2.pic1.2.2" class="ltx_tr">
+<td id="S3.SS2.p2.pic1.2.2.1" class="ltx_td ltx_align_left" style="--ltx-bg-color:#FDF9F5;">
+<span id="S3.SS2.p2.pic1.2.2.1.1" class="ltx_inline-block ltx_align_top">
+<span id="S3.SS2.p2.pic1.2.2.1.1.1" class="ltx_p ltx_align_left"><span id="S3.SS2.p2.pic1.2.2.1.1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;--ltx-bg-color:#FDF9F5;">&quot;...having established the Bezout matrix floor, the problem reduces to bounding the rank of the 3x3 minor lattice. Classical elimination requires 15 muls and division-free reduction below 15 appears unlikely. Options: (1) revisit Sylvester...&quot; [+54,300 tokens of prior framing and dead-end banners]</span></span>
+</span></td>
+<td id="S3.SS2.p2.pic1.2.2.2" class="ltx_td ltx_nopad_l ltx_nopad_r ltx_align_left" style="--ltx-bg-color:#F5FBF9;">
+<span id="S3.SS2.p2.pic1.2.2.2.1" class="ltx_inline-block ltx_align_top">
+<span id="S3.SS2.p2.pic1.2.2.2.1.1" class="ltx_p ltx_align_left"><span id="S3.SS2.p2.pic1.2.2.2.1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;--ltx-bg-color:#F5FBF9;">ANCHOR: Monic Res_3,3(P,Q), any comm ring R. Target: &lt;15 muls, 0 divisions.
+<br class="ltx_break">VERIFIER: verify_res33.py (Z, F2 [4096 pairs], Z/2<span id="S3.SS2.p2.pic1.2.2.2.1.1.1.1" class="ltx_text ltx_font_serif" style="font-size:143%;--ltx-fg-color:#000000;">ˆ</span>64Z)
+<br class="ltx_break">RECEIPT: stage1_f2_lower_bound = 5 products [PASS]
+<br class="ltx_break">LENS: Card 04 (invariant_quotient_compression)
+<br class="ltx_break">BOUNDARY: amnesia (0 prior trajectory prose)</span></span>
+</span></td></tr>
+</tbody>
+</table></span></span></foreignobject></g></g></svg>
