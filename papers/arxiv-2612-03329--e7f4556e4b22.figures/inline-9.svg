@@ -1,0 +1,60 @@
+<svg id="A7.SS5.p1.pic1" class="ltx_picture" height="1898.22" overflow="visible" version="1.1" viewbox="0 0 550 1898.22" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1898.22) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#C15F3C;" fill="#C15F3C" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.91 L 0 1895.32 C 0 1896.92 1.3 1898.22 2.91 1898.22 L 547.09 1898.22 C 548.7 1898.22 550 1896.92 550 1895.32 L 550 2.91 C 550 1.3 548.7 0 547.09 0 L 2.91 0 C 1.3 0 0 1.3 0 2.91 Z" /></g><g style="--ltx-fill-color:#FDFAF9;" fill="#FDFAF9" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 2.91 L 0.83 1879.08 L 549.17 1879.08 L 549.17 2.91 C 549.17 1.76 548.24 0.83 547.09 0.83 L 2.91 0.83 C 1.76 0.83 0.83 1.76 0.83 2.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 1883.85)"><foreignobject style="--ltx-fo-width:37.86em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="523.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS5.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.86em;">
+<span id="A7.SS5.p1.pic1.1.1" class="ltx_p"><span id="A7.SS5.p1.pic1.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Claude Fable 5.2</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 10.3)"><foreignobject style="--ltx-fo-width:37.86em;--ltx-fo-height:134.37em;--ltx-fo-depth:0em;font-size:10pt;" height="1859.33" overflow="visible" transform="matrix(1 0 0 -1 0 1859.33)" width="523.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A7.SS5.p1.pic1.2" class="ltx_inline-sectional-block ltx_minipage">
+                    
+<span id="A7.SS5.p1.pic1.p1" class="ltx_para">
+<span id="A7.SS5.p1.pic1.p1.1" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-41.svg" id="A7.SS5.p1.pic1.g1" class="ltx_graphics ltx_centering ltx_img_portrait" style="aspect-ratio:170/250;" width="170" height="250"></object>
+<span id="A7.SS5.p1.pic1.p1.1.1" class="ltx_p ltx_align_center"><span id="A7.SS5.p1.pic1.p1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Comba <cite class="ltx_cite ltx_citemacro_citep">[<a href="#biba.bib177" title class="ltx_ref">177</a>]</cite></span></span>
+</span>
+<span id="A7.SS5.p1.pic1.p1.2" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-42.svg" id="A7.SS5.p1.pic1.g2" class="ltx_graphics ltx_centering ltx_img_portrait" style="aspect-ratio:170/250;" width="170" height="250"></object>
+<span id="A7.SS5.p1.pic1.p1.2.1" class="ltx_p ltx_align_center"><span id="A7.SS5.p1.pic1.p1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Gated DeltaNet-2 <cite class="ltx_cite ltx_citemacro_citep">[<a href="#biba.bib162" title class="ltx_ref">162</a>]</cite></span></span>
+</span>
+<span id="A7.SS5.p1.pic1.p1.3" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-43.svg" id="A7.SS5.p1.pic1.g3" class="ltx_graphics ltx_centering ltx_img_portrait" style="aspect-ratio:170/250;" width="170" height="250"></object>
+<span id="A7.SS5.p1.pic1.p1.3.1" class="ltx_p ltx_align_center"><span id="A7.SS5.p1.pic1.p1.3.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Claude Fable 5.2</span></span>
+</span>
+<span id="A7.SS5.p1.pic1.p1.4" class="ltx_p ltx_align_center"><span id="A7.SS5.p1.pic1.p1.4.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#595959;">One layer of the twelve. The shell around the mixer is fixed by the task.</span></span>
+</span>
+                    
+<section id="A7.SS5.SSS0.Px1" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Question.</h4>
+
+<span id="A7.SS5.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS5.SSS0.Px1.p1.1" class="ltx_p"><span id="A7.SS5.SSS0.Px1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Given a fixed recurrent-state budget and parameter count, which linear-attention layer, in how its state is organized, written and read, pretrains the best language model and uses its context best?</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS5.SSS0.Px2" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Prior methods.</h4>
+
+<span id="A7.SS5.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS5.SSS0.Px2.p1.1" class="ltx_p"><span id="A7.SS5.SSS0.Px2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The two strongest published methods, Gated DeltaNet-2 </span><cite class="ltx_cite ltx_citemacro_citep"><span id="A7.SS5.SSS0.Px2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">[</span><a href="#biba.bib162" title class="ltx_ref">162</a><span id="A7.SS5.SSS0.Px2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">]</span></cite><span id="A7.SS5.SSS0.Px2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and Comba </span><cite class="ltx_cite ltx_citemacro_citep"><span id="A7.SS5.SSS0.Px2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">[</span><a href="#biba.bib177" title class="ltx_ref">177</a><span id="A7.SS5.SSS0.Px2.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">]</span></cite><span id="A7.SS5.SSS0.Px2.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">, both update a fixed-size matrix state at every token. Comba gates the state with scalars, while Gated DeltaNet-2 decays each channel separately and decouples erasing from writing.</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS5.SSS0.Px3" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Method.</h4>
+
+<span id="A7.SS5.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS5.SSS0.Px3.p1.1" class="ltx_p"><span id="A7.SS5.SSS0.Px3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Claude Fable 5.2</span><span id="A7.SS5.SSS0.Px3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> keeps the state update of Gated DeltaNet-2 and narrows the heads to free part of the state budget. It spends that part on a suffix cache in two layers, a ring of short codes for the most recent tokens read by softmax, with keys rebuilt at read time from each token’s predecessors, so a slot matches when its preceding context matches the present one and returns what followed. It also clears the matrix state at each document start and trains with smaller batches over more steps.</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS5.SSS0.Px4" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Result.</h4>
+
+<span id="A7.SS5.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS5.SSS0.Px4.p1.1" class="ltx_p"><span id="A7.SS5.SSS0.Px4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">It leads Gated DeltaNet-2 and Comba and is ahead of every published method on each language-modeling metric and on the SQuAD, S-NIAH-2 and S-NIAH-3 recall measures, while several references recall better on S-NIAH-1, and most of them do at a context of 16k tokens. In its development runs, a plain narrow attention in place of the cache did not learn recall, switching off either cache layer largely removed exact copying, and without the reset the state drifted on streams of concatenated documents.</span></span>
+</span>
+<span id="A7.SS5.SSS0.Px4.p2" class="ltx_para"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-44.svg" id="A7.SS5.SSS0.Px4.g1" class="ltx_graphics ltx_centering ltx_img_square" style="aspect-ratio:522/559;" width="522" height="559"></object>
+</span>
+</section>
+                    
+<section id="A7.SS5.SSS0.Px5" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Expert view.</h4>
+
+<span id="A7.SS5.SSS0.Px5.p1" class="ltx_para">
+<span id="A7.SS5.SSS0.Px5.p1.1" class="ltx_p"><span id="A7.SS5.SSS0.Px5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The task’s expert regards the submission as mainly a retuning of Gated DeltaNet-2 with one added operation, the suffix cache, which works like an n-gram match.</span></span>
+</span>
+</section>
+                  </span></span></span></foreignobject></g></g></svg>

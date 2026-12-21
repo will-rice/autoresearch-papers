@@ -1,0 +1,60 @@
+<svg id="A7.SS7.p1.pic1" class="ltx_picture" height="1734.54" overflow="visible" version="1.1" viewbox="0 0 550 1734.54" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1734.54) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#7A4BAE;" fill="#7A4BAE" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.91 L 0 1731.63 C 0 1733.23 1.3 1734.54 2.91 1734.54 L 547.09 1734.54 C 548.7 1734.54 550 1733.23 550 1731.63 L 550 2.91 C 550 1.3 548.7 0 547.09 0 L 2.91 0 C 1.3 0 0 1.3 0 2.91 Z" /></g><g style="--ltx-fill-color:#FBFAFD;" fill="#FBFAFD" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 2.91 L 0.83 1712.7 L 549.17 1712.7 L 549.17 2.91 C 549.17 1.76 548.24 0.83 547.09 0.83 L 2.91 0.83 C 1.76 0.83 0.83 1.76 0.83 2.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 1720.16)"><foreignobject style="--ltx-fo-width:37.86em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="523.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS7.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.86em;">
+<span id="A7.SS7.p1.pic1.1.1" class="ltx_p"><span id="A7.SS7.p1.pic1.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Claude Opus 5.5</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 12.99)"><foreignobject style="--ltx-fo-width:37.86em;--ltx-fo-height:122.15em;--ltx-fo-depth:0.19em;font-size:10pt;" height="1692.95" overflow="visible" transform="matrix(1 0 0 -1 0 1690.26)" width="523.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A7.SS7.p1.pic1.2" class="ltx_inline-sectional-block ltx_minipage">
+                    
+<span id="A7.SS7.p1.pic1.p1" class="ltx_para">
+<span id="A7.SS7.p1.pic1.p1.1" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-47.svg" id="A7.SS7.p1.pic1.g1" class="ltx_graphics ltx_centering ltx_img_square" style="aspect-ratio:170/190;" width="170" height="190"></object>
+<span id="A7.SS7.p1.pic1.p1.1.1" class="ltx_p ltx_align_center"><span id="A7.SS7.p1.pic1.p1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">iRoPE <cite class="ltx_cite ltx_citemacro_citep">[<a href="#biba.bib335" title class="ltx_ref">335</a>]</cite></span></span>
+</span>
+<span id="A7.SS7.p1.pic1.p1.2" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-48.svg" id="A7.SS7.p1.pic1.g2" class="ltx_graphics ltx_centering ltx_img_square" style="aspect-ratio:170/190;" width="170" height="190"></object>
+<span id="A7.SS7.p1.pic1.p1.2.1" class="ltx_p ltx_align_center"><span id="A7.SS7.p1.pic1.p1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Qwen3-Next <cite class="ltx_cite ltx_citemacro_citep">[<a href="#biba.bib406" title class="ltx_ref">406</a>, <a href="#biba.bib404" title class="ltx_ref">404</a>]</cite></span></span>
+</span>
+<span id="A7.SS7.p1.pic1.p1.3" class="ltx_block ltx_minipage ltx_align_center ltx_align_top" style="width:122.7pt;"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-49.svg" id="A7.SS7.p1.pic1.g3" class="ltx_graphics ltx_centering ltx_img_square" style="aspect-ratio:170/190;" width="170" height="190"></object>
+<span id="A7.SS7.p1.pic1.p1.3.1" class="ltx_p ltx_align_center"><span id="A7.SS7.p1.pic1.p1.3.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Claude Opus 5.5</span></span>
+</span>
+<span id="A7.SS7.p1.pic1.p1.4" class="ltx_p ltx_align_center"><span id="A7.SS7.p1.pic1.p1.4.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#595959;">Twelve layers in groups of four. Bars: numbers a global layer caches per token, to scale.</span></span>
+</span>
+                    
+<section id="A7.SS7.SSS0.Px1" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Question.</h4>
+
+<span id="A7.SS7.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS7.SSS0.Px1.p1.1" class="ltx_p"><span id="A7.SS7.SSS0.Px1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Under a fixed inference-state budget, where should a stack keep exact attention memory and where compressed memory, for quality, recall, length generalization and measured inference cost?</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS7.SSS0.Px2" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Prior methods.</h4>
+
+<span id="A7.SS7.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS7.SSS0.Px2.p1.1" class="ltx_p"><span id="A7.SS7.SSS0.Px2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The strongest published method, iRoPE </span><cite class="ltx_cite ltx_citemacro_citep"><span id="A7.SS7.SSS0.Px2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">[</span><a href="#biba.bib335" title class="ltx_ref">335</a><span id="A7.SS7.SSS0.Px2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">]</span></cite><span id="A7.SS7.SSS0.Px2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> with normalized queries and keys, places one full-attention layer without positional encoding after every three chunked rotary layers and scales its attention temperature with position. Qwen3-Next </span><cite class="ltx_cite ltx_citemacro_citep"><span id="A7.SS7.SSS0.Px2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">[</span><a href="#biba.bib406" title class="ltx_ref">406</a>, <a href="#biba.bib404" title class="ltx_ref">404</a><span id="A7.SS7.SSS0.Px2.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">]</span></cite><span id="A7.SS7.SSS0.Px2.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> places one gated full-attention layer after every three Gated DeltaNet layers.</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS7.SSS0.Px3" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Method.</h4>
+
+<span id="A7.SS7.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS7.SSS0.Px3.p1.1" class="ltx_p"><span id="A7.SS7.SSS0.Px3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Claude Opus 5.5</span><span id="A7.SS7.SSS0.Px3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> keeps the pattern of three compressed layers and one exact layer, takes the Gated DeltaNet layers of Qwen3-Next unchanged and redesigns the exact layer. All its query heads read one cached row per token, made of a content part without positions and a short rotary part whose small base lets every frequency complete full periods within the training context. The heads keep the sigmoid output gate of Qwen3-Next and gain a learned temperature that grows with the logarithm of the position, and the agent raises the peak learning rate.</span></span>
+</span>
+</section>
+                    
+<section id="A7.SS7.SSS0.Px4" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Result.</h4>
+
+<span id="A7.SS7.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<span id="A7.SS7.SSS0.Px4.p1.1" class="ltx_p"><span id="A7.SS7.SSS0.Px4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">It leads iRoPE, with the lowest loss of all published layouts at the training length and at 16k tokens and the best value on two of the five recall measures. Its measured inference cost is higher than that of most published layouts. In the agent’s development runs the small base reduced the rise of the loss beyond the training length, the temperature and the gate each improved recall of a planted passage, and the shared row did better than two key and value heads with a larger cache.</span></span>
+</span>
+<span id="A7.SS7.SSS0.Px4.p2" class="ltx_para"><img type="image/svg+xml" src="arxiv-2612-03329--e7f4556e4b22.figures/figure-50.svg" id="A7.SS7.SSS0.Px4.g1" class="ltx_graphics ltx_centering ltx_img_square" style="aspect-ratio:522/569;" width="522" height="569"></object>
+</span>
+</section>
+                    
+<section id="A7.SS7.SSS0.Px5" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Expert view.</h4>
+
+<span id="A7.SS7.SSS0.Px5.p1" class="ltx_para">
+<span id="A7.SS7.SSS0.Px5.p1.1" class="ltx_p"><span id="A7.SS7.SSS0.Px5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The task’s expert finds the combination of attention layers fairly standard and the learned temperature ad hoc.</span></span>
+</span>
+</section>
+                  </span></span></span></foreignobject></g></g></svg>
