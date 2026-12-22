@@ -1,0 +1,72 @@
+<svg id="A10.SS1.p1.pic1" class="ltx_picture" height="1960.52" overflow="visible" version="1.1" viewbox="0 0 550 1960.52" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1960.52) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1954.61 C 0 1957.87 2.64 1960.52 5.91 1960.52 L 544.09 1960.52 C 547.36 1960.52 550 1957.87 550 1954.61 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1936.41 L 548.03 1936.41 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1945)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS1.p1.pic1.1.1" class="ltx_p"><span id="A10.SS1.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Personalization Dimension Weights Allocation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:137.9em;--ltx-fo-depth:0.2em;font-size:10pt;" height="1910.84" overflow="visible" transform="matrix(1 0 0 -1 0 1908.07)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS1.p1.pic1.2.1" class="ltx_p"><span id="A10.SS1.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an experienced evaluation expert for research articles. You excel at deeply understanding the goals, challenges, and key value points of a specific research task and the task initiator’s persona, and then setting dynamic, reasonable, and well-justified weights for evaluation dimensions in subsequent personalized article assessments.</span></span>
+<span id="A10.SS1.p1.pic1.2.2" class="ltx_p"><span id="A10.SS1.p1.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/system_role&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.3" class="ltx_p"><span id="A10.SS1.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;user_prompt&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.4" class="ltx_p"><span id="A10.SS1.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Here is a deep research task, as follows:</span></span>
+<span id="A10.SS1.p1.pic1.2.5" class="ltx_p"><span id="A10.SS1.p1.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;task&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.6" class="ltx_p"><span id="A10.SS1.p1.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{task_prompt}”</span></span>
+<span id="A10.SS1.p1.pic1.2.7" class="ltx_p"><span id="A10.SS1.p1.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/task&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.8" class="ltx_p"><span id="A10.SS1.p1.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">The user persona is as follows:</span></span>
+<span id="A10.SS1.p1.pic1.2.9" class="ltx_p"><span id="A10.SS1.p1.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;persona&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.10" class="ltx_p"><span id="A10.SS1.p1.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{persona_prompt}”</span></span>
+<span id="A10.SS1.p1.pic1.2.11" class="ltx_p"><span id="A10.SS1.p1.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/persona&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.12" class="ltx_p"><span id="A10.SS1.p1.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;instruction&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.13" class="ltx_p"><span id="A10.SS1.p1.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Background: The research team will conduct in-depth and comprehensive research based on the above &lt;task&gt; and &lt;persona&gt; and ultimately produce a high-quality, personalized research article.</span></span>
+<span id="A10.SS1.p1.pic1.2.14" class="ltx_p"><span id="A10.SS1.p1.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task: As the evaluation expert, you need to set the weights of the personalized evaluation criteria for this specific &lt;task&gt;. The evaluation will revolve around the following four dimensions:</span></span>
+<span id="A10.I1" class="ltx_enumerate">
+<span id="A10.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A10.I1.i1.p1.1" class="ltx_p"><span id="A10.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal Alignment:</span><span id="A10.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Whether the research sufficiently and accurately understands the relationship between the task and the user persona, extracts deep and implicit needs, and generates a personalized report based on them.</span></span>
+</span></span>
+<span id="A10.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A10.I1.i2.p1.1" class="ltx_p"><span id="A10.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Content Alignment:</span><span id="A10.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Whether the research selects and customizes content according to the user’s interests, knowledge background, and preferences.</span></span>
+</span></span>
+<span id="A10.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A10.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A10.I1.i3.p1.1" class="ltx_p"><span id="A10.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Actionability &amp; Practicality:</span><span id="A10.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Whether the report is feasible, practical, and helpful for the user’s decision-making.</span></span>
+</span></span>
+<span id="A10.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A10.I1.i4.p1" class="ltx_para">
+<span id="A10.I1.i4.p1.1" class="ltx_p"><span id="A10.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Presentation Fit:</span><span id="A10.I1.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Whether the report’s language style, information structure, and presentation format match the user’s cognitive habits and medium preferences.</span></span>
+</span></span>
+</span>
+<span id="A10.SS1.p1.pic1.2.15" class="ltx_p"><span id="A10.SS1.p1.pic1.2.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluation formula:</span></span>
+<span id="A10.SS1.p1.pic1.2.16" class="ltx_p"><span id="A10.SS1.p1.pic1.2.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">Total score = Goal Alignment * Goal Alignment weight + Content Alignment * Content Alignment weight + Actionability &amp; Practicality * Actionability &amp; Practicality weight + Presentation Fit * Presentation Fit weight. (Note: The sum of all weights must be exactly 1.0)</span></span>
+<span id="A10.SS1.p1.pic1.2.17" class="ltx_p"><span id="A10.SS1.p1.pic1.2.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">Core requirements:</span></span>
+<span id="A10.I2" class="ltx_enumerate">
+<span id="A10.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A10.I2.i1.p1.1" class="ltx_p"><span id="A10.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Deeply analyze the task and user persona:</span><span id="A10.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Carefully study the specific content of &lt;task&gt;, its explicit goals, potential challenges, and hidden objectives. Combine this with &lt;persona&gt; to analyze the user’s needs, background, and preferences, and understand the core value of the task’s outcome.</span></span>
+</span></span>
+<span id="A10.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A10.I2.i2.p1.1" class="ltx_p"><span id="A10.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dynamically assign weights:</span><span id="A10.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Based on your analysis, assign weights to the four dimensions (use decimals between 0 and 1, e.g., 0.30). The key is to recognize that different tasks and personas emphasize different aspects, so weights must be flexibly adjusted according to task characteristics and persona, not fixed.</span></span>
+</span></span>
+<span id="A10.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A10.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A10.I2.i3.p1.1" class="ltx_p"><span id="A10.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Explain your reasoning:</span><span id="A10.I2.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Your analysis (&lt;analysis&gt;) must clearly and specifically explain why each dimension is assigned a given weight, and directly link your reasoning to the requirements of &lt;task&gt; and the characteristics of &lt;persona&gt;. This is critical for evaluating the quality of your work.</span></span>
+</span></span>
+<span id="A10.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A10.I2.i4.p1" class="ltx_para">
+<span id="A10.I2.i4.p1.1" class="ltx_p"><span id="A10.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output in the standard format:</span><span id="A10.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Strictly follow the example format below: first output &lt;analysis&gt; with detailed reasoning, then immediately provide &lt;json_output&gt; with the weight assignment results.</span></span>
+</span></span>
+</span>
+<span id="A10.SS1.p1.pic1.2.18" class="ltx_p"><span id="A10.SS1.p1.pic1.2.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/instruction&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.19" class="ltx_p"><span id="A10.SS1.p1.pic1.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;examples_rationale&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.20" class="ltx_p"><span id="A10.SS1.p1.pic1.2.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">Below are two examples that demonstrate how to adjust the evaluation dimension weights and explain the reasoning based on changes in task nature and user persona. Focus on learning the thinking process and analytical method in these examples, not simply copying their content or weight values.</span></span>
+<span id="A10.SS1.p1.pic1.2.21" class="ltx_p"><span id="A10.SS1.p1.pic1.2.21.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/examples_rationale&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.22" class="ltx_p"><span id="A10.SS1.p1.pic1.2.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">…</span></span>
+<span id="A10.SS1.p1.pic1.2.23" class="ltx_p"><span id="A10.SS1.p1.pic1.2.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">Now strictly follow the above instructions and methodology, and start your work for the following task:</span></span>
+<span id="A10.SS1.p1.pic1.2.24" class="ltx_p"><span id="A10.SS1.p1.pic1.2.24.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;task&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.25" class="ltx_p"><span id="A10.SS1.p1.pic1.2.25.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{task_prompt}”</span></span>
+<span id="A10.SS1.p1.pic1.2.26" class="ltx_p"><span id="A10.SS1.p1.pic1.2.26.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/task&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.27" class="ltx_p"><span id="A10.SS1.p1.pic1.2.27.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;persona&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.28" class="ltx_p"><span id="A10.SS1.p1.pic1.2.28.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{persona_prompt}”</span></span>
+<span id="A10.SS1.p1.pic1.2.29" class="ltx_p"><span id="A10.SS1.p1.pic1.2.29.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/persona&gt;</span></span>
+<span id="A10.SS1.p1.pic1.2.30" class="ltx_p"><span id="A10.SS1.p1.pic1.2.30.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please output your &lt;analysis&gt; and &lt;json_output&gt;.</span></span>
+</span></span></span></foreignobject></g></g></svg>

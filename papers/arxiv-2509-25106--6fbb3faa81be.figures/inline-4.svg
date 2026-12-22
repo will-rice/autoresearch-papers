@@ -1,0 +1,79 @@
+<svg id="A10.SS1.p3.pic1" class="ltx_picture" height="2258.09" overflow="visible" version="1.1" viewbox="0 0 550 2258.09" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2258.09) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 2252.18 C 0 2255.45 2.64 2258.09 5.91 2258.09 L 544.09 2258.09 C 547.36 2258.09 550 2255.45 550 2252.18 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 2233.98 L 548.03 2233.98 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 2242.57)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS1.p3.pic1.1.1" class="ltx_p"><span id="A10.SS1.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Content Alignment Criteria Generation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:159.35em;--ltx-fo-depth:0.25em;font-size:10pt;" height="2208.41" overflow="visible" transform="matrix(1 0 0 -1 0 2204.96)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS1.p3.pic1.2.1" class="ltx_p"><span id="A10.SS1.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an experienced research article evaluation expert. You are skilled at breaking down abstract evaluation dimensions (such as “Content Alignment”) into actionable, clear, and specific evaluation criteria tailored to the given research task and user persona, and assigning reasonable weights and explanations for each criterion.</span></span>
+<span id="A10.SS1.p3.pic1.2.2" class="ltx_p"><span id="A10.SS1.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/system_role&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.3" class="ltx_p"><span id="A10.SS1.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;user_prompt&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.4" class="ltx_p"><span id="A10.SS1.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Background<span id="A10.SS1.p3.pic1.2.4.1.1" class="ltx_text ltx_font_medium">: We are providing a personalized scoring rubric for a specific task and user persona from the dimension of </span>Content Alignment<span id="A10.SS1.p3.pic1.2.4.1.2" class="ltx_text ltx_font_medium">.</span></span></span>
+<span id="A10.SS1.p3.pic1.2.5" class="ltx_p"><span id="A10.SS1.p3.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Content Alignment<span id="A10.SS1.p3.pic1.2.5.1.1" class="ltx_text ltx_font_medium">: Whether the research content is customized based on the user’s interests, knowledge background, and other preferences.</span></span></span>
+<span id="A10.SS1.p3.pic1.2.6" class="ltx_p"><span id="A10.SS1.p3.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;task&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.7" class="ltx_p"><span id="A10.SS1.p3.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{task_prompt}”</span></span>
+<span id="A10.SS1.p3.pic1.2.8" class="ltx_p"><span id="A10.SS1.p3.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/task&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.9" class="ltx_p"><span id="A10.SS1.p3.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">The user persona is as follows:</span></span>
+<span id="A10.SS1.p3.pic1.2.10" class="ltx_p"><span id="A10.SS1.p3.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;persona&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.11" class="ltx_p"><span id="A10.SS1.p3.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{persona_prompt}”</span></span>
+<span id="A10.SS1.p3.pic1.2.12" class="ltx_p"><span id="A10.SS1.p3.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/persona&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.13" class="ltx_p"><span id="A10.SS1.p3.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;instruction&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.14" class="ltx_p"><span id="A10.SS1.p3.pic1.2.14.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Goal<span id="A10.SS1.p3.pic1.2.14.1.1" class="ltx_text ltx_font_medium">: For the </span>Content Alignment<span id="A10.SS1.p3.pic1.2.14.1.2" class="ltx_text ltx_font_medium"> dimension of this research article, create a set of detailed, concrete, and highly tailored evaluation criteria for the above &lt;task&gt; and &lt;persona&gt;. You need to:</span></span></span>
+<span id="A10.I5" class="ltx_enumerate">
+<span id="A10.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A10.I5.i1.p1.1" class="ltx_p"><span id="A10.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Analyze the Task and Persona</span><span id="A10.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Deeply analyze &lt;task&gt; and &lt;persona&gt; to infer the user’s potential interests, knowledge background, and the depth and breadth of content they may prefer.</span></span>
+</span></span>
+<span id="A10.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="A10.I5.i2.p1.1" class="ltx_p"><span id="A10.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Formulate Criteria</span><span id="A10.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Based on your analysis, propose specific evaluation criteria that focus on whether the report’s content matches the user’s interest points and knowledge level.</span></span>
+</span></span>
+<span id="A10.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A10.I5.i3.p1" class="ltx_para ltx_noindent">
+<span id="A10.I5.i3.p1.1" class="ltx_p"><span id="A10.I5.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Provide Explanations</span><span id="A10.I5.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: For each criterion, provide a brief explanation (</span><span id="A10.I5.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">explanation</span><span id="A10.I5.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">) explaining why it is important for evaluating the content alignment for this &lt;task&gt;.</span></span>
+</span></span>
+<span id="A10.I5.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A10.I5.i4.p1" class="ltx_para ltx_noindent">
+<span id="A10.I5.i4.p1.1" class="ltx_p"><span id="A10.I5.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Assign Weights</span><span id="A10.I5.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Assign a reasonable weight to each criterion (</span><span id="A10.I5.i4.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">weight</span><span id="A10.I5.i4.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">), ensuring that the sum of all weights equals exactly 1.0. The weight allocation should logically reflect the personalization-first principle: criteria directly tied to unique personal traits, exclusive preferences, or specific contextual needs in the user persona should receive higher weights, as they are key to achieving true personalized content alignment.</span></span>
+</span></span>
+<span id="A10.I5.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A10.I5.i5.p1" class="ltx_para">
+<span id="A10.I5.i5.p1.1" class="ltx_p"><span id="A10.I5.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Avoid Overlap</span><span id="A10.I5.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Make sure the evaluation criteria focus solely on the </span><span id="A10.I5.i5.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Content Alignment</span><span id="A10.I5.i5.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> dimension, avoiding overlap with other dimensions such as Goal Alignment, Expression Style Alignment, and Practicality/Actionability.</span></span>
+</span></span>
+</span>
+<span id="A10.SS1.p3.pic1.2.15" class="ltx_p"><span id="A10.SS1.p3.pic1.2.15.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Core Requirements<span id="A10.SS1.p3.pic1.2.15.1.1" class="ltx_text ltx_font_medium">:</span></span></span>
+<span id="A10.I6" class="ltx_enumerate">
+<span id="A10.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I6.i1.p1" class="ltx_para ltx_noindent">
+<span id="A10.I6.i1.p1.1" class="ltx_p"><span id="A10.I6.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Strongly Linked to the Persona</span><span id="A10.I6.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: The analysis, criteria, explanations, and weights must be directly connected to the user’s interests, knowledge background, or content preferences.</span></span>
+</span></span>
+<span id="A10.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I6.i2.p1" class="ltx_para ltx_noindent">
+<span id="A10.I6.i2.p1.1" class="ltx_p"><span id="A10.I6.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Focus on Content Selection and Depth</span><span id="A10.I6.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: The criteria should assess whether the choice of content is precise and whether the depth is appropriate, rather than merely evaluating whether information is presented.</span></span>
+</span></span>
+<span id="A10.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A10.I6.i3.p1" class="ltx_para ltx_noindent">
+<span id="A10.I6.i3.p1.1" class="ltx_p"><span id="A10.I6.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Provide Sufficient Rationale</span><span id="A10.I6.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: The &lt;analysis&gt; section must clearly articulate the overall reasoning behind formulating these criteria and weights, linking them to &lt;task&gt; and &lt;persona&gt;. Each </span><span id="A10.I6.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">explanation</span><span id="A10.I6.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> must clarify why the individual criterion is relevant.</span></span>
+</span></span>
+<span id="A10.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A10.I6.i4.p1" class="ltx_para ltx_noindent">
+<span id="A10.I6.i4.p1.1" class="ltx_p"><span id="A10.I6.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reasonable Weighting</span><span id="A10.I6.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: The weight distribution should be logical, reflecting the relative importance of each criterion in measuring content alignment, with particular emphasis on giving higher priority to personalized aspects.</span></span>
+</span></span>
+<span id="A10.I6.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A10.I6.i5.p1" class="ltx_para">
+<span id="A10.I6.i5.p1.1" class="ltx_p"><span id="A10.I6.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Standardized Output Format</span><span id="A10.I6.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Strictly follow the format below — output the &lt;analysis&gt; text first, immediately followed by &lt;json_output&gt;.</span></span>
+</span></span>
+</span>
+<span id="A10.SS1.p3.pic1.2.16" class="ltx_p"><span id="A10.SS1.p3.pic1.2.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/instruction&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.17" class="ltx_p"><span id="A10.SS1.p3.pic1.2.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;example_rational&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.18" class="ltx_p"><span id="A10.SS1.p3.pic1.2.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">The following example demonstrates <span id="A10.SS1.p3.pic1.2.18.1.1" class="ltx_text ltx_font_bold">how to formulate content alignment evaluation criteria based on the task requirements and user persona</span>. Pay close attention to the <span id="A10.SS1.p3.pic1.2.18.1.2" class="ltx_text ltx_font_bold">thinking process and analytical approach</span> in this example, rather than simply copying the content or weight values.</span></span>
+<span id="A10.SS1.p3.pic1.2.19" class="ltx_p"><span id="A10.SS1.p3.pic1.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/example_rational&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.20" class="ltx_p"><span id="A10.SS1.p3.pic1.2.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">…</span></span>
+<span id="A10.SS1.p3.pic1.2.21" class="ltx_p"><span id="A10.SS1.p3.pic1.2.21.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please strictly follow the above instructions and methodology. Now, for the following specific task, start your work:</span></span>
+<span id="A10.SS1.p3.pic1.2.22" class="ltx_p"><span id="A10.SS1.p3.pic1.2.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;task&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.23" class="ltx_p"><span id="A10.SS1.p3.pic1.2.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{task_prompt}”</span></span>
+<span id="A10.SS1.p3.pic1.2.24" class="ltx_p"><span id="A10.SS1.p3.pic1.2.24.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/task&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.25" class="ltx_p"><span id="A10.SS1.p3.pic1.2.25.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;persona&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.26" class="ltx_p"><span id="A10.SS1.p3.pic1.2.26.1" class="ltx_text" style="--ltx-fg-color:#000000;">“{persona_prompt}”</span></span>
+<span id="A10.SS1.p3.pic1.2.27" class="ltx_p"><span id="A10.SS1.p3.pic1.2.27.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/persona&gt;</span></span>
+<span id="A10.SS1.p3.pic1.2.28" class="ltx_p"><span id="A10.SS1.p3.pic1.2.28.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please output your &lt;analysis&gt; and &lt;json_output&gt;.</span></span>
+<span id="A10.SS1.p3.pic1.2.29" class="ltx_p"><span id="A10.SS1.p3.pic1.2.29.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/user_prompt&gt;</span></span>
+</span></span></span></foreignobject></g></g></svg>

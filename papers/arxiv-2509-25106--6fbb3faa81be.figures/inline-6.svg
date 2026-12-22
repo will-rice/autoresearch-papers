@@ -1,0 +1,42 @@
+<svg id="A10.SS2.p1.pic1" class="ltx_picture" height="1291.49" overflow="visible" version="1.1" viewbox="0 0 550 1291.49" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1291.49) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1285.59 C 0 1288.85 2.64 1291.49 5.91 1291.49 L 544.09 1291.49 C 547.36 1291.49 550 1288.85 550 1285.59 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1267.38 L 548.03 1267.38 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1275.98)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS2.p1.pic1.1.1" class="ltx_p"><span id="A10.SS2.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Quality Dimension Weights Allocation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:89.5em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1241.81" overflow="visible" transform="matrix(1 0 0 -1 0 1238.35)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A10.SS2.p1.pic1.2.1" class="ltx_p"><span id="A10.SS2.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an experienced expert in evaluating research reports. You excel at deeply understanding the goals, challenges, and core value points of a given research task, and setting dynamic, reasonable, and well-justified dimension weights for subsequent report quality evaluations.
+<br class="ltx_break">&lt;/system_role&gt;
+<br class="ltx_break" style="--ltx-break-space:10.0pt;"></span></span>
+<span id="A10.SS2.p1.pic1.2.2" class="ltx_p"><span id="A10.SS2.p1.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;user_prompt&gt;
+<br class="ltx_break">Here is a deep research task as follows:
+<br class="ltx_break">&lt;task&gt;
+<br class="ltx_break">“{task_prompt}”
+<br class="ltx_break">&lt;/task&gt;
+<br class="ltx_break" style="--ltx-break-space:10.0pt;"></span></span>
+<span id="A10.SS2.p1.pic1.2.3" class="ltx_p"><span id="A10.SS2.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;instruction&gt;
+<br class="ltx_break">Background: The research team will conduct an in-depth and comprehensive investigation based on the above &lt;task&gt; and eventually produce a high-quality research report.
+<br class="ltx_break">Your Task: As an evaluation expert, you need to set the evaluation dimension weights specifically for this &lt;task&gt;. The evaluation will be carried out around the following three dimensions:
+<br class="ltx_break">1. Depth &amp; Insight: Whether the report provides sufficient depth and unique insights.
+<br class="ltx_break">2. Logical Coherence: Whether the report’s reasoning framework is rigorous and its logical derivation coherent.
+<br class="ltx_break">3. Clarity &amp; Readability: Whether the report’s language, information presentation, and formatting are clear and easy to understand, allowing readers to absorb the content smoothly.
+<br class="ltx_break" style="--ltx-break-space:10.0pt;"></span></span>
+<span id="A10.SS2.p1.pic1.2.4" class="ltx_p"><span id="A10.SS2.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluation Formula: Total Score = (Depth &amp; Insight * weight<sub id="A10.SS2.p1.pic1.2.4.1.1" class="ltx_sub"><span id="A10.SS2.p1.pic1.2.4.1.1.1" class="ltx_text ltx_font_italic">1</span></sub>) + (Logical Coherence * weight<sub id="A10.SS2.p1.pic1.2.4.1.2" class="ltx_sub"><span id="A10.SS2.p1.pic1.2.4.1.2.1" class="ltx_text ltx_font_italic">2</span></sub>) + (Clarity &amp; Readability * weight<sub id="A10.SS2.p1.pic1.2.4.1.3" class="ltx_sub"><span id="A10.SS2.p1.pic1.2.4.1.3.1" class="ltx_text ltx_font_italic">3</span></sub>). (Note: The sum of all weights must equal exactly 1.0)
+<br class="ltx_break" style="--ltx-break-space:10.0pt;"></span></span>
+<span id="A10.SS2.p1.pic1.2.5" class="ltx_p"><span id="A10.SS2.p1.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Core Requirements:
+<br class="ltx_break">1. Analyze the Task in Depth: Carefully study the &lt;task&gt; content, implicit objectives, potential challenges, and the core value of the deliverable.
+<br class="ltx_break">2. Dynamically Allocate Weights: Based on your analysis, assign weights to the three dimensions (use decimals between 0 and 1, e.g., 0.4). The key is to understand that different tasks emphasize different aspects — weights must be adjusted flexibly based on task characteristics, rather than being fixed.
+<br class="ltx_break">3. Explain the Allocation Rationale: Your analysis (&lt;analysis&gt;) must clearly and specifically explain why each dimension is given its corresponding weight and directly link your reasoning to the requirements and characteristics of &lt;task&gt;. This is the key criterion for evaluating your work quality.
+<br class="ltx_break">4. Standardized Output Format: Strictly follow the example format below — first output the detailed rationale in &lt;analysis&gt;, then provide the weight allocation result in &lt;json_output&gt;.
+<br class="ltx_break" style="--ltx-break-space:10.0pt;">
+&lt;/instruction&gt;
+<br class="ltx_break" style="--ltx-break-space:10.0pt;"></span></span>
+<span id="A10.SS2.p1.pic1.2.6" class="ltx_p"><span id="A10.SS2.p1.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;examples_rationale&gt;
+<br class="ltx_break">Below are two examples, which demonstrate how to adjust dimension weights according to the nature of the task and explain the reasoning. Please focus on learning the thinking process and analytical approach shown in the examples, rather than simply copying their content or numerical values.
+<br class="ltx_break">&lt;/examples_rationale&gt;</span></span>
+<span id="A10.SS2.p1.pic1.2.7" class="ltx_p"><span id="A10.SS2.p1.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">…</span></span>
+<span id="A10.SS2.p1.pic1.2.8" class="ltx_p"><span id="A10.SS2.p1.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please strictly follow the above instructions and methodology. Now, for the following specific task, begin your work:
+<br class="ltx_break">&lt;task&gt;
+<br class="ltx_break">“{task_prompt}”
+<br class="ltx_break">&lt;/task&gt;
+<br class="ltx_break">Please output your &lt;analysis&gt; and &lt;json_output&gt;.
+<br class="ltx_break">&lt;/user_prompt&gt;</span></span>
+</span></span></span></foreignobject></g></g></svg>

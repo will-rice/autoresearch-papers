@@ -1,0 +1,87 @@
+<svg id="A9.p2.pic1" class="ltx_picture" height="1322.55" overflow="visible" version="1.1" viewbox="0 0 550 1322.55" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1322.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1316.65 C 0 1319.91 2.64 1322.55 5.91 1322.55 L 544.09 1322.55 C 547.36 1322.55 550 1319.91 550 1316.65 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1301.13 L 548.03 1301.13 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1307.04)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A9.p2.pic1.1.1" class="ltx_p"><span id="A9.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Data Annotation Protocol</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 139.62)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:83.09em;--ltx-fo-depth:9.09em;font-size:10pt;" height="1275.56" overflow="visible" transform="matrix(1 0 0 -1 0 1149.71)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A9.p2.pic1.2.1" class="ltx_p"><span id="A9.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Objective<span id="A9.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">The core of this task is to simulate the behavior of a specific user persona by collecting various types of information that this user would likely encounter, consume, or generate in their daily life. The final goal is to create a high-quality <span id="A9.p2.pic1.2.1.1.1.1" class="ltx_text ltx_font_italic">memory</span> database for each persona that accurately reflects their unique characteristics.</span></span></span>
+<span id="A9.p2.pic1.2.2" class="ltx_p"><span id="A9.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Core Quality Standard: Reversibility<span id="A9.p2.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p2.pic1.2.3" class="ltx_p"><span id="A9.p2.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">This is the most critical quality standard for this task. Every piece of data you collect must clearly point to a specific trait of the user persona.</span></span>
+<span id="A9.I1" class="ltx_itemize">
+<span id="A9.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Verification Method:</span><span id="A9.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> After collection, review all data and assess whether its content is sufficient to reverse-infer the user’s key persona traits, such as their profession, interests, and personality.</span></span>
+</span></span>
+<span id="A9.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Acceptance Criteria:</span><span id="A9.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> All collected data must pass the </span><span id="A9.I1.i2.p1.1.3" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">reversibility</span><span id="A9.I1.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> test to be considered high-quality. If the data is too generic and the persona cannot be inferred from it, the data will be deemed non-compliant.</span></span>
+</span></span>
+</span>
+<span id="A9.p2.pic1.2.4" class="ltx_p"><span id="A9.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Collection Based on Persona Preferences<span id="A9.p2.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A9.I2" class="ltx_itemize">
+<span id="A9.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I2.i1.p1.1" class="ltx_p"><span id="A9.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Carefully read every preference tag in the user persona description.</span></span>
+</span></span>
+<span id="A9.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i2.p1" class="ltx_para">
+<span id="A9.I2.i2.p1.1" class="ltx_p"><span id="A9.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For each preference, collect </span><span id="A9.I2.i2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">at least five</span><span id="A9.I2.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> pieces of related content.</span></span>
+</span></span>
+</span>
+<span id="A9.p2.pic1.2.5" class="ltx_p"><span id="A9.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Ensure Diversity of Sources and Types<span id="A9.p2.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A9.I3" class="ltx_itemize">
+<span id="A9.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I3.i1.p1.1" class="ltx_p"><span id="A9.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Source Diversity:</span><span id="A9.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Do not limit collection to a single platform. Data can be gathered from various apps (e.g., Twitter, Instagram, Reddit), websites, forums, etc.</span></span>
+</span></span>
+<span id="A9.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I3.i2.p1.1" class="ltx_p"><span id="A9.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Type Diversity:</span><span id="A9.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Diversify the format of the data you collect. Examples include:</span></span>
+<span id="A9.I3.i2.I1" class="ltx_itemize">
+<span id="A9.I3.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I3.i2.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I3.i2.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I3.i2.I1.i1.p1.1" class="ltx_p"><span id="A9.I3.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Screenshots of social media posts.</span></span>
+</span></span>
+<span id="A9.I3.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I3.i2.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I3.i2.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I3.i2.I1.i2.p1.1" class="ltx_p"><span id="A9.I3.i2.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Screenshots of conversations with friends (that reflect opinions or preferences).</span></span>
+</span></span>
+<span id="A9.I3.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I3.i2.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I3.i2.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A9.I3.i2.I1.i3.p1.1" class="ltx_p"><span id="A9.I3.i2.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Links and titles of articles, news, or videos.</span></span>
+</span></span>
+<span id="A9.I3.i2.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I3.i2.I1.i4.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I3.i2.I1.i4.p1" class="ltx_para">
+<span id="A9.I3.i2.I1.i4.p1.1" class="ltx_p"><span id="A9.I3.i2.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Screenshots of purchase histories or product reviews.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A9.p2.pic1.2.6" class="ltx_p"><span id="A9.p2.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Requirement for Conversational Content
+<br class="ltx_break"><span id="A9.p2.pic1.2.6.1.1" class="ltx_text ltx_font_medium">Between 20% and 50% of the total data collected for each user should be in a conversational format. This helps to more vividly showcase the user’s personality and communication habits.</span></span></span>
+<span id="A9.p2.pic1.2.7" class="ltx_p"><span id="A9.p2.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Add Reasonable Noise for Authenticity
+<br class="ltx_break"><span id="A9.p2.pic1.2.7.1.1" class="ltx_text ltx_font_medium">The content you collect does not need to be an exact match to the persona’s description. You can add relevant and reasonable details or <span id="A9.p2.pic1.2.7.1.1.1" class="ltx_text ltx_font_italic">noise</span> to make the data appear more authentic, as if generated by a real user.</span></span></span>
+<span id="A9.I4" class="ltx_itemize">
+<span id="A9.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I4.i1.p1.1" class="ltx_p"><span id="A9.I4.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example:</span><span id="A9.I4.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> If the persona </span><span id="A9.I4.i1.p1.1.3" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">likes basketball</span><span id="A9.I4.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">, you could collect a news article about a recent Lakers game or a screenshot of a conversation with a friend debating whether Jordan or LeBron is the better player.</span></span>
+</span></span>
+<span id="A9.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I4.i2.p1" class="ltx_para">
+<span id="A9.I4.i2.p1.1" class="ltx_p"><span id="A9.I4.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Note:</span><span id="A9.I4.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Any added </span><span id="A9.I4.i2.p1.1.3" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">noise</span><span id="A9.I4.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> must not contradict other defined attributes in the persona, such as spending habits, personality, or profession.</span></span>
+</span></span>
+</span>
+<span id="A9.p2.pic1.2.8" class="ltx_p"><span id="A9.p2.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Quantity vs. Quality
+<br class="ltx_break"><span id="A9.p2.pic1.2.8.1.1" class="ltx_text ltx_font_medium">There are no strict quantitative requirements for data collection. Please prioritize quality and collect as much rich data as possible. Quality always takes precedence over quantity.</span></span></span>
+<span id="A9.p2.pic1.2.9" class="ltx_p"><span id="A9.p2.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Deliverables and Annotation Requirements<span id="A9.p2.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A9.I5" class="ltx_itemize">
+<span id="A9.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I5.i1.p1.1" class="ltx_p"><span id="A9.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Deliverable:</span><span id="A9.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> For each user persona, export a separate </span><span id="A9.I5.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">aimemory</span><span id="A9.I5.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> database file.</span></span>
+</span></span>
+<span id="A9.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I5.i2.p1" class="ltx_para">
+<span id="A9.I5.i2.p1.1" class="ltx_p"><span id="A9.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Content Annotation:</span><span id="A9.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> During collection, each piece of content must be given a clear title and be correctly associated with its corresponding persona.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

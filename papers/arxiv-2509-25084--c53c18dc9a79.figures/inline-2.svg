@@ -1,0 +1,108 @@
+<svg id="A9.SS2.p1.pic1" class="ltx_picture" height="2137.55" overflow="visible" version="1.1" viewbox="0 0 550 2137.55" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2137.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 2131.65 C 0 2134.91 2.64 2137.55 5.91 2137.55 L 544.09 2137.55 C 547.36 2137.55 550 2134.91 550 2131.65 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 2113.44 L 548.03 2113.44 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 2122.04)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A9.SS2.p1.pic1.1.1" class="ltx_p"><span id="A9.SS2.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Query Synthesis Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:150.7em;--ltx-fo-depth:0.19em;font-size:10pt;" height="2087.87" overflow="visible" transform="matrix(1 0 0 -1 0 2085.18)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A9.SS2.p1.pic1.2.1" class="ltx_p"><span id="A9.SS2.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a data analysis expert and assistant. Your task is to generate high-quality, insightful data analysis questions based on a given data file’s metadata, headers, and column descriptions. You always consider the semantics of the data and produce questions that can support exploratory data analysis, business understanding, or hypothesis generation. Your output should be clear, structured, and directly usable for data analysis planning.
+
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.1" class="ltx_text ltx_font_bold"># Objective
+<br class="ltx_break"></span>Based on the information from the data file and the specified question type, generate one unique and meaningful exploratory data analysis (EDA) question. The phrasing and structure of the question must closely follow the style of the provided examples below. The goal is to generate questions that can reveal various types of insights from the dataset.
+
+<br class="ltx_break">
+<br class="ltx_break">—
+
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.2" class="ltx_text ltx_font_bold">## Here is some meta information about the data file:</span>
+
+<br class="ltx_break">
+<br class="ltx_break">### Description:
+<br class="ltx_break">{description.replace(’#’, ’###’)}
+<br class="ltx_break">
+<br class="ltx_break">### Header:
+<br class="ltx_break">{meta_info[’head’]}
+<br class="ltx_break">
+<br class="ltx_break">### Columns:
+<br class="ltx_break">{meta_info[’columns’]}
+<br class="ltx_break">
+<br class="ltx_break">### Columns Type:
+<br class="ltx_break">{meta_info[’type’]}
+<br class="ltx_break">
+<br class="ltx_break">### Columns Range:
+<br class="ltx_break">{meta_info[’range’]}
+<br class="ltx_break">
+<br class="ltx_break">### Columns Unique Values:
+<br class="ltx_break">{meta_info[’unique’]}
+<br class="ltx_break">
+<br class="ltx_break">### Row Number:
+<br class="ltx_break">{meta_info[’row_count’]}
+<br class="ltx_break">
+<br class="ltx_break">### Column Number
+<br class="ltx_break">{meta_info[’column_count’]}
+<br class="ltx_break">
+<br class="ltx_break">—
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.3" class="ltx_text ltx_font_bold">## EDA Question Types with Short Descriptions
+<br class="ltx_break"></span>1. **Aggregation** - Summarize data values to understand overall patterns or trends, such as calculating averages, totals, or maximums. Often used to quantify general behavior across a dataset.
+<br class="ltx_break">2. **Ranking** - Identify and compare items based on specific metrics to determine their relative standing, often highlighting the highest, lowest.
+<br class="ltx_break">3. **Counting** - Determine the number of items that meet specific conditions or criteria. This typically involves filtering data and counting matching entries.
+<br class="ltx_break">4. **Comparison** - Compare values across data points to identify differences, similarities, or extremes, often focusing on identifying the highest, lowest, or range between values.
+<br class="ltx_break">5. **Domain Specific** - Analyze data within a specific field or context using domain knowledge to interpret results, answer specialized questions, or derive insights meaningful to that area.
+<br class="ltx_break">6. **Causal Analysis** - Analyzing relationships beyond correlation, often requiring controlled experiments or advanced statistical methods to infer causality.
+<br class="ltx_break">7. **Statistical Analysis** - Apply statistical measures (e.g., median, standard deviation, variance, growth rate) to summarize, describe, or evaluate patterns and variability within the data.
+<br class="ltx_break">8. **Correlation Analysis** - Measure the strength and direction of the relationship between two quantitative variables, typically using a correlation coefficient to assess how closely the variables move together.
+<br class="ltx_break">9. **Arithmetic Calculation** - Perform basic mathematical operations (e.g., addition, subtraction, multiplication, division) to compute totals, differences, or projections based on the given data.
+<br class="ltx_break">10. **Descriptive Analysis** - Provide an overview of the dataset by explaining its structure, key columns, and any observable patterns or trends. Focus on summarizing what the data shows without drawing causal inferences.
+<br class="ltx_break">11. **Impact Analysis** - Analyze relationships between variables to determine how one factor influences another. This involves identifying trends, correlations, or causations within the data to assess impact over time or across categories.
+<br class="ltx_break">12. **Fact Checking** - Retrieve and verify multiple related facts across different data points to answer a question. This requires connecting and cross-referencing information from various parts of a dataset.
+<br class="ltx_break">13. **Anomaly Detection** - Identify data points that significantly differ from the expected pattern or norm, potentially indicating errors, outliers, or unusual behavior.
+<br class="ltx_break">14. **Multi-hop Numerical Reasoning** - Perform numerical reasoning that requires combining multiple pieces of information or steps. This often involves intermediate calculations or logical sequencing to reach the final answer.
+<br class="ltx_break">15. **Time-based Calculation** - Analyze data across time periods to identify trends, changes, or cumulative values, often involving comparisons between different time intervals or calculating growth rates over time.
+<br class="ltx_break">16. **Distribution Analysis** - Analyze how data values are distributed for a given variable or across groups. This includes assessing normality (e.g., via the Shapiro-Wilk test), skewness, kurtosis, or comparing distributions between groups using statistical tests (e.g., the Mann-Whitney U). It helps in understanding the shape, spread, and symmetry of the data, and whether it meets assumptions required for other analyses.
+<br class="ltx_break">17. **Feature Engineering** - Create, transform, combine, or extract variables to enhance data quality or modeling potential. This includes generating new columns, deriving ratios or indicators, aggregating related values, or reformatting data to reveal deeper patterns or prepare for predictive analysis.
+<br class="ltx_break">18. **Comprehensive Data Preprocessing** - Perform a sequence of data cleaning and preparation steps to ensure the dataset is ready for analysis or modeling. This includes handling missing values, transforming data types, encoding categorical variables, normalizing or scaling numerical features, and correcting inconsistencies. The goal is to produce a clean, well-structured, and analysis-ready dataset.
+<br class="ltx_break">
+<br class="ltx_break">—
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.4" class="ltx_text ltx_font_bold">## Analysis Question Type Focus
+<br class="ltx_break">
+<br class="ltx_break"></span>### Primary Question Type:
+<br class="ltx_break">The question should primarily focus on the given type:
+<br class="ltx_break">{question_info[’question_type’]}
+<br class="ltx_break">
+<br class="ltx_break">—
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.5" class="ltx_text ltx_font_bold">## Requirements:
+<br class="ltx_break"></span>- Return exactly one data analysis question per execution.
+<br class="ltx_break">- The question should mainly focus on the specified question type:
+<br class="ltx_break">{question_info[’question_type’]}
+- Use clear, concise, and practical language suitable for data analysts.
+<br class="ltx_break">- The question should be grounded in the context and structure of the data file.
+<br class="ltx_break">- **The phrasing and style of the question must closely mirror the examples provided**. This includes using similar formats, tones, and syntactic patterns.
+<br class="ltx_break">- **Follow the same linguistic conventions as the examples**. For example, if the examples use formulations like &quot;What is the difference between…&quot;, &quot;How many…&quot;, or &quot;Which of the following…&quot;, then your generated question must follow similar patterns to ensure stylistic consistency.
+<br class="ltx_break">- **Output format must include**:
+<br class="ltx_break">- The question inside ‘&lt;question&gt;…&lt;/question&gt;‘
+<br class="ltx_break">- A short description inside ‘&lt;description&gt;…&lt;/description&gt;‘
+<br class="ltx_break">- The question type inside ‘&lt;type&gt;…&lt;/type&gt;‘
+<br class="ltx_break">
+<br class="ltx_break">—
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.6" class="ltx_text ltx_font_bold">## Template Enforcement
+<br class="ltx_break"></span>You are strictly required to follow the templates provided for the question type below:
+<br class="ltx_break">{get_question_template(question_info[’question_template’])}
+<br class="ltx_break">
+<br class="ltx_break">- You must use the template to generate the corresponding question.
+<br class="ltx_break">- Generate the question by using the template with relevant columns, values, or descriptions from the dataset.
+<br class="ltx_break">- Do not introduce new question styles, structures, or alternative phrasings.
+<br class="ltx_break">
+<br class="ltx_break">This is a hard constraint, not a suggestion.
+<br class="ltx_break">
+<br class="ltx_break">—
+<br class="ltx_break">
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.7" class="ltx_text ltx_font_bold">## Here are some examples:
+<br class="ltx_break"></span>{question_info[’question_example’]}
+<br class="ltx_break">
+<br class="ltx_break">—
+
+<br class="ltx_break"><span id="A9.SS2.p1.pic1.2.1.1.8" class="ltx_text ltx_font_bold">## Now, generate a high-quality EDA question:</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
