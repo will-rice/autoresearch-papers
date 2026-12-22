@@ -1,0 +1,71 @@
+<svg id="A9.F19.pic1" class="ltx_picture" height="775.76" overflow="visible" version="1.1" viewbox="0 0 653.15 775.76" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,775.76) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 775.76 L 653.15 775.76 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 753.22 L 651.18 753.22 L 651.18 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 18.96 761.03)"><foreignobject style="--ltx-fo-width:38.66em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="534.95"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.F19.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.66em;">
+<span id="A9.F19.pic1.1.1" class="ltx_p"><span id="A9.F19.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Evaluat Practicality and Scientific Validity Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 18.96 15.68)"><foreignobject style="--ltx-fo-width:44.46em;--ltx-fo-height:52.51em;--ltx-fo-depth:0.19em;font-size:10pt;" height="729.22" overflow="visible" transform="matrix(1 0 0 -1 0 726.53)" width="615.2"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.F19.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.46em;">
+<span id="A9.F19.pic1.2.1" class="ltx_p"><span id="A9.F19.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[SYSTEM]
+<br class="ltx_break"><span id="A9.F19.pic1.2.1.1.1" class="ltx_text ltx_font_medium">Your task is to evaluate the rigor and rationality of the given modeling paper in mathematical modeling, particularly focusing on the assumptions and rationality.</span></span></span>
+<span id="A9.F19.pic1.2.2" class="ltx_p"><span id="A9.F19.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Criteria<span id="A9.F19.pic1.2.2.1.1" class="ltx_text ltx_font_medium">:</span></span></span>
+<span id="A9.F19.pic1.2.3" class="ltx_p"><span id="A9.F19.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">### 2. Rigor and Rationality of Modeling<span id="A9.F19.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A9.F19.pic1.2.4" class="ltx_p"><span id="A9.F19.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">#### 2.1 Assumptions
+<br class="ltx_break"><span id="A9.F19.pic1.2.4.1.1" class="ltx_text ltx_font_medium">Clear and explicit. These assumptions are the foundation of the model and need to be rigorously justified.</span></span></span>
+<span id="A9.I7" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I7.i1.p1" class="ltx_para">
+<span id="A9.I7.i1.p1.1" class="ltx_p"><span id="A9.I7.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Are the model assumptions clearly explained?</span></span>
+</span></span>
+<span id="A9.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I7.i2.p1" class="ltx_para">
+<span id="A9.I7.i2.p1.1" class="ltx_p"><span id="A9.I7.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Are the assumptions reasonable and consistent with the background of the actual problem?</span></span>
+</span></span>
+<span id="A9.I7.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I7.i3.p1" class="ltx_para">
+<span id="A9.I7.i3.p1.1" class="ltx_p"><span id="A9.I7.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Is the rationality and impact of the assumptions considered?</span></span>
+</span></span>
+</span>
+<span id="A9.F19.pic1.2.5" class="ltx_p"><span id="A9.F19.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scoring Criteria<span id="A9.F19.pic1.2.5.1.1" class="ltx_text ltx_font_medium">:
+<br class="ltx_break">1–2 = Completely unreasonable; 3–4 = Partially reasonable; 5–6 = Average; 7–8 = Reasonable; 9–10 = Very reasonable.</span></span></span>
+<span id="A9.F19.pic1.2.6" class="ltx_p"><span id="A9.F19.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">#### 2.2 Rationality
+<br class="ltx_break"><span id="A9.F19.pic1.2.6.1.1" class="ltx_text ltx_font_medium">The rationality of the model is key to evaluation. Evaluation criteria can include: whether an appropriate model is chosen, whether the model can realistically reflect the problem, etc.</span></span></span>
+<span id="A9.I8" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I8.i1.p1" class="ltx_para">
+<span id="A9.I8.i1.p1.1" class="ltx_p"><span id="A9.I8.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Has the model chosen appropriate methods and metrics?</span></span>
+</span></span>
+<span id="A9.I8.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I8.i2.p1" class="ltx_para">
+<span id="A9.I8.i2.p1.1" class="ltx_p"><span id="A9.I8.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does the structure of the model scientifically reflect the actual problem?</span></span>
+</span></span>
+</span>
+<span id="A9.F19.pic1.2.7" class="ltx_p"><span id="A9.F19.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scoring Criteria<span id="A9.F19.pic1.2.7.1.1" class="ltx_text ltx_font_medium">:
+<br class="ltx_break">1–2 = Completely unreasonable; 3–4 = Partially reasonable; 5–6 = Average; 7–8 = Reasonable; 9–10 = Very reasonable.</span></span></span>
+<span id="A9.F19.pic1.2.8" class="ltx_p"><span id="A9.F19.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format<span id="A9.F19.pic1.2.8.1.1" class="ltx_text ltx_font_medium">:
+<br class="ltx_break">Example:</span></span></span><pre id="A9.F19.pic1.2.9" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+\#\#\# 2.1 Assumptions
+
+**Evaluation:**
+
+The assumptions are crucial for model building, but the modeling analysis does
+not describe the assumptions in sufficient detail. The rationality and impact of
+the assumptions are not fully justified... [omitted for brevity] ...making the
+foundation of the model less robust.
+**Score:**
+&lt;reason&gt; The model assumptions are not clear enough... &lt;/reason&gt;
+&lt;score&gt; 3 &lt;/score&gt;
+\#\#\# 2.2 Rationality
+
+**Evaluation:**
+
+The rationality of the model is average... [omitted for brevity]
+**Score:**
+&lt;reason&gt; The rationality of the model is average... &lt;/reason&gt;
+&lt;score&gt; 5 &lt;/score&gt;
+</pre>
+<span id="A9.F19.pic1.2.10" class="ltx_p"><span id="A9.F19.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please objectively and detailedly evaluate the rigor and rationality of the modeling according to the above evaluation criteria, and give the final score and reason.</span></span>
+<span id="A9.F19.pic1.2.11" class="ltx_p"><span id="A9.F19.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[USER]
+<br class="ltx_break"><span id="A9.F19.pic1.2.11.1.1" class="ltx_text ltx_font_medium">Please evaluate the practicality and scientificity of the following statistical modeling paper:</span></span></span>
+<span id="A9.F19.pic1.2.12" class="ltx_p"><span id="A9.F19.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{writing}<span id="A9.F19.pic1.2.12.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A9.F19.pic1.2.13" class="ltx_p"><span id="A9.F19.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide scores and explanations for each component.</span></span>
+<span id="A9.F19.pic1.2.14" class="ltx_p"><span id="A9.F19.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your Response:</span></span>
+</span></span></span></foreignobject></g></g></svg>
