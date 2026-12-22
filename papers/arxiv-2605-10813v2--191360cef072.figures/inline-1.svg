@@ -1,0 +1,79 @@
+<svg id="S4.SS2.SSS4.p2.pic1" class="ltx_picture" height="980.95" overflow="visible" version="1.1" viewbox="0 0 613.78 980.95" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,980.95) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 977.49 C 0 979.4 1.55 980.95 3.46 980.95 L 610.32 980.95 C 612.23 980.95 613.78 979.4 613.78 977.49 L 613.78 3.46 C 613.78 1.55 612.23 0 610.32 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 960.62 L 613.09 960.62 L 613.09 3.46 C 613.09 1.93 611.85 0.69 610.32 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 967.67)"><foreignobject style="--ltx-fo-width:39.9em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="552.1"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.SS2.SSS4.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.9em;">
+<span id="S4.SS2.SSS4.p2.pic1.1.1" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Role-play prompt for benchmark topic generation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 15.35)"><foreignobject style="--ltx-fo-width:45.94em;--ltx-fo-height:67.43em;--ltx-fo-depth:0.18em;font-size:10pt;" height="935.46" overflow="visible" transform="matrix(1 0 0 -1 0 933.04)" width="635.68"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.SS2.SSS4.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.94em;">
+<span id="S4.SS2.SSS4.p2.pic1.2.1" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.2.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You are helping construct a benchmark suite for evaluating autonomous research agents. Generate 20 realistic research task specifications across the following seven domains: NLP, Computer Vision, Multimodal Learning, Tabular ML, Time Series, Graph ML, and Audio.</span></span>
+<span id="S4.SS2.SSS4.p2.pic1.2.2" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Each task should represent a concrete research topic that a real scientist or practitioner could give to a research collaborator. The goal is to test whether an autonomous research agent can propose, plan, implement, and evaluate a reproducible, benchmark-comparable research idea under explicit user constraints.</span></span>
+<span id="S4.SS2.SSS4.p2.pic1.2.3" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.2.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">For each task, output a JSON object with the following fields:</span></span>
+<span id="S4.I1" class="ltx_itemize">
+<span id="S4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i1.p1.1" class="ltx_p"><span id="S4.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">question_id</span><span id="S4.I1.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a short unique identifier.</span></span>
+</span></span>
+<span id="S4.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i2.p1.1" class="ltx_p"><span id="S4.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">domain</span><span id="S4.I1.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: one of NLP, CV, Multimodal, Tabular ML, Time Series, Graph ML, or Audio.</span></span>
+</span></span>
+<span id="S4.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i3.p1.1" class="ltx_p"><span id="S4.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">difficulty</span><span id="S4.I1.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: use </span><span id="S4.I1.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;incremental_innovation&quot;</span><span id="S4.I1.i3.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="S4.I1.i4" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i4.p1.1" class="ltx_p"><span id="S4.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">background</span><span id="S4.I1.i4.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a short paragraph explaining why this task is meaningful and benchmarkable.</span></span>
+</span></span>
+<span id="S4.I1.i5" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i5.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i5.p1.1" class="ltx_p"><span id="S4.I1.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">problem_statement</span><span id="S4.I1.i5.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a concrete research problem the agent should solve.</span></span>
+</span></span>
+<span id="S4.I1.i6" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i6.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i6.p1.1" class="ltx_p"><span id="S4.I1.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">baselines</span><span id="S4.I1.i6.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a list of standard baselines or reference methods that should be used for comparison.</span></span>
+</span></span>
+<span id="S4.I1.i7" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i7.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i7.p1.1" class="ltx_p"><span id="S4.I1.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">datasets</span><span id="S4.I1.i7.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a list of public datasets or standard benchmarks suitable for quantitative evaluation.</span></span>
+</span></span>
+<span id="S4.I1.i8" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i8.p1" class="ltx_para ltx_noindent">
+<span id="S4.I1.i8.p1.1" class="ltx_p"><span id="S4.I1.i8.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">user_requirements</span><span id="S4.I1.i8.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: explicit user preferences and constraints, such as reproducibility, required ablations, metric reporting, baseline compatibility, or compute budget.</span></span>
+</span></span>
+<span id="S4.I1.i9" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I1.i9.p1" class="ltx_para">
+<span id="S4.I1.i9.p1.1" class="ltx_p"><span id="S4.I1.i9.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">extra_context</span><span id="S4.I1.i9.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: additional practical constraints, such as expected resource budget, implementation feasibility, avoiding private datasets, and requiring clear ablations.</span></span>
+</span></span>
+</span>
+<span id="S4.SS2.SSS4.p2.pic1.2.4" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Construction requirements:<span id="S4.SS2.SSS4.p2.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S4.I2" class="ltx_enumerate">
+<span id="S4.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S4.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i1.p1.1" class="ltx_p"><span id="S4.I2.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Cover all seven domains, with a balanced distribution across NLP, CV, Multimodal Learning, Tabular ML, Time Series, Graph ML, and Audio.</span></span>
+</span></span>
+<span id="S4.I2.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S4.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i2.p1.1" class="ltx_p"><span id="S4.I2.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Every task must be benchmarkable: it must specify public datasets, standard baselines, and evaluation-compatible outputs.</span></span>
+</span></span>
+<span id="S4.I2.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S4.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i3.p1.1" class="ltx_p"><span id="S4.I2.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Prefer tasks with clear quantitative evaluation protocols over open-ended or purely qualitative research questions.</span></span>
+</span></span>
+<span id="S4.I2.i4" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="S4.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i4.p1.1" class="ltx_p"><span id="S4.I2.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Prefer realistic incremental research problems that admit implementable methods, controlled ablations, and fair baseline comparisons.</span></span>
+</span></span>
+<span id="S4.I2.i5" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="S4.I2.i5.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i5.p1.1" class="ltx_p"><span id="S4.I2.i5.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Avoid vague topics, purely theoretical topics, tasks requiring private data, and tasks whose success cannot be measured quantitatively.</span></span>
+</span></span>
+<span id="S4.I2.i6" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="S4.I2.i6.p1" class="ltx_para ltx_noindent">
+<span id="S4.I2.i6.p1.1" class="ltx_p"><span id="S4.I2.i6.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Ensure the topics are compatible with multiple autonomous research-agent baselines: do not rely on NanoResearch-specific mechanisms or proprietary APIs.</span></span>
+</span></span>
+<span id="S4.I2.i7" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="S4.I2.i7.p1" class="ltx_para">
+<span id="S4.I2.i7.p1.1" class="ltx_p"><span id="S4.I2.i7.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Use a unified schema so that downstream systems can parse the topic into selected idea, proposed method, experiment plan, ablations, metrics, and benchmark targets.</span></span>
+</span></span>
+</span>
+<span id="S4.SS2.SSS4.p2.pic1.2.5" class="ltx_p"><span id="S4.SS2.SSS4.p2.pic1.2.5.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Return exactly a JSON list of 20 task objects and no extra commentary.</span></span>
+</span></span></span></foreignobject></g></g></svg>

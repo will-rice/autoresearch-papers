@@ -1,0 +1,43 @@
+<svg id="A4.p4.pic1" class="ltx_picture" height="388.51" overflow="visible" version="1.1" viewbox="0 0 650 388.51" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,388.51) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.7 L 0 383.8 C 0 386.4 2.11 388.51 4.7 388.51 L 645.3 388.51 C 647.89 388.51 650 386.4 650 383.8 L 650 4.7 C 650 2.11 647.89 0 645.3 0 L 4.7 0 C 2.11 0 0 2.11 0 4.7 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 4.7 L 0.55 367.23 L 649.45 367.23 L 649.45 4.7 C 649.45 2.41 647.59 0.55 645.3 0.55 L 4.7 0.55 C 2.41 0.55 0.55 2.41 0.55 4.7 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 374.41)"><foreignobject style="--ltx-fo-width:39.24em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="542.97"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.24em;">
+<span id="A4.p4.pic1.1.1" class="ltx_p"><span id="A4.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Hidden Assumption Extraction and Breaking</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 16.25)"><foreignobject style="--ltx-fo-width:45.13em;--ltx-fo-height:24.48em;--ltx-fo-depth:0.25em;font-size:10pt;" height="342.2" overflow="visible" transform="matrix(1 0 0 -1 0 338.74)" width="624.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.13em;">
+<span id="A4.p4.pic1.2.1" class="ltx_p"><span id="A4.p4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System:<span id="A4.p4.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+You are a top-tier mentor in critical research thinking.</span></span></span>
+<span id="A4.p4.pic1.2.2" class="ltx_p"><span id="A4.p4.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Implicit assumptions are premises that most people in the field never
+question: “Of course we need …” / “All methods rely on …” /
+a design choice never validated by ablations.</span></span>
+<span id="A4.p4.pic1.2.3" class="ltx_p"><span id="A4.p4.pic1.2.3.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Task:<span id="A4.p4.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I5" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A4.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1)</span> 
+<span id="A4.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A4.I5.i1.p1.1" class="ltx_p"><span id="A4.I5.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">List 3–5 implicit assumptions in existing methods
+(be as specific as possible).</span></span>
+</span></span>
+<span id="A4.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2)</span> 
+<span id="A4.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="A4.I5.i2.p1.1" class="ltx_p"><span id="A4.I5.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Pick the single most worth breaking
+(high impact </span><math id="A4.I5.i2.p1.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math><span id="A4.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> technically feasible).</span></span>
+</span></span>
+<span id="A4.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3)</span> 
+<span id="A4.I5.i3.p1" class="ltx_para">
+<span id="A4.I5.i3.p1.1" class="ltx_p"><span id="A4.I5.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Describe what the “new world” looks like after breaking it.</span></span>
+</span></span>
+</span>
+<span id="A4.p4.pic1.2.4" class="ltx_p"><span id="A4.p4.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output strict JSON:</span></span><pre id="A4.p4.pic1.2.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+  &quot;hidden_assumptions&quot;: [
+    &quot;assumption 1&quot;,
+    &quot;assumption 2&quot;,
+    &quot;assumption 3&quot;
+  ],
+  &quot;broken_assumption&quot;:   &quot;the assumption to break (one sentence)&quot;,
+  &quot;breaking_rationale&quot;:  &quot;why it can be broken and what the world
+                          looks like after breaking it&quot;,
+  &quot;novelty_score&quot;:     0.0,
+  &quot;feasibility_score&quot;: 0.0
+}
+</pre>
+<span id="A4.p4.pic1.2.6" class="ltx_p"><span id="A4.p4.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">(<span id="A4.p4.pic1.2.6.1.1" class="ltx_text ltx_font_typewriter">novelty_score</span> and <span id="A4.p4.pic1.2.6.1.2" class="ltx_text ltx_font_typewriter">feasibility_score</span> are floats in <math id="A4.p4.pic1.m1" class="ltx_Math" alttext="[0,1]" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">[</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>.)</span></span>
+</span></span></span></foreignobject></g></g></svg>

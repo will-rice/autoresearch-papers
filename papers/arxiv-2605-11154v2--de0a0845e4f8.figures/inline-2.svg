@@ -1,0 +1,49 @@
+<svg id="S3.SS1.SSS1.p5.pic1" class="ltx_picture" height="432.88" overflow="visible" version="1.1" viewbox="0 0 477.38 432.88" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,432.88) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 13.78 L 0 419.1 C 0 426.71 6.17 432.88 13.78 432.88 L 463.6 432.88 C 471.21 432.88 477.38 426.71 477.38 419.1 L 477.38 13.78 C 477.38 6.17 471.21 0 463.6 0 L 13.78 0 C 6.17 0 0 6.17 0 13.78 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 13.78 L 1.97 408.77 L 475.41 408.77 L 475.41 13.78 C 475.41 7.26 470.12 1.97 463.6 1.97 L 13.78 1.97 C 7.26 1.97 1.97 7.26 1.97 13.78 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 417.37)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS1.SSS1.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="S3.SS1.SSS1.p5.pic1.1.1" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">System Prompt for Algorithm Extraction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.89)"><foreignobject style="--ltx-fo-width:33.91em;--ltx-fo-height:27.47em;--ltx-fo-depth:0.23em;font-size:10pt;" height="383.19" overflow="visible" transform="matrix(1 0 0 -1 0 380.07)" width="469.22"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS1.SSS1.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.91em;">
+<span id="S3.SS1.SSS1.p5.pic1.2.1" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You are analyzing a computational astrophysics method.</span></span>
+<span id="S3.SS1.SSS1.p5.pic1.2.2" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Based on the following Paper description, extract a plausible computational algorithm that could implement the core reconstruction framework. Provide the algorithm in pseudocode with explicit computational steps.</span></span>
+<span id="S3.SS1.SSS1.p5.pic1.2.3" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Focus only on the core computational method.</span></span>
+<span id="S3.SS1.SSS1.p5.pic1.2.4" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Important simplifications:<span id="S3.SS1.SSS1.p5.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S3.I1" class="ltx_itemize">
+<span id="S3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I1.i1.p1" class="ltx_para">
+<span id="S3.I1.i1.p1.1" class="ltx_p"><span id="S3.I1.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Ignore validation procedures (LOOCV, cross validation, bootstrapping)</span></span>
+</span></span>
+<span id="S3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I1.i2.p1" class="ltx_para">
+<span id="S3.I1.i2.p1.1" class="ltx_p"><span id="S3.I1.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Ignore plotting or visualization</span></span>
+</span></span>
+</span>
+<span id="S3.SS1.SSS1.p5.pic1.2.5" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.5.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Important rules:<span id="S3.SS1.SSS1.p5.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S3.I2" class="ltx_itemize">
+<span id="S3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i1.p1" class="ltx_para">
+<span id="S3.I2.i1.p1.1" class="ltx_p"><span id="S3.I2.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do NOT show reasoning or thinking.</span></span>
+</span></span>
+<span id="S3.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i2.p1" class="ltx_para">
+<span id="S3.I2.i2.p1.1" class="ltx_p"><span id="S3.I2.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do NOT explain the answer.</span></span>
+</span></span>
+<span id="S3.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i3.p1" class="ltx_para">
+<span id="S3.I2.i3.p1.1" class="ltx_p"><span id="S3.I2.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do NOT write code.</span></span>
+</span></span>
+<span id="S3.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i4.p1" class="ltx_para">
+<span id="S3.I2.i4.p1.1" class="ltx_p"><span id="S3.I2.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Only return the final structured algorithm description.</span></span>
+</span></span>
+<span id="S3.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i5.p1" class="ltx_para">
+<span id="S3.I2.i5.p1.1" class="ltx_p"><span id="S3.I2.i5.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Only describe the algorithm steps.</span></span>
+</span></span>
+<span id="S3.I2.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i6.p1" class="ltx_para">
+<span id="S3.I2.i6.p1.1" class="ltx_p"><span id="S3.I2.i6.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Only return the final requested output.</span></span>
+</span></span>
+</span>
+<span id="S3.SS1.SSS1.p5.pic1.2.6" class="ltx_p"><span id="S3.SS1.SSS1.p5.pic1.2.6.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Paper:<span id="S3.SS1.SSS1.p5.pic1.2.6.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"><span id="S3.SS1.SSS1.p5.pic1.2.6.1.1.1" class="ltx_text ltx_font_typewriter">{paper_text}</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

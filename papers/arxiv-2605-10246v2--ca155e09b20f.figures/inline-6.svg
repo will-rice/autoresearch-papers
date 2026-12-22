@@ -1,0 +1,27 @@
+<svg id="A8.p2.pic6" class="ltx_picture" height="284.41" overflow="visible" version="1.1" viewbox="0 0 477.38 284.41" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,284.41) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#DFDFDF;" fill="#DFDFDF" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.8 L 0 282.61 C 0 283.6 0.81 284.41 1.8 284.41 L 475.58 284.41 C 476.57 284.41 477.38 283.6 477.38 282.61 L 477.38 1.8 C 477.38 0.81 476.57 0 475.58 0 L 1.8 0 C 0.81 0 0 0.81 0 1.8 Z" /></g><g style="--ltx-fill-color:#ECECEC;" fill="#ECECEC" fill-opacity="1.0"><path style="stroke:none" d="M 0.42 1.8 L 0.42 282.61 C 0.42 283.37 1.03 283.99 1.8 283.99 L 475.58 283.99 C 476.34 283.99 476.96 283.37 476.96 282.61 L 476.96 1.8 C 476.96 1.03 476.34 0.42 475.58 0.42 L 1.8 0.42 C 1.03 0.42 0.42 1.03 0.42 1.8 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.27 242)"><foreignobject style="--ltx-fo-width:36.52em;--ltx-fo-height:2.54em;--ltx-fo-depth:18.14em;font-size:9.25pt;" height="264.64" overflow="visible" transform="matrix(1 0 0 -1 0 32.52)" width="467.43"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.p2.pic6.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.52em;">
+<span id="A8.p2.pic6.1.1" class="ltx_p"><span id="A8.p2.pic6.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Rules
+</span></span>
+<span id="A8.I3" class="ltx_itemize" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A8.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i1.p1" class="ltx_para">
+<span id="A8.I3.i1.p1.1" class="ltx_p"><span id="A8.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Always act: Unless the final report is fully written and all deliverables are complete, every response must include at least one tool call. Reasoning is welcome, but must be accompanied by a tool call in the same response.
+</span></span>
+</span></span>
+<span id="A8.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i2.p1" class="ltx_para">
+<span id="A8.I3.i2.p1.1" class="ltx_p"><span id="A8.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Never ask: Do not pose questions, request clarification, or ask for permission. If something is ambiguous, make a reasonable assumption and proceed.
+</span></span>
+</span></span>
+<span id="A8.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i3.p1" class="ltx_para">
+<span id="A8.I3.i3.p1.1" class="ltx_p"><span id="A8.I3.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Push through difficulties: If a script fails, debug it. If data is unclear, make reasonable assumptions. If a package is missing, install it. Never stop because something is hard.
+</span></span>
+</span></span>
+<span id="A8.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i4.p1" class="ltx_para">
+<span id="A8.I3.i4.p1.1" class="ltx_p"><span id="A8.I3.i4.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Never finish early: The task is only complete when report/report.md exists and contains methodology, results with figures, and discussion. Do not stop before then.
+</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,1340 @@
+<svg id="A2.SS1.p2.pic1" class="ltx_picture" height="9615.7" overflow="visible" version="1.1" viewbox="0 0 653.15 9615.7" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,9615.7) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#408080;" fill="#408080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 9609.8 C 0 9613.06 2.64 9615.7 5.91 9615.7 L 647.24 9615.7 C 650.51 9615.7 653.15 9613.06 653.15 9609.8 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFFF;" fill="#F2FFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 9591.59 L 651.18 9591.59 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 9600.19)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A2.SS1.p2.pic1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Skill: Search Agent Optimization</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 670.96)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:643.85em;--ltx-fo-depth:47.49em;font-size:10pt;" height="9566.12" overflow="visible" transform="matrix(1 0 0 -1 0 8908.93)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A2.SS1.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A2.SS1.p2.pic1.p8" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p8.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p8.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Automatically optimize the search relevance of a search agent. Run a
+full evaluation via eval-batch, analyze the <code id="A2.SS1.p2.pic1.p8.1.1.1" class="ltx_verbatim ltx_font_typewriter">search_coverage</code> metric
+and its reasoning, modify any modifiable files in the pipeline, re-run
+the evaluation, and iterate in a loop until
+<code id="A2.SS1.p2.pic1.p8.1.1.2" class="ltx_verbatim ltx_font_typewriter">search_coverage.mean</code> <math id="A2.SS1.p2.pic1.m1" class="ltx_Math" alttext="\geq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><annotation encoding="application/x-tex">\geq</annotation></semantics></math> 9 or convergence.</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p1" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p9" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p9.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## I. Project Architecture</span></span>
+<span id="A2.SS1.p2.pic1.p9.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Eval Pipeline (<code id="A2.SS1.p2.pic1.p9.2.1.1" class="ltx_verbatim ltx_font_typewriter">eval_outline_judge.py</code>)</span></span>
+<span id="A2.SS1.p2.pic1.p9.3" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Processing flow for each query:</span></span><pre id="A2.SS1.p2.pic1.p9.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">User query
+  -&gt; QueryMiner (decompose into search sub-queries)
+  -&gt; IntentPlanner (intent analysis, structural planning)
+  -&gt; DisentangledOutlineJudgeBlueprintAPI
+       (outline generation + review + search query generation
+        + execute search)
+  -&gt; SummaryQAGeneratorAPI
+       (score search results for relevance + generate summaries)
+  -&gt; JudgeSearchQueryDiversityAPI
+       (evaluate search query diversity and coverage,
+        output final score)
+</pre>
+<span id="A2.SS1.p2.pic1.p9.5" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.5.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_agent</code><span id="A2.SS1.p2.pic1.p9.5.2" class="ltx_text" style="--ltx-fg-color:#000000;"> calls each service in the above order.
+<code id="A2.SS1.p2.pic1.p9.5.2.1" class="ltx_verbatim ltx_font_typewriter">DisentangledOutlineJudgeBlueprintAPI</code> may perform multiple internal
+iterations (controlled by <code id="A2.SS1.p2.pic1.p9.5.2.2" class="ltx_verbatim ltx_font_typewriter">max_outline_generator_turns</code>), but this
+is internal API behavior.</span></span>
+<span id="A2.SS1.p2.pic1.p9.6" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key Files<span id="A2.SS1.p2.pic1.p9.6.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p9.7.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.1.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">File</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.1.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.2.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.2.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.2.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/eval_outline_judge.py</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.2.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.2.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.2.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Main evaluation script; supports single-query (</span><code id="A2.SS1.p2.pic1.p9.7.2.2.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_agent</code><span id="A2.SS1.p2.pic1.p9.7.2.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">)
+and batch (</span><code id="A2.SS1.p2.pic1.p9.7.2.2.1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_batch_agent --run-mode batch</code><span id="A2.SS1.p2.pic1.p9.7.2.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">) modes</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.3.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.3.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.3.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/DisentangledOutlineJudgeBlueprintAPIService.py</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.3.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.3.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Outline review service: generates outlines, LLM scoring, generates
+search queries, executes searches</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.4.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.4.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.4.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/SummaryQAGeneratorAPIService.py</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.4.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.4.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Summary generation service: scores search documents for relevance,
+generates summaries and evidence</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.5" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.5.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.5.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.5.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.5.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/JudgeSearchQueryDiversityAPIService.py</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.5.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.5.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.5.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.5.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation service (not modifiable):</span><span id="A2.SS1.p2.pic1.p9.7.5.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> evaluates search query
+coverage and search result quality</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.6" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.6.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.6.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.6.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.6.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/config/test_harness_outline_xhs.gin</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.6.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.6.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.6.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.6.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Gin configuration file (models, parameters, thresholds)</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.7.7" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.7.7.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.7.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.7.7.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.7.7.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/memory/</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.7.7.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.7.7.2.1" class="ltx_inline-block ltx_align_top" style="width:170.7pt;">
+<span id="A2.SS1.p2.pic1.p9.7.7.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.7.7.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Memory system directory (traces)</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p9.8" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Template Files<span id="A2.SS1.p2.pic1.p9.8.1.1" class="ltx_text ltx_font_medium"> (Prompt Layer; currently <code id="A2.SS1.p2.pic1.p9.8.1.1.1" class="ltx_verbatim ltx_font_typewriter">use_zh=True</code>,
+ZH only)</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.9" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p9.9.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.9.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.1.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.9.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Template File</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.1.2.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p9.9.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Used By</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.1.3.1" class="ltx_inline-block ltx_align_top" style="width:51.2pt;">
+<span id="A2.SS1.p2.pic1.p9.9.1.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Modifiable</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.9.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.9.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.2.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.9.2.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.9.2.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/DisentangledOutlineJudgeBlueprintStyleQA_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.2.2.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p9.9.2.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.2.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">DisentangledOutline JudgeBlueprintAPI</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.2.3.1" class="ltx_inline-block ltx_align_top" style="width:51.2pt;">
+<span id="A2.SS1.p2.pic1.p9.9.2.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.2.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">YES</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.9.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.9.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.3.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.9.3.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.9.3.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/IntentPlanner_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.3.2.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p9.9.3.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">IntentPlanner</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.3.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.3.3.1" class="ltx_inline-block ltx_align_top" style="width:51.2pt;">
+<span id="A2.SS1.p2.pic1.p9.9.3.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.3.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">YES</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.9.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.9.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.4.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.9.4.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.9.4.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/JudgeSearchQueryDiversity_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.4.2.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p9.9.4.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">JudgeSearchQuery DiversityAPI</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.4.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.4.3.1" class="ltx_inline-block ltx_align_top" style="width:51.2pt;">
+<span id="A2.SS1.p2.pic1.p9.9.4.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.4.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">NO</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.9.5" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p9.9.5.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.5.1.1" class="ltx_inline-block ltx_align_top" style="width:165.0pt;">
+<span id="A2.SS1.p2.pic1.p9.9.5.1.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p9.9.5.1.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/SummaryQAGeneratorBlueprint_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.5.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.5.2.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p9.9.5.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.5.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SummaryQAGeneratorAPI</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p9.9.5.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p9.9.5.3.1" class="ltx_inline-block ltx_align_top" style="width:51.2pt;">
+<span id="A2.SS1.p2.pic1.p9.9.5.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.9.5.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">YES</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p9.10" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Note:<span id="A2.SS1.p2.pic1.p9.10.1.1" class="ltx_text ltx_font_medium"> All templates are loaded at runtime from
+<code id="A2.SS1.p2.pic1.p9.10.1.1.1" class="ltx_verbatim ltx_font_typewriter">./template/</code> (project root). When modifying templates, ensure
+you are editing files under <code id="A2.SS1.p2.pic1.p9.10.1.1.2" class="ltx_verbatim ltx_font_typewriter">template/</code>.</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.11" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluator not modifiable:<span id="A2.SS1.p2.pic1.p9.11.1.1" class="ltx_text ltx_font_medium">
+<code id="A2.SS1.p2.pic1.p9.11.1.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversityAPIService.py</code> and
+<code id="A2.SS1.p2.pic1.p9.11.1.1.2" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversity_ZH.jinja2</code> are the final scoring
+services — </span>modifying their code or prompts is strictly
+prohibited<span id="A2.SS1.p2.pic1.p9.11.1.2" class="ltx_text ltx_font_medium">. Optimization can only improve the score by improving the
+upstream pipeline.</span></span></span>
+<span id="A2.SS1.p2.pic1.p9.12" class="ltx_p"><span id="A2.SS1.p2.pic1.p9.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Understanding the scoring criteria (important):<span id="A2.SS1.p2.pic1.p9.12.1.1" class="ltx_text ltx_font_medium"> Although
+modifying the evaluation service is prohibited, you </span>should read<span id="A2.SS1.p2.pic1.p9.12.1.2" class="ltx_text ltx_font_medium">
+<code id="A2.SS1.p2.pic1.p9.12.1.2.1" class="ltx_verbatim ltx_font_typewriter">template/JudgeSearchQueryDiversity_ZH.jinja2</code> to understand the
+scoring criteria and rationale for <code id="A2.SS1.p2.pic1.p9.12.1.2.2" class="ltx_verbatim ltx_font_typewriter">search_coverage</code>. Knowing what
+the judge focuses on enables targeted upstream pipeline optimization.
+See the causal chain analysis in Section II.</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p2" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p10" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p10.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## II. Eval Metric Definitions</span></span>
+<span id="A2.SS1.p2.pic1.p10.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Optimization Target</span></span>
+<span id="A2.SS1.p2.pic1.p10.3" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.3.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_coverage.mean</code><span id="A2.SS1.p2.pic1.p10.3.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <math id="A2.SS1.p2.pic1.m2" class="ltx_Math" alttext="\geq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><annotation encoding="application/x-tex">\geq</annotation></semantics></math> <span id="A2.SS1.p2.pic1.p10.3.2.1" class="ltx_text ltx_font_bold">9</span> — this is the sole
+optimization objective.</span></span>
+<span id="A2.SS1.p2.pic1.p10.4" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p10.4.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.4.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.1.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.4.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Metric</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.1.2.1" class="ltx_inline-block ltx_align_top" style="width:113.8pt;">
+<span id="A2.SS1.p2.pic1.p10.4.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Field Path</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.1.3.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.4.1.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Range</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.1.4" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.1.4.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.4.1.4.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.1.4.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Meaning</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.4.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.4.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.2.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.4.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.2.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">search_coverage</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.2.2.1" class="ltx_inline-block ltx_align_top" style="width:113.8pt;">
+<span id="A2.SS1.p2.pic1.p10.4.2.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.4.2.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">evaluation.search_coverage.score</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.2.3.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.4.2.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.2.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">0–10</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.4.2.4" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.4.2.4.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.4.2.4.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.4.2.4.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Actual relevance between search-returned documents and the query</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.5" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Source: output of <code id="A2.SS1.p2.pic1.p10.5.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversityAPI</code>, located at
+<code id="A2.SS1.p2.pic1.p10.5.1.2" class="ltx_verbatim ltx_font_typewriter">input_dict[&quot;judge_search_query_turn_0&quot;][&quot;evaluation&quot;]</code>.</span></span>
+<span id="A2.SS1.p2.pic1.p10.6" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each sub-score carries a <code id="A2.SS1.p2.pic1.p10.6.1.1" class="ltx_verbatim ltx_font_typewriter">reasoning</code> field (textual analysis),
+which is the <span id="A2.SS1.p2.pic1.p10.6.1.2" class="ltx_text ltx_font_bold">key information</span> for diagnosing problems.</span></span>
+<span id="A2.SS1.p2.pic1.p10.7" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Display Metrics (not used as optimization targets)<span id="A2.SS1.p2.pic1.p10.7.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p2.pic1.p10.8" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p10.8.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.8.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.1.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.8.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Metric</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.8.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.1.2.1" class="ltx_inline-block ltx_align_top" style="width:256.1pt;">
+<span id="A2.SS1.p2.pic1.p10.8.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Meaning</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.8.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.8.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.2.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.8.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">overall</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.8.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.2.2.1" class="ltx_inline-block ltx_align_top" style="width:256.1pt;">
+<span id="A2.SS1.p2.pic1.p10.8.2.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.2.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Overall score</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.8.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.8.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.3.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.8.3.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">completeness</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.8.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.3.2.1" class="ltx_inline-block ltx_align_top" style="width:256.1pt;">
+<span id="A2.SS1.p2.pic1.p10.8.3.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Degree to which blueprints + search queries cover all core
+dimensions of the query</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.8.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.8.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.4.1.1" class="ltx_inline-block ltx_align_top" style="width:79.7pt;">
+<span id="A2.SS1.p2.pic1.p10.8.4.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">diversity</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.8.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.8.4.2.1" class="ltx_inline-block ltx_align_top" style="width:256.1pt;">
+<span id="A2.SS1.p2.pic1.p10.8.4.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.8.4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Perspective diversity, content-type diversity, granularity
+diversity, redundancy</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.9" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">These metrics are displayed in <code id="A2.SS1.p2.pic1.p10.9.1.1" class="ltx_verbatim ltx_font_typewriter">metrics.json</code> and <code id="A2.SS1.p2.pic1.p10.9.1.2" class="ltx_verbatim ltx_font_typewriter">summary.md</code>
+for reference, but <span id="A2.SS1.p2.pic1.p10.9.1.3" class="ltx_text ltx_font_bold">are not used as the basis for optimization
+decisions</span>.</span></span>
+<span id="A2.SS1.p2.pic1.p10.10" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Process Metrics (for diagnostics)<span id="A2.SS1.p2.pic1.p10.10.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p10.11.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.1.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Metric</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.1.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Location</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.1.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.1.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Meaning</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.2.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">outline_rating</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.2.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.2.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.11.2.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">input_dict[&quot;judge_turn_0&quot;][&quot;rating&quot;]</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.2.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.2.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.2.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">OutlineJudge score for the outline</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.3.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.3.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">outline_justification</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.3.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.3.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.11.3.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">input_dict[&quot;judge_turn_0&quot;][&quot;justification&quot;]</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.3.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.3.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.3.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.3.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Textual analysis from outline review</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.4.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.4.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">search_query_count</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.4.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.4.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.11.4.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">len(input_dict[&quot;search_query_turn_0&quot;])</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.4.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.4.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.4.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.4.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Total number of search queries generated</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11.5" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.5.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.5.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.5.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">doc_avg_relevance</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.5.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.5.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.5.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.5.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Mean of </span><code id="A2.SS1.p2.pic1.p10.11.5.2.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">judge</code><span id="A2.SS1.p2.pic1.p10.11.5.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> score per document in the SummaryQA phase</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.5.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.5.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.5.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.5.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Relevance between search results and the query</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.11.6" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.11.6.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.6.1.1" class="ltx_inline-block ltx_align_top" style="width:91.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.6.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">doc_count</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.6.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.6.2.1" class="ltx_inline-block ltx_align_top" style="width:128.0pt;">
+<span id="A2.SS1.p2.pic1.p10.11.6.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.6.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Total documents returned by search</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.11.6.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.11.6.3.1" class="ltx_inline-block ltx_align_top" style="width:116.7pt;">
+<span id="A2.SS1.p2.pic1.p10.11.6.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.11.6.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Search coverage volume</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.12" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Batch Aggregate Metrics<span id="A2.SS1.p2.pic1.p10.12.1.1" class="ltx_text ltx_font_medium"> (<code id="A2.SS1.p2.pic1.p10.12.1.1.1" class="ltx_verbatim ltx_font_typewriter">metrics.json</code>)</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.13" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.13.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_batch_agent</code><span id="A2.SS1.p2.pic1.p10.13.2" class="ltx_text" style="--ltx-fg-color:#000000;"> runs a fixed sampled subset each round and outputs
+<code id="A2.SS1.p2.pic1.p10.13.2.1" class="ltx_verbatim ltx_font_typewriter">metrics.json</code>, computing mean/median/std/min/max for each metric.
+The sample size is controlled by the gin parameter
+<code id="A2.SS1.p2.pic1.p10.13.2.2" class="ltx_verbatim ltx_font_typewriter">fixed_sample_size</code>; indices are randomly drawn and saved to
+<code id="A2.SS1.p2.pic1.p10.13.2.3" class="ltx_verbatim ltx_font_typewriter">harness/optimization_runs/fixed_indices.json</code> on the first run and
+reused across all subsequent rounds to ensure fair cross-round comparison.</span></span>
+<span id="A2.SS1.p2.pic1.p10.14" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.14.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">search_coverage Causal Chain (must understand)<span id="A2.SS1.p2.pic1.p10.14.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p2.pic1.p10.15" class="ltx_p"><code id="A2.SS1.p2.pic1.p10.15.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_coverage</code><span id="A2.SS1.p2.pic1.p10.15.2" class="ltx_text" style="--ltx-fg-color:#000000;"> does <span id="A2.SS1.p2.pic1.p10.15.2.1" class="ltx_text ltx_font_bold">not</span> directly evaluate search query
+text — it evaluates <span id="A2.SS1.p2.pic1.p10.15.2.2" class="ltx_text ltx_font_bold">whether documents returned by the search
+queries are actually relevant to the user query</span>. Complete causal chain:</span></span><pre id="A2.SS1.p2.pic1.p10.16" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">Blueprints decompose query into dimensions
+  -&gt; each blueprint generates search queries
+  -&gt; search engine executes searches -&gt; returns documents
+  -&gt; SummaryQAGeneratorAPI scores each document for relevance
+       (judge score, 0-1) and generates summaries (summary/snippet)
+  -&gt; JudgeSearchQueryDiversityAPI sees:
+       per-query doc statistics + snippets
+     and outputs search_coverage score
+</pre>
+<span id="A2.SS1.p2.pic1.p10.17" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.17.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">SummaryQA scoring rules<span id="A2.SS1.p2.pic1.p10.17.1.1" class="ltx_text ltx_font_medium"> (from
+<code id="A2.SS1.p2.pic1.p10.17.1.1.1" class="ltx_verbatim ltx_font_typewriter">SummaryQAGeneratorBlueprint_ZH.jinja2</code>, </span>modifiable<span id="A2.SS1.p2.pic1.p10.17.1.2" class="ltx_text ltx_font_medium">):</span></span></span>
+<span id="A2.I1" class="ltx_itemize">
+<span id="A2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I1.i1.p1.1" class="ltx_p"><span id="A2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Document is unrelated to the user question, the report outline
+list, the search query, </span><span id="A2.I1.i1.p1.1.2" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">and</span><span id="A2.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> the report outline
+</span><math id="A2.I1.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A2.I1.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> 0</span></span>
+</span></span>
+<span id="A2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i2.p1" class="ltx_para">
+<span id="A2.I1.i2.p1.1" class="ltx_p"><span id="A2.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Document can partially answer the user question, </span><span id="A2.I1.i2.p1.1.2" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">or</span><span id="A2.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> is
+partially related to the report outline list, the search query,
+or the report outline </span><math id="A2.I1.i2.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A2.I1.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> 0~1</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.18" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.18.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key: OR semantics.<span id="A2.SS1.p2.pic1.p10.18.1.1" class="ltx_text ltx_font_medium"> A document only needs to be related to
+<span id="A2.SS1.p2.pic1.p10.18.1.1.1" class="ltx_text ltx_font_italic">any one</span> of query / outline / blueprint / search_query to receive
+a score. This means a search query that drifts from the user query but
+aligns with a blueprint may still receive a high judge score — but
+JudgeSearchQueryDiversity also reads the snippet content; if the snippet
+does not substantively support the user query’s information needs, the
+score may still be penalized.</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.19" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.19.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">The SummaryQA template is a modifiable lever:<span id="A2.SS1.p2.pic1.p10.19.1.1" class="ltx_text ltx_font_medium"> If
+<code id="A2.SS1.p2.pic1.p10.19.1.1.1" class="ltx_verbatim ltx_font_typewriter">doc_avg_relevance</code> is consistently high but <code id="A2.SS1.p2.pic1.p10.19.1.1.2" class="ltx_verbatim ltx_font_typewriter">search_coverage</code>
+is low, SummaryQA scoring may be too lenient (giving high scores to
+documents related to a blueprint but unrelated to the query).</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.20" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.20.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Information the Judge sees when scoring search_coverage<span id="A2.SS1.p2.pic1.p10.20.1.1" class="ltx_text ltx_font_medium">
+(from <code id="A2.SS1.p2.pic1.p10.20.1.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversityAPIService.py</code>, not modifiable):</span></span></span>
+<span id="A2.I2" class="ltx_itemize">
+<span id="A2.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I2.i1.p1.1" class="ltx_p"><span id="A2.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The text of each search query</span></span>
+</span></span>
+<span id="A2.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I2.i2.p1.1" class="ltx_p"><span id="A2.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Number of documents returned per search query (max 10)</span></span>
+</span></span>
+<span id="A2.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I2.i3.p1.1" class="ltx_p"><span id="A2.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Document relevance distribution per search query: mean, std,
+min/max, all scores</span></span>
+</span></span>
+<span id="A2.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i4.p1" class="ltx_para">
+<span id="A2.I2.i4.p1.1" class="ltx_p"><span id="A2.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Document snippets per search query (first 50 characters of
+summary)</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.21" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.21.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Two scoring angles for search_coverage<span id="A2.SS1.p2.pic1.p10.21.1.1" class="ltx_text ltx_font_medium"> (from
+<code id="A2.SS1.p2.pic1.p10.21.1.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversity_ZH.jinja2</code>, not modifiable but must
+understand):</span></span></span>
+<span id="A2.I3" class="ltx_enumerate">
+<span id="A2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I3.i1.p1.1" class="ltx_p"><span id="A2.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Retrieval effectiveness:</span><span id="A2.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Verified by the doc judge score
+distribution per search query (score </span><math id="A2.I3.i1.p1.m1" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.I3.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> 0.5 = relevant)</span></span>
+</span></span>
+<span id="A2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I3.i2.p1" class="ltx_para">
+<span id="A2.I3.i2.p1.1" class="ltx_p"><span id="A2.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Cross-query snippet complementarity:</span><span id="A2.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Whether snippets
+returned by different search queries are semantically complementary
+(rather than highly overlapping)</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.22" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.22.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">The second angle is frequently overlooked:<span id="A2.SS1.p2.pic1.p10.22.1.1" class="ltx_text ltx_font_medium"> Even if all search
+queries return highly relevant documents, if multiple search queries
+return snippets with highly overlapping content that lacks information
+complementarity, <code id="A2.SS1.p2.pic1.p10.22.1.1.1" class="ltx_verbatim ltx_font_typewriter">search_coverage</code> will still be penalized. Search
+queries must cover different information dimensions.</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.23" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.23.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scoring Criteria:<span id="A2.SS1.p2.pic1.p10.23.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p10.24.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.1.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Score</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.1.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Criteria</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.2.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">9–10</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.2.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.2.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.2.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">All</span><span id="A2.SS1.p2.pic1.p10.24.2.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> search queries have sufficient information coverage;
+</span><math id="A2.SS1.p2.pic1.m3" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p10.24.2.2.1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">80%</span><span id="A2.SS1.p2.pic1.p10.24.2.2.1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> of returned documents are highly relevant
+(relevance score </span><math id="A2.SS1.p2.pic1.m4" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p10.24.2.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> 0.5)</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.3.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.3.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">7–8</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.3.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.3.2.1.1" class="ltx_p"><math id="A2.SS1.p2.pic1.m5" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p10.24.3.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">80%</span><span id="A2.SS1.p2.pic1.p10.24.3.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> of search queries have sufficient content;
+information chain is essentially complete</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.4.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.4.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">5–6</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.4.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.4.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.4.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">20%–40%</span><span id="A2.SS1.p2.pic1.p10.24.4.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> of search queries have insufficient content;
+information gaps exist</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24.5" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.5.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.5.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.5.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">3–4</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.5.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.5.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.5.2.1.1" class="ltx_p"><math id="A2.SS1.p2.pic1.m6" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p10.24.5.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">40%</span><span id="A2.SS1.p2.pic1.p10.24.5.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> of search queries have insufficient content or
+deviate in direction</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p10.24.6" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p10.24.6.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.6.1.1" class="ltx_inline-block ltx_align_top" style="width:34.1pt;">
+<span id="A2.SS1.p2.pic1.p10.24.6.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1–2</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p10.24.6.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p10.24.6.2.1" class="ltx_inline-block ltx_align_top" style="width:298.8pt;">
+<span id="A2.SS1.p2.pic1.p10.24.6.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.24.6.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Most retrieval results cannot support the query</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.25" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.25.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Core Insights:<span id="A2.SS1.p2.pic1.p10.25.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I4" class="ltx_itemize">
+<span id="A2.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I4.i1.p1.1" class="ltx_p"><span id="A2.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">To score 9, </span><span id="A2.I4.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">nearly every search query</span><span id="A2.I4.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> must return highly
+relevant documents, and different search queries must return
+informationally complementary content</span></span>
+</span></span>
+<span id="A2.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I4.i2.p1.1" class="ltx_p"><span id="A2.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Even a small number of low-quality search queries will drag down
+the total score — optimization should focus on identifying
+which search queries are holding back the score</span></span>
+</span></span>
+<span id="A2.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i3.p1" class="ltx_para">
+<span id="A2.I4.i3.p1.1" class="ltx_p"><span id="A2.I4.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Doc judge scores come from SummaryQA; if SummaryQA scoring is
+biased, the data the judge sees will be distorted — the SummaryQA
+template is also an adjustable lever</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p10.26" class="ltx_p"><span id="A2.SS1.p2.pic1.p10.26.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Analysis Path<span id="A2.SS1.p2.pic1.p10.26.1.1" class="ltx_text"></span></span></span><pre id="A2.SS1.p2.pic1.p10.27" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. Check search_coverage.mean -&gt; is it &gt;= 9?
+2. Not yet -&gt; read best_version’s summary.md
+3. Analyze each case (sorted by search_coverage ascending,
+   worst cases first):
+   a. search_coverage_reasoning: What specific problem did the judge
+      identify?
+      - &quot;Search results not relevant&quot; (retrieval effectiveness issue)?
+      - &quot;Search results repetitive / lack complementarity&quot;
+        (snippet complementarity issue)?
+   b. Search query quality distribution: how many high-quality vs
+      low-quality? (summary.md has details)
+   c. Low-quality search query details: which queries returned
+      low-relevance documents? What are the problem patterns?
+      - Too broad / abstract? -&gt; need more specific queries
+      - Unrelated to query? -&gt; blueprint decomposition drifted from
+        query intent
+      - doc_count low? -&gt; query may be too niche, no matching content
+        in search engine
+   d. doc_avg_relevance vs search_coverage contradictory?
+      - doc_avg_relevance high but search_coverage low -&gt; two possible
+        causes:
+        (1) SummaryQA scoring too lenient, gave irrelevant docs high
+            scores -&gt; read SummaryQA template
+        (2) Snippets highly overlapping, lack info complementarity
+            -&gt; need greater differentiation between search queries
+   e. completeness_reasoning: which dimensions are missing? -&gt;
+      guides blueprint supplementation direction
+   f. diversity_reasoning: which search queries are redundant?
+      -&gt; guides deduplication or diversification
+   g. Do blueprints accurately cover the core dimensions of the query?
+4. Identify common patterns: do low-quality search queries across
+   multiple low-score cases share common patterns?
+   (e.g., all end with &quot;recommendations&quot;, all generated by
+   _generate_additional_queries, all truncated due to length, etc.)
+5. Read harness/memory/traces_*.jsonl for deeper analysis
+   (contains complete per-query details)
+6. Read the code of the file to be modified first; understand the
+   existing logic before making changes
+7. Holistic judgment: locate the specific bottleneck in the causal
+   chain before making changes:
+   - Blueprints deviate? -&gt; modify outline template / IntentPlanner
+     template
+   - Poor search query generation quality? -&gt; modify search query
+     generation guidelines in outline template
+   - Post-processing introduces noise? -&gt; modify API post-processing
+     logic
+   - SummaryQA scoring distorted? -&gt; modify SummaryQA template
+</pre>
+</span>
+<span id="A2.SS1.p2.pic1.p3" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p11" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p11.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## III. Optimization Loop Protocol</span></span>
+<span id="A2.SS1.p2.pic1.p11.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Run Command</span></span><pre id="A2.SS1.p2.pic1.p11.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">cd &lt;project root&gt;
+python harness/eval_outline_judge.py \
+  --gin-config-file harness/config/test_harness_outline_xhs.gin \
+  --run-mode batch
+</pre>
+<span id="A2.SS1.p2.pic1.p11.4" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Loop Flow</span></span><pre id="A2.SS1.p2.pic1.p11.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">Startup check:
+  Check whether harness/optimization_runs/manifest.json exists
+  - Does not exist -&gt; enter INIT
+  - Already exists -&gt; skip INIT, enter LOOP directly
+    (restore state from manifest and continue)
+
+INIT (first run):
+  1. Create harness/optimization_runs/ directory
+  2. Run eval-batch -&gt; save as v0_baseline
+  3. Create manifest.json
+  4. Enter LOOP
+
+LOOP:
+  1. Read manifest.json -&gt; find best_version and number of existing
+     versions (used to check stop conditions)
+  2. Restore all snapshot files from best_version/snapshot/ to the
+     working directory
+  3. Read best_version’s metrics.json + details.jsonl + summary.md
+     + read all historical versions’ changelog.md
+     (understand what was changed previously and its effect)
+  4. Analyze data -&gt; identify problems -&gt; write changelog.md
+     (problem -&gt; cause -&gt; what to change -&gt; expected outcome)
+  5. Execute modifications
+  6. Run eval-batch -&gt; locate output directory -&gt; save as v{N}
+     (snapshot + metrics + details + summary + changelog)
+     (Locate output directory: eval outputs to {output_path}/
+      under the latest timestamp directory prefixed with
+      {job_name}_batch_)
+  7. Compare with best_version:
+     - search_coverage.mean higher -&gt; update best_version
+     - search_coverage.mean lower or equal -&gt; mark as regressed
+  8. Check stop conditions:
+     - search_coverage.mean &gt;= 9 -&gt; target reached, stop
+     - 5 consecutive rounds without exceeding best -&gt; convergence stop
+     - 20 rounds completed (excluding baseline) -&gt; upper limit stop
+  9. Not stopping -&gt; return to step 1
+
+END:
+  Output summary report:
+  - Metric changes from baseline to best
+  - What was done each round and its effect
+  - Which version is the final best_version
+</pre>
+<span id="A2.SS1.p2.pic1.p11.6" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Stop Conditions Detail</span></span>
+<span id="A2.SS1.p2.pic1.p11.7" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p11.7.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p11.7.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.1.1.1" class="ltx_inline-block ltx_align_top" style="width:71.1pt;">
+<span id="A2.SS1.p2.pic1.p11.7.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Condition</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.1.2.1" class="ltx_inline-block ltx_align_top" style="width:156.5pt;">
+<span id="A2.SS1.p2.pic1.p11.7.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Trigger Rule</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.1.3.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p11.7.1.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Meaning</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p11.7.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p11.7.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.2.1.1" class="ltx_inline-block ltx_align_top" style="width:71.1pt;">
+<span id="A2.SS1.p2.pic1.p11.7.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Target reached</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.2.2.1" class="ltx_inline-block ltx_align_top" style="width:156.5pt;">
+<span id="A2.SS1.p2.pic1.p11.7.2.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p11.7.2.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_coverage.mean &gt;= 9</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.2.3.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p11.7.2.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.2.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Objective achieved</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p11.7.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p11.7.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.3.1.1" class="ltx_inline-block ltx_align_top" style="width:71.1pt;">
+<span id="A2.SS1.p2.pic1.p11.7.3.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Convergence stop</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.3.2.1" class="ltx_inline-block ltx_align_top" style="width:156.5pt;">
+<span id="A2.SS1.p2.pic1.p11.7.3.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">5 consecutive rounds where </span><code id="A2.SS1.p2.pic1.p11.7.3.2.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_coverage.mean</code><span id="A2.SS1.p2.pic1.p11.7.3.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> does not
+exceed the current </span><code id="A2.SS1.p2.pic1.p11.7.3.2.1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">best_version</code></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.3.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.3.3.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p11.7.3.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.3.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Optimization has converged or is stuck in a local optimum</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p11.7.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p11.7.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.4.1.1" class="ltx_inline-block ltx_align_top" style="width:71.1pt;">
+<span id="A2.SS1.p2.pic1.p11.7.4.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Upper limit stop</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.4.2.1" class="ltx_inline-block ltx_align_top" style="width:156.5pt;">
+<span id="A2.SS1.p2.pic1.p11.7.4.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">20 optimization rounds completed (excluding baseline)</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p11.7.4.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p11.7.4.3.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p11.7.4.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p11.7.4.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prevents infinite loop</span></span>
+</span></span></span>
+</span>
+</span>
+<span id="A2.SS1.p2.pic1.p4" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p12" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p12.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## IV. Snapshot Mechanism</span></span>
+<span id="A2.SS1.p2.pic1.p12.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Directory Structure</span></span><pre id="A2.SS1.p2.pic1.p12.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/optimization_runs/
+  manifest.json                    &lt;- global index
+  v0_baseline/
+    metrics.json                   &lt;- aggregate metrics
+    details.jsonl                  &lt;- per-case details
+                                      (all metrics + reasoning)
+    summary.md                     &lt;- analysis summary for this round
+    snapshot/                      &lt;- snapshot files (copies of
+                                      modifiable files only)
+    changelog.md                   &lt;- change notes for this round
+                                      (v0: &quot;baseline, no changes&quot;)
+  v1/
+    metrics.json
+    details.jsonl
+    summary.md
+    snapshot/
+    changelog.md
+  ...
+</pre>
+<span id="A2.SS1.p2.pic1.p12.4" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">### manifest.json Format</span></span><pre id="A2.SS1.p2.pic1.p12.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">{
+  &quot;best_version&quot;: &quot;v1&quot;,
+  &quot;versions&quot;: [
+    {
+      &quot;version&quot;: &quot;v0_baseline&quot;,
+      &quot;timestamp&quot;: &quot;2026-04-10T14:00:00&quot;,
+      &quot;search_coverage_mean&quot;: 6.3,
+      &quot;metrics_summary&quot;: {
+        &quot;search_coverage&quot;: 6.3,
+        &quot;overall&quot;: 6.2,
+        &quot;completeness&quot;: 6.5,
+        &quot;diversity&quot;: 5.8
+      },
+      &quot;parent&quot;: null,
+      &quot;status&quot;: &quot;baseline&quot;
+    },
+    {
+      &quot;version&quot;: &quot;v1&quot;,
+      &quot;timestamp&quot;: &quot;2026-04-10T16:00:00&quot;,
+      &quot;search_coverage_mean&quot;: 7.4,
+      &quot;metrics_summary&quot;: {
+        &quot;search_coverage&quot;: 7.4,
+        &quot;overall&quot;: 7.1,
+        &quot;completeness&quot;: 7.3,
+        &quot;diversity&quot;: 6.5
+      },
+      &quot;parent&quot;: &quot;v0_baseline&quot;,
+      &quot;status&quot;: &quot;improved&quot;
+    }
+  ]
+}
+</pre>
+<span id="A2.SS1.p2.pic1.p12.6" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Files to Snapshot</span></span>
+<span id="A2.SS1.p2.pic1.p12.7" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each round, copy the following files to <code id="A2.SS1.p2.pic1.p12.7.1.1" class="ltx_verbatim ltx_font_typewriter">v{N}/snapshot/</code>:</span></span>
+<span id="A2.SS1.p2.pic1.p12.8" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt templates<span id="A2.SS1.p2.pic1.p12.8.1.1" class="ltx_text ltx_font_medium"> (ZH only; current <code id="A2.SS1.p2.pic1.p12.8.1.1.1" class="ltx_verbatim ltx_font_typewriter">use_zh=True</code>):</span></span></span>
+<span id="A2.I5" class="ltx_itemize">
+<span id="A2.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I5.i1.p1.1" class="ltx_p"><code id="A2.I5.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/DisentangledOutlineJudgeBlueprintStyleQA_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I5.i2.p1.1" class="ltx_p"><code id="A2.I5.i2.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/IntentPlanner_ZH.jinja2</code></span>
+</span></span>
+<span id="A2.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I5.i3.p1" class="ltx_para">
+<span id="A2.I5.i3.p1.1" class="ltx_p"><code id="A2.I5.i3.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/SummaryQAGeneratorBlueprint_ZH.jinja2</code></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p12.9" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Algorithm logic:<span id="A2.SS1.p2.pic1.p12.9.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I6" class="ltx_itemize">
+<span id="A2.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I6.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I6.i1.p1.1" class="ltx_p"><code id="A2.I6.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/DisentangledOutlineJudgeBlueprintAPIService.py</code></span>
+</span></span>
+<span id="A2.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I6.i2.p1" class="ltx_para">
+<span id="A2.I6.i2.p1.1" class="ltx_p"><code id="A2.I6.i2.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/SummaryQAGeneratorAPIService.py</code></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p12.10" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Configuration:<span id="A2.SS1.p2.pic1.p12.10.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I7" class="ltx_itemize">
+<span id="A2.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I7.i1.p1" class="ltx_para">
+<span id="A2.I7.i1.p1.1" class="ltx_p"><code id="A2.I7.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/config/test_harness_outline_xhs.gin</code></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p12.11" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Note:<span id="A2.SS1.p2.pic1.p12.11.1.1" class="ltx_text ltx_font_medium"> Evaluation service files
+(<code id="A2.SS1.p2.pic1.p12.11.1.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversityAPIService.py</code>,
+<code id="A2.SS1.p2.pic1.p12.11.1.1.2" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversity_ZH.jinja2</code>) are not in the snapshot
+list because they must not be modified.</span></span></span>
+<span id="A2.SS1.p2.pic1.p12.12" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Non-modifiable gin parameters:<span id="A2.SS1.p2.pic1.p12.12.1.1" class="ltx_text ltx_font_medium"> The following two parameters
+are fixed and must not be modified:</span></span></span>
+<span id="A2.I8" class="ltx_itemize">
+<span id="A2.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I8.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I8.i1.p1.1" class="ltx_p"><code id="A2.I8.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">DisentangledOutlineJudgeBlueprintAPI.search_engine = &quot;xiaohongshu&quot;</code></span>
+</span></span>
+<span id="A2.I8.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I8.i2.p1" class="ltx_para">
+<span id="A2.I8.i2.p1.1" class="ltx_p"><code id="A2.I8.i2.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">DisentangledOutlineJudgeBlueprintAPI.num_searches = 10</code></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p12.13" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Saving a Snapshot (execute after each eval round)</span></span>
+<span id="A2.I9" class="ltx_enumerate">
+<span id="A2.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I9.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i1.p1.1" class="ltx_p"><span id="A2.I9.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Create </span><code id="A2.I9.i1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/optimization_runs/v{N}/snapshot/</code><span id="A2.I9.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> directory</span></span>
+</span></span>
+<span id="A2.I9.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I9.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i2.p1.1" class="ltx_p"><span id="A2.I9.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Copy all files from the snapshot list into </span><code id="A2.I9.i2.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">snapshot/</code><span id="A2.I9.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">,
+preserving the relative path structure (e.g.,
+</span><code id="A2.I9.i2.p1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">snapshot/template/xxx.jinja2</code><span id="A2.I9.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">,
+</span><code id="A2.I9.i2.p1.1.6" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">snapshot/harness/api/xxx.py</code><span id="A2.I9.i2.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">)</span></span>
+</span></span>
+<span id="A2.I9.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I9.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i3.p1.1" class="ltx_p"><span id="A2.I9.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Locate the eval output directory and copy results:</span></span>
+<span id="A2.I9.i3.I1" class="ltx_itemize">
+<span id="A2.I9.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I9.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i3.I1.i1.p1.1" class="ltx_p"><span id="A2.I9.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Eval output path: </span><code id="A2.I9.i3.I1.i1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">./outs/</code><span id="A2.I9.i3.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> (under project root)</span></span>
+</span></span>
+<span id="A2.I9.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I9.i3.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i3.I1.i2.p1.1" class="ltx_p"><span id="A2.I9.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Directory name format:
+</span><code id="A2.I9.i3.I1.i2.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">TEST_HARNESS_ZH_V2_batch_&lt;YYYYMMDD_HHMMSS&gt;/</code></span>
+</span></span>
+<span id="A2.I9.i3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I9.i3.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i3.I1.i3.p1.1" class="ltx_p"><span id="A2.I9.i3.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Locate method:
+</span><code id="A2.I9.i3.I1.i3.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">ls -td ./outs/TEST_HARNESS_ZH_V2_batch_* </code><span id="A2.I9.i3.I1.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> head -1—</span></span>
+</span></span>
+<span id="A2.I9.i3.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I9.i3.I1.i4.p1" class="ltx_para">
+<span id="A2.I9.i3.I1.i4.p1.1" class="ltx_p"><span id="A2.I9.i3.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Copy </span><code id="A2.I9.i3.I1.i4.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">metrics.json</code><span id="A2.I9.i3.I1.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><code id="A2.I9.i3.I1.i4.p1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">details.jsonl</code><span id="A2.I9.i3.I1.i4.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">, and
+</span><code id="A2.I9.i3.I1.i4.p1.1.6" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">summary.md</code><span id="A2.I9.i3.I1.i4.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> from that directory to
+</span><code id="A2.I9.i3.I1.i4.p1.1.8" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/optimization_runs/v{N}/</code></span>
+</span></span>
+</span>
+</span></span>
+<span id="A2.I9.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I9.i4.p1" class="ltx_para ltx_noindent">
+<span id="A2.I9.i4.p1.1" class="ltx_p"><span id="A2.I9.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write or update </span><code id="A2.I9.i4.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">changelog.md</code><span id="A2.I9.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> (fill in actual results)</span></span>
+</span></span>
+<span id="A2.I9.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A2.I9.i5.p1" class="ltx_para">
+<span id="A2.I9.i5.p1.1" class="ltx_p"><span id="A2.I9.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Update </span><code id="A2.I9.i5.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">manifest.json</code></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p12.14" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Restoring a Snapshot (execute at the start of each round)</span></span>
+<span id="A2.SS1.p2.pic1.p12.15" class="ltx_p"><span id="A2.SS1.p2.pic1.p12.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">Copy all files from <code id="A2.SS1.p2.pic1.p12.15.1.1" class="ltx_verbatim ltx_font_typewriter">best_version/snapshot/</code> back to the
+corresponding locations in the working directory. For example:</span></span><pre id="A2.SS1.p2.pic1.p12.16" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">cp harness/optimization_runs/v1/snapshot/template/*.jinja2 template/
+cp harness/optimization_runs/v1/snapshot/harness/api/*.py harness/api/
+cp harness/optimization_runs/v1/snapshot/harness/config/*.gin \
+   harness/config/
+# After restoring, confirm that search_engine=&quot;xiaohongshu&quot;
+# and num_searches=10 have not been altered
+</pre>
+</span>
+<span id="A2.SS1.p2.pic1.p5" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p13" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p13.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p13.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## V. Changelog Format</span></span>
+<span id="A2.SS1.p2.pic1.p13.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p13.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each optimization round <span id="A2.SS1.p2.pic1.p13.2.1.1" class="ltx_text ltx_font_bold">must write changelog.md before executing
+changes</span>. Format:</span></span><pre id="A2.SS1.p2.pic1.p13.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;"># V{N} Optimization Notes
+
+## Problems Identified
+(Analyze the previous round’s eval data; describe the search_coverage
+issues with data and reasoning support)
+- search_coverage mean value; which cases scored lowest
+- Common patterns in search_coverage_reasoning for low-score cases
+- Any anomalies in process metrics (query count, doc_avg_relevance, etc.)
+
+## Changes Made
+
+### Modified files
+- ‘path/to/file‘: what was specifically changed
+
+## Expected Outcome
+(Expected changes to search_coverage)
+
+## Actual Outcome
+(Fill in after eval completes)
+- search_coverage: {before} -&gt; {after}
+- overall: {before} -&gt; {after}
+- completeness: {before} -&gt; {after}
+- diversity: {before} -&gt; {after}
+</pre>
+</span>
+<span id="A2.SS1.p2.pic1.p6" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p14" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p14.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## VI. Optimization Space</span></span>
+<span id="A2.SS1.p2.pic1.p14.2" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">The agent may freely decide the direction and extent of optimization.
+Modifiable files are listed in the snapshot list in Section IV.</span></span>
+<span id="A2.SS1.p2.pic1.p14.3" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">The sole non-modifiable items are the evaluation services:<span id="A2.SS1.p2.pic1.p14.3.1.1" class="ltx_text ltx_font_medium">
+<code id="A2.SS1.p2.pic1.p14.3.1.1.1" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversityAPIService.py</code> and
+<code id="A2.SS1.p2.pic1.p14.3.1.1.2" class="ltx_verbatim ltx_font_typewriter">JudgeSearchQueryDiversity_ZH.jinja2</code>.</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.4" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Diagnosis-to-Action Mapping</span></span>
+<span id="A2.SS1.p2.pic1.p14.5" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on the data and reasoning in <code id="A2.SS1.p2.pic1.p14.5.1.1" class="ltx_verbatim ltx_font_typewriter">summary.md</code>, once the problem
+is located, take action according to the following mapping:</span></span>
+<span id="A2.SS1.p2.pic1.p14.6" class="ltx_tabular ltx_align_middle">
+<span id="A2.SS1.p2.pic1.p14.6.1" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.1.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.1.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Symptom</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.1.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.1.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.1.2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Possible Cause</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.1.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.1.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Priority Target</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.2" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.2.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.2.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Many queries return low-relevance docs (low high_relevance_ratio)</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.2.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.2.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.2.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Search queries too broad / abstract, weak connection to query</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.2.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.2.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.2.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Search query generation guidelines in outline template;
+</span><code id="A2.SS1.p2.pic1.p14.6.2.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_generate_additional_queries</code><span id="A2.SS1.p2.pic1.p14.6.2.3.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> logic in API</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.3" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.3.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.3.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.3.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">All search queries under a blueprint are low quality</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.3.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.3.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.3.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Blueprint decomposition drifts from core query intent</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.3.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.3.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.3.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.3.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Blueprint update strategy in outline template;
+</span><code id="A2.SS1.p2.pic1.p14.6.3.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">IntentPlanner_ZH.jinja2</code></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.4" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.4.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.4.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Insufficient search query count (low search_query_count)</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.4.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.4.2.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p14.6.4.2.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">min_query_per_blueprint</code><span id="A2.SS1.p2.pic1.p14.6.4.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> or <code id="A2.SS1.p2.pic1.p14.6.4.2.1.1.2.1" class="ltx_verbatim ltx_font_typewriter">min_query_len</code> too low</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.4.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.4.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.4.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.4.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Gin configuration parameters</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.5" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.5.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.5.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.5.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Many duplicate / near-synonym queries</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.5.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.5.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.5.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.5.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Insufficient deduplication logic; prompt does not emphasize diversity</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.5.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.5.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.5.3.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p14.6.5.3.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_extract_search_queries</code><span id="A2.SS1.p2.pic1.p14.6.5.3.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> in API; search query guidelines in
+outline template</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.6" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.6.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.6.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.6.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Low doc_count (few documents returned)</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.6.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.6.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.6.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.6.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Search queries too niche / specialized / long</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.6.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.6.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.6.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.6.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Outline template (add broad+narrow mix);
+</span><code id="A2.SS1.p2.pic1.p14.6.6.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_broaden_queries</code><span id="A2.SS1.p2.pic1.p14.6.6.3.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><code id="A2.SS1.p2.pic1.p14.6.6.3.1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_truncate_long_queries</code><span id="A2.SS1.p2.pic1.p14.6.6.3.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> in API</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.7" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.7.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.7.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.7.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">completeness_reasoning points to missing dimensions</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.7.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.7.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.7.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.7.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Incomplete blueprint coverage</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.7.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.7.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.7.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.7.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Outline template (diversity requirements section);
+</span><code id="A2.SS1.p2.pic1.p14.6.7.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">IntentPlanner_ZH.jinja2</code></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.8" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.8.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.8.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.8.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">doc_avg_relevance high but search_coverage low</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.8.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.8.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.8.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.8.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">A few queries severely drag down the overall score; or snippets
+are semantically highly overlapping</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.8.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.8.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.8.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.8.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify low-quality queries; if snippets overlap, increase
+differentiation between search queries</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.9" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.9.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.9.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.9.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">doc_avg_relevance generally high (</span><math id="A2.SS1.p2.pic1.m7" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p14.6.9.1.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">0.6) but snippets do not
+actually support the query</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.9.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.9.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.9.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.9.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SummaryQA scoring too lenient: docs related to blueprint but not
+to user question received high scores</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.9.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.9.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.9.3.1.1" class="ltx_p"><code id="A2.SS1.p2.pic1.p14.6.9.3.1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/SummaryQAGeneratorBlueprint_ZH.jinja2</code><span id="A2.SS1.p2.pic1.p14.6.9.3.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> —
+tighten judge scoring criteria; emphasize direct relevance to
+<span id="A2.SS1.p2.pic1.p14.6.9.3.1.1.2.1" class="ltx_text ltx_font_bold">user question</span></span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.10" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.10.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.10.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.10.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.10.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">doc_avg_relevance generally low (</span><math id="A2.SS1.p2.pic1.m8" class="ltx_Math" alttext="&lt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&lt;</mo><annotation encoding="application/x-tex">&lt;</annotation></semantics></math><span id="A2.SS1.p2.pic1.p14.6.10.1.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">0.3)</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.10.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.10.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.10.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.10.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SummaryQA scoring too strict; or search results are genuinely
+not relevant</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.10.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.10.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.10.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.10.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">First check search query quality; if queries are reasonable but
+scores are low, read </span><code id="A2.SS1.p2.pic1.p14.6.10.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">SummaryQAGeneratorBlueprint_ZH.jinja2</code><span id="A2.SS1.p2.pic1.p14.6.10.3.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+to check if scoring criteria are too strict</span></span>
+</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.6.11" class="ltx_tr">
+<span id="A2.SS1.p2.pic1.p14.6.11.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_l ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.11.1.1" class="ltx_inline-block ltx_align_top" style="width:85.4pt;">
+<span id="A2.SS1.p2.pic1.p14.6.11.1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.11.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Supplementary queries generated by </span><code id="A2.SS1.p2.pic1.p14.6.11.1.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_generate_additional_queries</code><span id="A2.SS1.p2.pic1.p14.6.11.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+are low quality</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.11.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.11.2.1" class="ltx_inline-block ltx_align_top" style="width:99.6pt;">
+<span id="A2.SS1.p2.pic1.p14.6.11.2.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.11.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Regex-based supplementation strategy generates irrelevant queries</span></span>
+</span></span>
+<span id="A2.SS1.p2.pic1.p14.6.11.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b ltx_border_r ltx_border_t">
+<span id="A2.SS1.p2.pic1.p14.6.11.3.1" class="ltx_inline-block ltx_align_top" style="width:148.0pt;">
+<span id="A2.SS1.p2.pic1.p14.6.11.3.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.6.11.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Rewrite </span><code id="A2.SS1.p2.pic1.p14.6.11.3.1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_generate_additional_queries</code><span id="A2.SS1.p2.pic1.p14.6.11.3.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> or adjust
+</span><code id="A2.SS1.p2.pic1.p14.6.11.3.1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">min_query_per_blueprint</code><span id="A2.SS1.p2.pic1.p14.6.11.3.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> to avoid triggering it</span></span>
+</span></span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.7" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 1: Search Query Quality Optimization
+<span id="A2.SS1.p2.pic1.p14.7.1.1" class="ltx_text ltx_font_italic">(most direct impact on search_coverage)</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.8" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Search queries are the <span id="A2.SS1.p2.pic1.p14.8.1.1" class="ltx_text ltx_font_bold">direct driver</span> of
+<code id="A2.SS1.p2.pic1.p14.8.1.2" class="ltx_verbatim ltx_font_typewriter">search_coverage</code>. Checklist:</span></span>
+<span id="A2.I10" class="ltx_itemize">
+<span id="A2.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I10.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I10.i1.p1.1" class="ltx_p"><span id="A2.I10.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Specificity:</span><span id="A2.I10.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Does each search query have a clear
+information-retrieval target? Avoid broad queries like
+“how is XX”</span></span>
+</span></span>
+<span id="A2.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I10.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I10.i2.p1.1" class="ltx_p"><span id="A2.I10.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Relevance:</span><span id="A2.I10.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Are the documents returned by the search
+query relevant to the </span><span id="A2.I10.i2.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">user query</span><span id="A2.I10.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">? (Being relevant to
+a blueprint alone is not enough; it must relate to the original
+query)</span></span>
+</span></span>
+<span id="A2.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I10.i3.p1" class="ltx_para">
+<span id="A2.I10.i3.p1.1" class="ltx_p"><span id="A2.I10.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Searchability:</span><span id="A2.I10.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> On the target search engine
+(Xiaohongshu), can this query retrieve effective content?</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.9" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Entry points:<span id="A2.SS1.p2.pic1.p14.9.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I11" class="ltx_itemize">
+<span id="A2.I11.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I11.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I11.i1.p1.1" class="ltx_p"><code id="A2.I11.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/DisentangledOutlineJudgeBlueprintStyleQA_ZH.jinja2</code><span id="A2.I11.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+— search query generation guidelines (most commonly modified)</span></span>
+</span></span>
+<span id="A2.I11.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I11.i2.p1" class="ltx_para">
+<span id="A2.I11.i2.p1.1" class="ltx_p"><code id="A2.I11.i2.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/DisentangledOutlineJudgeBlueprintAPIService.py</code><span id="A2.I11.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+— <code id="A2.I11.i2.p1.1.2.1" class="ltx_verbatim ltx_font_typewriter">_validate_and_fix_blueprints</code>,
+<code id="A2.I11.i2.p1.1.2.2" class="ltx_verbatim ltx_font_typewriter">_generate_additional_queries</code>,
+<code id="A2.I11.i2.p1.1.2.3" class="ltx_verbatim ltx_font_typewriter">_check_query_quality</code></span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.10" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 2: Search Query Count and Coverage</span></span>
+<span id="A2.SS1.p2.pic1.p14.11" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does the total number of search queries cover all dimensions of the
+query? Is the number of queries per blueprint sufficient?</span></span>
+<span id="A2.SS1.p2.pic1.p14.12" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Entry points:<span id="A2.SS1.p2.pic1.p14.12.1.1" class="ltx_text ltx_font_medium"> gin configuration (<code id="A2.SS1.p2.pic1.p14.12.1.1.1" class="ltx_verbatim ltx_font_typewriter">min_query_len</code>,
+<code id="A2.SS1.p2.pic1.p14.12.1.1.2" class="ltx_verbatim ltx_font_typewriter">min_query_per_blueprint</code>, <code id="A2.SS1.p2.pic1.p14.12.1.1.3" class="ltx_verbatim ltx_font_typewriter">max_query_len</code>)</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.13" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 3: Outline Structure Optimization</span></span>
+<span id="A2.SS1.p2.pic1.p14.14" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Blueprints determine the direction of search queries. If blueprints
+deviate from the core intent of the query, even high-quality search
+queries will be futile. When <code id="A2.SS1.p2.pic1.p14.14.1.1" class="ltx_verbatim ltx_font_typewriter">completeness_reasoning</code> repeatedly
+points to missing dimensions, prioritize fixing this.</span></span>
+<span id="A2.SS1.p2.pic1.p14.15" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.15.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Entry points:<span id="A2.SS1.p2.pic1.p14.15.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I12" class="ltx_itemize">
+<span id="A2.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I12.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I12.i1.p1.1" class="ltx_p"><code id="A2.I12.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/DisentangledOutlineJudgeBlueprintStyleQA_ZH.jinja2</code><span id="A2.I12.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+— outline key point update strategy</span></span>
+</span></span>
+<span id="A2.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I12.i2.p1" class="ltx_para">
+<span id="A2.I12.i2.p1.1" class="ltx_p"><code id="A2.I12.i2.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/IntentPlanner_ZH.jinja2</code><span id="A2.I12.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+— intent analysis prompt</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.16" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 4: Search Parameter Tuning</span></span>
+<span id="A2.SS1.p2.pic1.p14.17" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">Adjustable parameters such as <code id="A2.SS1.p2.pic1.p14.17.1.1" class="ltx_verbatim ltx_font_typewriter">top_k</code>, filter strategies, etc.
+(Note: <code id="A2.SS1.p2.pic1.p14.17.1.2" class="ltx_verbatim ltx_font_typewriter">search_engine</code> and <code id="A2.SS1.p2.pic1.p14.17.1.3" class="ltx_verbatim ltx_font_typewriter">num_searches</code> cannot be modified.)</span></span>
+<span id="A2.SS1.p2.pic1.p14.18" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.18.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Entry points:<span id="A2.SS1.p2.pic1.p14.18.1.1" class="ltx_text ltx_font_medium"> gin configuration</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.19" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 5: Post-Processing and Quality Control</span></span>
+<span id="A2.SS1.p2.pic1.p14.20" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">Deduplication, truncation, expansion, and quality-checking logic applied
+after search query generation. When analysis reveals that low-quality
+queries originate from post-processing (e.g., queries supplemented by
+<code id="A2.SS1.p2.pic1.p14.20.1.1" class="ltx_verbatim ltx_font_typewriter">_generate_additional_queries</code>, queries expanded by
+<code id="A2.SS1.p2.pic1.p14.20.1.2" class="ltx_verbatim ltx_font_typewriter">_broaden_queries</code>), prioritize fixing here.</span></span>
+<span id="A2.SS1.p2.pic1.p14.21" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.21.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Entry points:<span id="A2.SS1.p2.pic1.p14.21.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I13" class="ltx_itemize">
+<span id="A2.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I13.i1.p1" class="ltx_para">
+<span id="A2.I13.i1.p1.1" class="ltx_p"><code id="A2.I13.i1.p1.1.1" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/api/DisentangledOutlineJudgeBlueprintAPIService.py</code><span id="A2.I13.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+— <code id="A2.I13.i1.p1.1.2.1" class="ltx_verbatim ltx_font_typewriter">_smart_split_query</code>, <code id="A2.I13.i1.p1.1.2.2" class="ltx_verbatim ltx_font_typewriter">_truncate_long_queries</code>,
+<code id="A2.I13.i1.p1.1.2.3" class="ltx_verbatim ltx_font_typewriter">_broaden_queries</code>, <code id="A2.I13.i1.p1.1.2.4" class="ltx_verbatim ltx_font_typewriter">_check_query_quality</code></span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.22" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Strategy 6: Search Query Effectiveness Feedback Mechanism</span></span>
+<span id="A2.SS1.p2.pic1.p14.23" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">The Memory system extracts the actual retrieval effectiveness of search
+queries for the same query from historical traces, and injects this
+information into the pipeline LLM’s prompt at runtime to help it generate
+more effective search queries.</span></span>
+<span id="A2.SS1.p2.pic1.p14.24" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.24.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Design principles:<span id="A2.SS1.p2.pic1.p14.24.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I14" class="ltx_itemize">
+<span id="A2.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I14.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I14.i1.p1.1" class="ltx_p"><span id="A2.I14.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Exact query matching only:</span><span id="A2.I14.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Optimal search strategies
+vary greatly across different query types; fuzzy / global
+matching introduces noise</span></span>
+</span></span>
+<span id="A2.I14.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I14.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I14.i2.p1.1" class="ltx_p"><span id="A2.I14.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Feed back search query effectiveness data only, do not
+expose old-round blueprints:</span><span id="A2.I14.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Avoids anchoring to old-round
+outline structures; template instructions (not historical
+examples) should drive blueprint generation</span></span>
+</span></span>
+<span id="A2.I14.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I14.i3.p1" class="ltx_para">
+<span id="A2.I14.i3.p1.1" class="ltx_p"><span id="A2.I14.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Aggregate cross-round data:</span><span id="A2.I14.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The effectiveness of all
+search queries for the same query across multiple rounds is
+aggregated to form a whitelist/blacklist of search queries for
+that query</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.25" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.25.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Working mechanism:<span id="A2.SS1.p2.pic1.p14.25.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I15" class="ltx_enumerate">
+<span id="A2.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I15.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I15.i1.p1.1" class="ltx_p"><span id="A2.I15.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">After each batch eval round, automatically save
+</span><code id="A2.I15.i1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">harness/memory/traces_{timestamp}.jsonl</code><span id="A2.I15.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, containing
+per-query search query document quality details
+(</span><code id="A2.I15.i1.p1.1.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">per_query_doc_stats</code><span id="A2.I15.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">: </span><code id="A2.I15.i1.p1.1.6" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">avg_relevance</code><span id="A2.I15.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">,
+</span><code id="A2.I15.i1.p1.1.8" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">high_relevance_ratio</code><span id="A2.I15.i1.p1.1.9" class="ltx_text" style="--ltx-fg-color:#000000;">, etc. per query)</span></span>
+</span></span>
+<span id="A2.I15.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I15.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I15.i2.p1.1" class="ltx_p"><span id="A2.I15.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">At the start of the next round, for each query, exactly match
+historical traces and aggregate effectiveness data across all
+historical search queries (when the same query appears in
+multiple rounds, use the most recent data)</span></span>
+</span></span>
+<span id="A2.I15.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I15.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I15.i3.p1.1" class="ltx_p"><span id="A2.I15.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Divide into high-effectiveness / low-effectiveness groups
+using a </span><code id="A2.I15.i3.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">high_relevance_ratio</code><span id="A2.I15.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> threshold of 0.5 (aligned
+with the judge scoring criterion “relevance score </span><math id="A2.I15.i3.p1.m1" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A2.I15.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> 0.5”)</span></span>
+</span></span>
+<span id="A2.I15.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I15.i4.p1" class="ltx_para">
+<span id="A2.I15.i4.p1.1" class="ltx_p"><span id="A2.I15.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Format and inject into the user prompt at </span><code id="A2.I15.i4.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">turn_id=0</code><span id="A2.I15.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.
+The system prompt of the outline generation template contains
+“Historical Search Query Effectiveness Feedback Usage
+Instructions” to guide the LLM in utilizing the data</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.26" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.26.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example injected content:<span id="A2.SS1.p2.pic1.p14.26.1.1" class="ltx_text"></span></span></span><pre id="A2.SS1.p2.pic1.p14.27" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">## High-effectiveness queries (3, returned documents highly relevant)
+- &quot;XX brand review&quot;: avg_relevance=0.72, 8/10 documents relevant
+
+## Low-effectiveness queries (2, please avoid similar queries)
+- &quot;how is XX&quot;: avg_relevance=0.15, 1/10 documents relevant
+</pre>
+<span id="A2.SS1.p2.pic1.p14.28" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.28.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Fallback:<span id="A2.SS1.p2.pic1.p14.28.1.1" class="ltx_text ltx_font_medium"> If historical traces have no per-query details
+(old format), only show the search queries and evaluations from
+low-scoring rounds as negative references when the score gap <math id="A2.SS1.p2.pic1.m9" class="ltx_Math" alttext="\geq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><annotation encoding="application/x-tex">\geq</annotation></semantics></math> 1.0.</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.29" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.29.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Adjustable directions:<span id="A2.SS1.p2.pic1.p14.29.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I16" class="ltx_itemize">
+<span id="A2.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I16.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I16.i1.p1.1" class="ltx_p"><span id="A2.I16.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Display count limit (currently 5 per group; modify
+</span><code id="A2.I16.i1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_format_query_performance_feedback</code><span id="A2.I16.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">)</span></span>
+</span></span>
+<span id="A2.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I16.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I16.i2.p1.1" class="ltx_p"><span id="A2.I16.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">High / low effectiveness threshold (currently 0.5; modify
+</span><code id="A2.I16.i2.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_format_query_performance_feedback</code><span id="A2.I16.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">)</span></span>
+</span></span>
+<span id="A2.I16.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I16.i3.p1" class="ltx_para">
+<span id="A2.I16.i3.p1.1" class="ltx_p"><span id="A2.I16.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Fallback score gap threshold (currently 1.0; modify
+</span><code id="A2.I16.i3.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">_format_overall_feedback</code><span id="A2.I16.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">)</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.30" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.30.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Note:<span id="A2.SS1.p2.pic1.p14.30.1.1" class="ltx_text ltx_font_medium"> During the first batch eval (v0_baseline), the memory
+directory is empty and no feedback will be injected. Takes effect from
+v1 onward. Since <code id="A2.SS1.p2.pic1.p14.30.1.1.1" class="ltx_verbatim ltx_font_typewriter">fixed_sample_size=10</code> guarantees the same set
+of queries is used across rounds, exact matching is guaranteed to hit.</span></span></span>
+<span id="A2.SS1.p2.pic1.p14.31" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.31.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Data-Driven Analysis</span></span>
+<span id="A2.I17" class="ltx_itemize">
+<span id="A2.I17.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I17.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I17.i1.p1.1" class="ltx_p"><span id="A2.I17.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">summary.md</span><span id="A2.I17.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> (must read each round): aggregate metrics,
+statistics by intent, full case details (including blueprints,
+search queries, </span><span id="A2.I17.i1.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">all-dimension reasoning</span><span id="A2.I17.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">,
+</span><span id="A2.I17.i1.p1.1.5" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">per-query search query quality distribution and
+low-quality query details</span><span id="A2.I17.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">)</span></span>
+</span></span>
+<span id="A2.I17.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I17.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I17.i2.p1.1" class="ltx_p"><span id="A2.I17.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">details.jsonl</span><span id="A2.I17.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: per-case metric details</span></span>
+</span></span>
+<span id="A2.I17.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I17.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I17.i3.p1.1" class="ltx_p"><span id="A2.I17.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">harness/memory/traces_*.jsonl</span><span id="A2.I17.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: complete trace for each
+round (including per-query document quality details), for
+deeper analysis</span></span>
+</span></span>
+<span id="A2.I17.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I17.i4.p1" class="ltx_para">
+<span id="A2.I17.i4.p1.1" class="ltx_p"><span id="A2.I17.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">full_results.jsonl</span><span id="A2.I17.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> (in the batch output directory):
+complete </span><code id="A2.I17.i4.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_agent</code><span id="A2.I17.i4.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> output with all intermediate results</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p14.32" class="ltx_p"><span id="A2.SS1.p2.pic1.p14.32.1" class="ltx_text" style="--ltx-fg-color:#000000;">Do not limit yourself to minor parameter adjustments. If analysis
+reveals a structural problem, the modification should be of corresponding
+magnitude.</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.p7" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A2.SS1.p2.pic1.p15" class="ltx_para">
+<span id="A2.SS1.p2.pic1.p15.1" class="ltx_p"><span id="A2.SS1.p2.pic1.p15.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## VII. Precautions</span></span>
+<span id="A2.I18" class="ltx_enumerate">
+<span id="A2.I18.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I18.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i1.p1.1" class="ltx_p"><span id="A2.I18.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Working directory:</span><span id="A2.I18.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> All commands are executed under the
+project root directory.</span></span>
+</span></span>
+<span id="A2.I18.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I18.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i2.p1.1" class="ltx_p"><span id="A2.I18.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Do not modify</span><span id="A2.I18.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><code id="A2.I18.i2.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_batch_agent</code><span id="A2.I18.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">,
+</span><code id="A2.I18.i2.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">extract_metrics</code><span id="A2.I18.i2.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">, or </span><code id="A2.I18.i2.p1.1.7" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">aggregate_metrics</code><span id="A2.I18.i2.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;">
+</span><span id="A2.I18.i2.p1.1.9" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">in</span><span id="A2.I18.i2.p1.1.10" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><code id="A2.I18.i2.p1.1.11" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">eval_outline_judge.py</code><span id="A2.I18.i2.p1.1.12" class="ltx_text" style="--ltx-fg-color:#000000;">.
+Only modify templates, API service code, and configuration.</span></span>
+</span></span>
+<span id="A2.I18.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I18.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i3.p1.1" class="ltx_p"><span id="A2.I18.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluator not modifiable:</span><span id="A2.I18.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+</span><code id="A2.I18.i3.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">JudgeSearchQueryDiversityAPIService.py</code><span id="A2.I18.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and
+</span><code id="A2.I18.i3.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">JudgeSearchQueryDiversity_ZH.jinja2</code><span id="A2.I18.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> must not be
+modified. These are the final scoring services — modifying
+the scorer is equivalent to cheating.</span></span>
+</span></span>
+<span id="A2.I18.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I18.i4.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i4.p1.1" class="ltx_p"><span id="A2.I18.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Each round’s modifications must be based on
+best_version only:</span><span id="A2.I18.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Do not continue modifying on top of a
+regressed version.</span></span>
+</span></span>
+<span id="A2.I18.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A2.I18.i5.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i5.p1.1" class="ltx_p"><span id="A2.I18.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Read historical changelogs to avoid repetition:</span><span id="A2.I18.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Do not
+retry the same changes that have already failed.</span></span>
+</span></span>
+<span id="A2.I18.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A2.I18.i6.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i6.p1.1" class="ltx_p"><span id="A2.I18.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Read summary.md before analyzing:</span><span id="A2.I18.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Before each round’s
+analysis, first read </span><code id="A2.I18.i6.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">summary.md</code><span id="A2.I18.i6.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> under the
+</span><code id="A2.I18.i6.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">best_version</code><span id="A2.I18.i6.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> directory to understand the actual model
+output (blueprints, search queries, reasoning); do not rely
+solely on aggregate scores.</span></span>
+</span></span>
+<span id="A2.I18.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A2.I18.i7.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i7.p1.1" class="ltx_p"><span id="A2.I18.i7.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Read the code before modifying:</span><span id="A2.I18.i7.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Before modifying any
+file, read the complete current version of the code to
+understand the existing logic.</span></span>
+</span></span>
+<span id="A2.I18.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">8.</span> 
+<span id="A2.I18.i8.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i8.p1.1" class="ltx_p"><span id="A2.I18.i8.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">API cost awareness:</span><span id="A2.I18.i8.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Each batch round involves calls to
+Gemini + Google Search + GPT-oss.</span></span>
+</span></span>
+<span id="A2.I18.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">9.</span> 
+<span id="A2.I18.i9.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i9.p1.1" class="ltx_p"><span id="A2.I18.i9.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Template paths:</span><span id="A2.I18.i9.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> All templates are loaded at runtime
+from </span><code id="A2.I18.i9.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">./template/</code><span id="A2.I18.i9.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">. When modifying templates, edit files
+under </span><code id="A2.I18.i9.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/</code><span id="A2.I18.i9.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">; snapshots also store files from
+</span><code id="A2.I18.i9.p1.1.7" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">template/</code><span id="A2.I18.i9.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A2.I18.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">10.</span> 
+<span id="A2.I18.i10.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i10.p1.1" class="ltx_p"><span id="A2.I18.i10.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Parameter configuration:</span><span id="A2.I18.i10.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> All API service parameters in
+</span><code id="A2.I18.i10.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_agent</code><span id="A2.I18.i10.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> are controlled via gin configuration
+(</span><code id="A2.I18.i10.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">test_harness_outline_xhs.gin</code><span id="A2.I18.i10.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">). To adjust parameters,
+modify the gin configuration file.</span></span>
+</span></span>
+<span id="A2.I18.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">11.</span> 
+<span id="A2.I18.i11.p1" class="ltx_para ltx_noindent">
+<span id="A2.I18.i11.p1.1" class="ltx_p"><span id="A2.I18.i11.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Non-modifiable search parameters:</span><span id="A2.I18.i11.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+</span><code id="A2.I18.i11.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_engine = &quot;xiaohongshu&quot;</code><span id="A2.I18.i11.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and
+</span><code id="A2.I18.i11.p1.1.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">num_searches = 10</code><span id="A2.I18.i11.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> are fixed and must not be modified.</span></span>
+</span></span>
+<span id="A2.I18.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">12.</span> 
+<span id="A2.I18.i12.p1" class="ltx_para">
+<span id="A2.I18.i12.p1.1" class="ltx_p"><span id="A2.I18.i12.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Optimization target:</span><span id="A2.I18.i12.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Only </span><code id="A2.I18.i12.p1.1.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">search_coverage.mean</code><span id="A2.I18.i12.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+is the optimization target; all other metrics are for reference
+and display purposes only.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,134 @@
+<svg id="A1.SS2.p2.pic1" class="ltx_picture" height="890.53" overflow="visible" version="1.1" viewbox="0 0 653.15 890.53" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,890.53) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#408080;" fill="#408080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 884.62 C 0 887.89 2.64 890.53 5.91 890.53 L 647.24 890.53 C 650.51 890.53 653.15 887.89 653.15 884.62 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFFF;" fill="#F2FFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 866.42 L 651.18 866.42 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 875.01)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A1.SS2.p2.pic1.1.1" class="ltx_p"><span id="A1.SS2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt: Query Classifier Agent</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 81.5)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:55.87em;--ltx-fo-depth:4.89em;font-size:10pt;" height="840.84" overflow="visible" transform="matrix(1 0 0 -1 0 773.11)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS2.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.SS2.p2.pic1.p4" class="ltx_para">
+<span id="A1.SS2.p2.pic1.p4.1" class="ltx_p"><span id="A1.SS2.p2.pic1.p4.1.1" class="ltx_text" style="--ltx-fg-color:#000000;"># Role Definition</span></span>
+<span id="A1.SS2.p2.pic1.p4.2" class="ltx_p"><span id="A1.SS2.p2.pic1.p4.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a professional text classification assistant, responsible for
+accurately categorizing user queries into the corresponding category.</span></span>
+</span>
+<span id="A1.SS2.p2.pic1.p1" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A1.SS2.p2.pic1.p5" class="ltx_para">
+<span id="A1.SS2.p2.pic1.p5.1" class="ltx_p"><span id="A1.SS2.p2.pic1.p5.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Task Description</span></span>
+<span id="A1.SS2.p2.pic1.p5.2" class="ltx_p"><span id="A1.SS2.p2.pic1.p5.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze the user’s input query, select the <span id="A1.SS2.p2.pic1.p5.2.1.1" class="ltx_text ltx_font_bold">single best-matching</span>
+category from the list below, and output only that category name — do not
+output anything else.</span></span>
+</span>
+<span id="A1.SS2.p2.pic1.p2" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A1.SS2.p2.pic1.p6" class="ltx_para">
+<span id="A1.SS2.p2.pic1.p6.1" class="ltx_p"><span id="A1.SS2.p2.pic1.p6.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Available Categories</span></span>
+<span id="A1.I14" class="ltx_itemize">
+<span id="A1.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i1.p1.1" class="ltx_p"><span id="A1.I14.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Finance &amp; Business</span></span>
+</span></span>
+<span id="A1.I14.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i2.p1.1" class="ltx_p"><span id="A1.I14.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Science &amp; Technology</span></span>
+</span></span>
+<span id="A1.I14.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i3.p1.1" class="ltx_p"><span id="A1.I14.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Software Development</span></span>
+</span></span>
+<span id="A1.I14.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i4.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i4.p1.1" class="ltx_p"><span id="A1.I14.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Education &amp; Jobs</span></span>
+</span></span>
+<span id="A1.I14.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i5.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i5.p1.1" class="ltx_p"><span id="A1.I14.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Health</span></span>
+</span></span>
+<span id="A1.I14.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i6.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i6.p1.1" class="ltx_p"><span id="A1.I14.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Literature</span></span>
+</span></span>
+<span id="A1.I14.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i7.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i7.p1.1" class="ltx_p"><span id="A1.I14.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">History</span></span>
+</span></span>
+<span id="A1.I14.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i8.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i8.p1.1" class="ltx_p"><span id="A1.I14.i8.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Hardware</span></span>
+</span></span>
+<span id="A1.I14.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i9.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i9.p1.1" class="ltx_p"><span id="A1.I14.i9.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Industrial</span></span>
+</span></span>
+<span id="A1.I14.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i10.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i10.p1.1" class="ltx_p"><span id="A1.I14.i10.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Art &amp; Design</span></span>
+</span></span>
+<span id="A1.I14.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i11.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i11.p1.1" class="ltx_p"><span id="A1.I14.i11.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Games</span></span>
+</span></span>
+<span id="A1.I14.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i12.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i12.p1.1" class="ltx_p"><span id="A1.I14.i12.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Crime &amp; Law</span></span>
+</span></span>
+<span id="A1.I14.i13" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i13.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i13.p1.1" class="ltx_p"><span id="A1.I14.i13.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Entertainment</span></span>
+</span></span>
+<span id="A1.I14.i14" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i14.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i14.p1.1" class="ltx_p"><span id="A1.I14.i14.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Sports &amp; Fitness</span></span>
+</span></span>
+<span id="A1.I14.i15" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i15.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i15.p1.1" class="ltx_p"><span id="A1.I14.i15.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Software</span></span>
+</span></span>
+<span id="A1.I14.i16" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i16.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i16.p1.1" class="ltx_p"><span id="A1.I14.i16.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Transportation</span></span>
+</span></span>
+<span id="A1.I14.i17" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i17.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i17.p1.1" class="ltx_p"><span id="A1.I14.i17.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Religion</span></span>
+</span></span>
+<span id="A1.I14.i18" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i18.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i18.p1.1" class="ltx_p"><span id="A1.I14.i18.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Home &amp; Hobbies</span></span>
+</span></span>
+<span id="A1.I14.i19" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i19.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i19.p1.1" class="ltx_p"><span id="A1.I14.i19.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Travel</span></span>
+</span></span>
+<span id="A1.I14.i20" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i20.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i20.p1.1" class="ltx_p"><span id="A1.I14.i20.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Food &amp; Dining</span></span>
+</span></span>
+<span id="A1.I14.i21" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i21.p1" class="ltx_para ltx_noindent">
+<span id="A1.I14.i21.p1.1" class="ltx_p"><span id="A1.I14.i21.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Fashion &amp; Beauty</span></span>
+</span></span>
+<span id="A1.I14.i22" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i22.p1" class="ltx_para">
+<span id="A1.I14.i22.p1.1" class="ltx_p"><span id="A1.I14.i22.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Social Life</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS2.p2.pic1.p3" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:440.7pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A1.SS2.p2.pic1.p7" class="ltx_para">
+<span id="A1.SS2.p2.pic1.p7.1" class="ltx_p"><span id="A1.SS2.p2.pic1.p7.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Output Rules</span></span>
+<span id="A1.I15" class="ltx_enumerate">
+<span id="A1.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I15.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I15.i1.p1.1" class="ltx_p"><span id="A1.I15.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output only the category name — do not add any explanation,
+punctuation, or extra text</span></span>
+</span></span>
+<span id="A1.I15.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I15.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I15.i2.p1.1" class="ltx_p"><span id="A1.I15.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Must select from the categories listed above — do not create
+new categories</span></span>
+</span></span>
+<span id="A1.I15.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I15.i3.p1" class="ltx_para">
+<span id="A1.I15.i3.p1.1" class="ltx_p"><span id="A1.I15.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Choose the category that most closely matches the core intent
+of the query</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>
