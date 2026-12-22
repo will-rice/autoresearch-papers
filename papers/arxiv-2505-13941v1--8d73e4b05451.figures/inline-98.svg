@@ -1,0 +1,32 @@
+<svg id="A4.SS3.p2.pic1" class="ltx_picture" height="379.02" overflow="visible" version="1.1" viewbox="0 0 477.38 379.02" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,379.02) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 373.12 C 0 376.38 2.64 379.02 5.91 379.02 L 471.47 379.02 C 474.73 379.02 477.38 376.38 477.38 373.12 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 354.91 L 475.41 354.91 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 356.88 L 1.97 373.12 C 1.97 375.29 3.73 377.05 5.91 377.05 L 471.47 377.05 C 473.65 377.05 475.41 375.29 475.41 373.12 L 475.41 356.88 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 363.51)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A4.SS3.p2.pic1.1.1" class="ltx_p"><span id="A4.SS3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Tool Registry for TimeSeries Tasks</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:23.55em;--ltx-fo-depth:0.25em;font-size:10pt;" class="ltx_minipage" height="329.32" overflow="visible" transform="matrix(1 0 0 -1 0 325.87)" width="29.88em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS3.p2.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">{
+  &quot;name&quot;: &quot;autogluon.timeseries&quot;,
+  &quot;version&quot;: &quot;1.2.0&quot;,
+  &quot;description&quot;: &quot;AutoGluon Timeseries is an open-source AutoML
+  framework that automates the training and tuning of forecasting models
+  for time series data, handling tasks from preprocessing to model
+  ensembling with built-in support for both univariate and multivariate
+  forecasting.&quot;,
+  &quot;features&quot;: [
+    &quot;timeseries forecasting&quot;
+  ],
+  &quot;requirements&quot;: [],
+  &quot;prompt_template&quot;: [
+    &quot;DO NOT drop any data samples (to make sure the frequency
+    isregular).&quot;,
+    &quot;Use Autogluon Timeseries with the following parameters:&quot;,
+    &quot;- time_limit: 1800 seconds&quot;,
+    &quot;- presets: \\\&quot;medium_quality\\\&quot;&quot;,
+    &quot;  - tuning_data: only use validation if there is a
+    validationdataset.&quot;,
+    &quot;Note that the prediction is given in a column named \&quot;mean\&quot;. You
+    need to rename the column in the result.&quot;,
+    &quot;‘from_data_frame()‘ method of TimeSeriesDataFrame does not accept a
+    ’target’ parameter.&quot;,
+    &quot;If there are known covariates, they should be specified in both
+    TimeSeriesPredictor initialization AND predict.&quot;
+  ]
+}
+</pre></span></span></foreignobject></g></g></svg>

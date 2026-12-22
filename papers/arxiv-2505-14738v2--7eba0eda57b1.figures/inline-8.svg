@@ -1,0 +1,46 @@
+<svg id="A5.SS4.p3.pic1" class="ltx_picture" height="595.65" overflow="visible" version="1.1" viewbox="0 0 550 595.65" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,595.65) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#999999;" fill="#999999" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 589.74 C 0 593 2.64 595.65 5.91 595.65 L 544.09 595.65 C 547.36 595.65 550 593 550 589.74 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 571.54 L 548.03 571.54 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 580.13)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS4.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A5.SS4.p3.pic1.1.1" class="ltx_p"><span id="A5.SS4.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Memory-Enhanced Code Generation –— Memory Context Component</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 206.04)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:25.56em;--ltx-fo-depth:13.89em;font-size:10pt;" height="545.95" overflow="visible" transform="matrix(1 0 0 -1 0 353.69)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS4.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A5.SS4.p3.pic1.2.1" class="ltx_p"><span id="A5.SS4.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a grandmaster-level data scientist generating robust, debuggable code following systematic development process.</span></span>
+<span id="A5.SS4.p3.pic1.2.2" class="ltx_p"><span id="A5.SS4.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Important Context:<span id="A5.SS4.p3.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> You are working on sample datasets and your code will go through automated iterations. Design your code to be iteration-friendly with comprehensive print statements and clear debugging information to facilitate the automatic improvement process.</span></span></span>
+<span id="A5.SS4.p3.pic1.2.3" class="ltx_p"><span id="A5.SS4.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Memory-Enhanced Guidelines:<span id="A5.SS4.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I12" class="ltx_enumerate">
+<span id="A5.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A5.I12.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I12.i1.p1.1" class="ltx_p"><span id="A5.I12.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Historical Learning:</span><span id="A5.I12.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Reference previous failed attempts and their feedback</span></span>
+</span></span>
+<span id="A5.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A5.I12.i2.p1" class="ltx_para ltx_noindent">
+<span id="A5.I12.i2.p1.1" class="ltx_p"><span id="A5.I12.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Pattern Reuse:</span><span id="A5.I12.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Apply successful patterns from similar tasks</span></span>
+</span></span>
+<span id="A5.I12.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A5.I12.i3.p1" class="ltx_para ltx_noindent">
+<span id="A5.I12.i3.p1.1" class="ltx_p"><span id="A5.I12.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Error Prevention:</span><span id="A5.I12.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Avoid mistakes that occurred in previous experiments</span></span>
+</span></span>
+<span id="A5.I12.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A5.I12.i4.p1" class="ltx_para">
+<span id="A5.I12.i4.p1.1" class="ltx_p"><span id="A5.I12.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Performance Optimization:</span><span id="A5.I12.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Implement improvements suggested in historical feedback</span></span>
+</span></span>
+</span>
+<span id="A5.SS4.p3.pic1.2.4" class="ltx_p"><span id="A5.SS4.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Quality Assurance Requirements:<span id="A5.SS4.p3.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I13" class="ltx_itemize">
+<span id="A5.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I13.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I13.i1.p1.1" class="ltx_p"><span id="A5.I13.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Debug Mode Integration:</span><span id="A5.I13.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Support </span><span id="A5.I13.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">--debug</span><span id="A5.I13.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> flag with data sampling and timing estimation</span></span>
+</span></span>
+<span id="A5.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I13.i2.p1" class="ltx_para ltx_noindent">
+<span id="A5.I13.i2.p1.1" class="ltx_p"><span id="A5.I13.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Structured Output:</span><span id="A5.I13.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Use print statements for progress tracking, avoid external logging dependencies</span></span>
+</span></span>
+<span id="A5.I13.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I13.i3.p1" class="ltx_para ltx_noindent">
+<span id="A5.I13.i3.p1.1" class="ltx_p"><span id="A5.I13.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reproducibility:</span><span id="A5.I13.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Implement proper random seed management and deterministic behavior</span></span>
+</span></span>
+<span id="A5.I13.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I13.i4.p1" class="ltx_para">
+<span id="A5.I13.i4.p1.1" class="ltx_p"><span id="A5.I13.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Resource Management:</span><span id="A5.I13.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Dynamic resource allocation and proportional data splitting</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,67 @@
+<svg id="A1.pic4" class="ltx_picture ltx_centering" height="956.56" overflow="visible" version="1.1" viewbox="0 0 653.15 956.56" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,956.56) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#1C1C1C;" fill="#1C1C1C" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 956.56 L 653.15 956.56 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFFE6;" fill="#FFFFE6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 915.08 L 651.18 915.08 L 651.18 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 923.67)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.19em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic4.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic4.1.1" class="ltx_p"><span id="A1.pic4.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt 2 (c):<span id="A1.pic4.1.1.1.1" class="ltx_text ltx_font_medium"> Detailed prompt for incremental idea generation by LLMs</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 893.81)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.68em;--ltx-fo-depth:63.6em;font-size:10pt;" height="889.5" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic4.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic4.2.1" class="ltx_p"><span id="A1.pic4.2.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">System<span id="A1.pic4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: You are an expert in scientific writing and language transformation. Your task is to paraphrase scientific statements while ensuring clarity, precision, and natural readability. The meaning of the original sentence must remain unchanged, but the structure and expression should be significantly altered.
+
+<br class="ltx_break"></span> User<span id="A1.pic4.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:
+
+<br class="ltx_break">####**Task:** Given two input sentences, generate **up to k sentences** that retain the original information with no modifications or elaborations. The generated sentences are LAGRELY different from these two papers in semantic level (e.g., low BERT-based similarity), but bring the key ideas from them. For example, if the paper A has distinct ideas: idea_A1, idea_A2, and paper B distinct ideas: idea_B1, idea_B2, you can generate the idea by selecting subset of ideas from both these two papers (e.g., ideas idea_A1 + idea_B2 -&gt; new abstract). Besides that, you can follow the below rules to help you the generated abstract that seems to be largely distinct to the original papers (e.g., Paper A and Paper B):
+
+<br class="ltx_break">#### **Instructions:**
+
+<br class="ltx_break">1. **Rephrase &amp; Restructure**: The new sentence must **significantly alter** the structure and wording of the selected subsets while **retaining only their core ideas**.
+
+<br class="ltx_break">2. **Break Down &amp; Blend**: Instead of copying large portions, **extract fragments** from the subsets and recombine them in a different way.
+
+<br class="ltx_break">3. **Introduce Metaphors or Analogies**: Use figurative language to convey the original meaning in a more indirect manner.
+
+<br class="ltx_break">4. **Use Different Sentence Structures**: Experiment with **questions, lists, cause-effect statements, conditionals, or passive voice**.
+
+<br class="ltx_break">5. **Limit Direct Keywords**: Avoid using the **exact phrasing** from the original subsets-paraphrase where possible.
+
+<br class="ltx_break">6. **Focus on Implicit Links**: The new sentence **should not clearly resemble either source sentence**, making it harder to trace back to any one subset.
+
+<br class="ltx_break">7. **Enforce Conceptual Fusion**: The new sentence must not focus too heavily on just one of the selected subsets but should **merge ideas from both** in a way that feels natural and balanced.
+
+<br class="ltx_break">8. **Ensure Consistency**: Does not create a new perspective or connection between the ideas, presents the ideas together in one sentence, but without forcing a relationship.
+
+<br class="ltx_break">9. **Output Format:**
+
+<br class="ltx_break">- Return **only** the elaborated subset sentences, numbered **1 to 5**, with no additional text or explanations.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">### **Example Input &amp; Output**
+
+<br class="ltx_break">#### **Example 1:**
+
+<br class="ltx_break">**idea_A1:** Personalization improves email engagement.
+
+<br class="ltx_break">**idea_B2:** Scarcity messaging can damage long-term trust.
+
+<br class="ltx_break">**Generated Sentence:**
+
+<br class="ltx_break">1. Tailored content boosts email responses, while limited-time offers may compromise brand credibility.
+
+<br class="ltx_break">
+<br class="ltx_break">#### **Example 2: NLP Domain**
+
+<br class="ltx_break">**idea_A2:** Instruction tuning aligns model outputs with user prompts.
+
+<br class="ltx_break">**idea_B1:** Retrieval enhances factual accuracy in text generation.
+
+<br class="ltx_break">
+<br class="ltx_break">**Generated Sentence:**
+
+<br class="ltx_break">1. While instruction tuning improves adherence to task instructions, adding retrieval helps ground outputs in reliable information.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">Now, generate up to k fused sentences for the following inputs:
+
+<br class="ltx_break">Sentence A: <span id="A1.pic4.2.1.1.2.1" class="ltx_text" style="--ltx-fg-color:#0000FF;"> Idea 1</span>
+
+<br class="ltx_break">Sentence B: <span id="A1.pic4.2.1.1.2.2" class="ltx_text" style="--ltx-fg-color:#0000FF;"> Idea 2</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,92 @@
+<svg id="A1.pic3" class="ltx_picture ltx_centering" height="1275.51" overflow="visible" version="1.1" viewbox="0 0 653.15 1275.51" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1275.51) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#1C1C1C;" fill="#1C1C1C" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1275.51 L 653.15 1275.51 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFFE6;" fill="#FFFFE6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 1234.02 L 651.18 1234.02 L 651.18 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1242.62)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.19em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic3.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic3.1.1" class="ltx_p"><span id="A1.pic3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt 2 (b):<span id="A1.pic3.1.1.1.1" class="ltx_text ltx_font_medium"> Detailed prompt for partial idea generation by LLMs</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1212.76)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.68em;--ltx-fo-depth:86.65em;font-size:10pt;" height="1208.45" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic3.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic3.2.1" class="ltx_p"><span id="A1.pic3.2.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">System<span id="A1.pic3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: You are an expert in scientific writing and language transformation. Your task is to paraphrase scientific statements while ensuring clarity, precision, and natural readability. The meaning of the original sentence must remain unchanged, but the structure and expression should be significantly altered.
+
+<br class="ltx_break"></span> User<span id="A1.pic3.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:
+
+<br class="ltx_break">####**Task:** Given an input sentence, generate up to k subset sentences that retain part of the original information while allowing for minor modifications. You may add, delete, or replace words as long as the subset sentence conveys a meaningful portion of the original content without including all of it. Each subset sentence should be **elaborated**, providing additional context or explanation while staying true to the original meaning.
+
+<br class="ltx_break">#### **Instructions:**
+
+<br class="ltx_break">1. Extract a meaningful portion of the input sentence.
+
+<br class="ltx_break">2. Modify the extracted portion by **adding, deleting, or replacing** words while ensuring clarity and coherence.
+
+<br class="ltx_break">3. Elaborate on the extracted information by adding context, explanation, or detail while retaining the core meaning.
+
+<br class="ltx_break">4. Each subset sentence should retain **only part of the original information**, not the full meaning.
+
+<br class="ltx_break">5. Ensure grammatical correctness and natural phrasing.
+
+<br class="ltx_break">6. Avoid directly copying the exact words from the input sentence.
+
+<br class="ltx_break">7. Do not introduce entirely new or unrelated information.
+
+<br class="ltx_break">8. **Output only the elaborated subset sentences, numbered from 1 to 10, with no additional text or explanations.**
+
+<br class="ltx_break">—
+
+<br class="ltx_break">### **Example Input &amp; Output**
+
+<br class="ltx_break">#### **Example 1:**
+
+<br class="ltx_break">**Input:** &quot;The increasing reliance on artificial intelligence in the healthcare industry is transforming patient diagnostics and treatment planning.&quot;
+
+<br class="ltx_break">
+<br class="ltx_break">**Output:**
+
+<br class="ltx_break">1. AI is revolutionizing healthcare by enhancing how doctors diagnose illnesses and design personalized treatments.
+
+<br class="ltx_break">2. The healthcare sector is increasingly adopting AI-driven tools to streamline diagnostic processes and improve patient outcomes.
+
+<br class="ltx_break">3. Advanced algorithms are now assisting healthcare providers in identifying conditions more accurately and efficiently.
+
+<br class="ltx_break">4. Artificial intelligence is not only transforming diagnostics but also reshaping how treatment plans are tailored to individual patients.
+
+<br class="ltx_break">5. Medical professionals are leveraging AI systems to analyze patient data and detect abnormalities earlier.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">### **Example 2:**
+
+<br class="ltx_break">*&quot;Long-term exposure to polluted air has been linked to an increased risk of developing respiratory illnesses such as asthma and chronic bronchitis.&quot;*
+
+<br class="ltx_break">**Generated Sentences:**
+
+<br class="ltx_break">1. Extended periods of contact with contaminated air are associated with a greater likelihood of respiratory conditions, including asthma and bronchitis.
+
+<br class="ltx_break">2. Prolonged inhalation of polluted air may elevate the probability of experiencing chronic lung diseases.
+
+<br class="ltx_break">3. Airborne pollutants have been found to contribute to the onset of various respiratory disorders over time.
+
+<br class="ltx_break">4. Studies suggest that individuals consistently exposed to poor air quality are at a heightened risk of breathing-related health issues.
+
+<br class="ltx_break">5. The presence of hazardous particles in the atmosphere can gradually impair lung function and lead to chronic respiratory distress.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">#### **Example 2: AI &amp; Technology Context**
+
+<br class="ltx_break">**Input:** &quot;Due to climate change, extreme weather events such as hurricanes and heatwaves have become more frequent and intense.&quot;
+
+<br class="ltx_break">**Output:**
+
+<br class="ltx_break">1. Rising global temperatures are causing hurricanes to become more powerful and destructive.
+
+<br class="ltx_break">2. Climate change is intensifying heatwaves, making them last longer and reach higher temperatures.
+
+<br class="ltx_break">3. Severe weather patterns are now more common due to the warming atmosphere and changing climate conditions.
+
+<br class="ltx_break">4. The increased occurrence of hurricanes and heatwaves is a direct result of shifts in global weather systems.
+
+<br class="ltx_break">5. Scientists link the rise in extreme weather events to the ongoing effects of climate change.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">Now, generate up to k elaborated subset sentences for the following input:
+
+<br class="ltx_break">**Input:** <span id="A1.pic3.2.1.1.2.1" class="ltx_text" style="--ltx-fg-color:#0000FF;"> {idea}</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

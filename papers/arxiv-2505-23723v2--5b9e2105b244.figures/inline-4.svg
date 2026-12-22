@@ -1,0 +1,17 @@
+<svg id="A2.SS3.p6.pic1" class="ltx_picture" height="355.9" overflow="visible" version="1.1" viewbox="0 0 477.38 355.9" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,355.9) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#385491;" fill="#385491" fill-opacity="1.0"><path style="stroke:none" d="M 0 12.5 L 0 343.39 C 0 350.3 5.6 355.9 12.5 355.9 L 464.87 355.9 C 471.78 355.9 477.38 350.3 477.38 343.39 L 477.38 12.5 C 477.38 5.6 471.78 0 464.87 0 L 12.5 0 C 5.6 0 0 5.6 0 12.5 Z" /></g><g style="--ltx-fill-color:#F8FAFC;" fill="#F8FAFC" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 12.5 L 0.69 316.97 L 476.68 316.97 L 476.68 12.5 C 476.68 5.98 471.4 0.69 464.87 0.69 L 12.5 0.69 C 5.98 0.69 0.69 5.98 0.69 12.5 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.5 324.29)"><foreignobject style="--ltx-fo-width:28.43em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.19em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="393.39"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:28.43em;">
+<span id="A2.SS3.p6.pic1.1.1" class="ltx_p"><span id="A2.SS3.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">An example of the first step action space(after filtering) when collecting training trajectories.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.5 15.27)"><foreignobject style="--ltx-fo-width:34.59em;--ltx-fo-height:20.95em;--ltx-fo-depth:0.2em;font-size:10pt;" height="292.66" overflow="visible" transform="matrix(1 0 0 -1 0 289.89)" width="478.63"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.59em;">
+<span id="A2.SS3.p6.pic1.2.1" class="ltx_p"><span id="A2.SS3.p6.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Tune the momentum parameter in the optimizer for better convergence.
+<br class="ltx_break">Use early stopping to terminate training when the test accuracy starts decreasing.
+<br class="ltx_break">Experiment with focal loss to deal with imbalanced data if classes are not evenly distributed.
+<br class="ltx_break">Regularize model weights with L1 or L2 regularization.
+<br class="ltx_break">Implement feature visualization to understand what features are being learned.
+<br class="ltx_break">Use a higher resolution for input images, if feasible, to capture more details.
+<br class="ltx_break">Increase the complexity of the neural network by adding more convolutional layers.
+<br class="ltx_break">Explore semi-supervised learning methods to leverage unlabeled data for training improvements.
+<br class="ltx_break">Normalize the data further by scaling the input images to a range of [0, 1].
+<br class="ltx_break">Experiment with different batch sizes to see if a smaller or larger batch size affects performance.
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

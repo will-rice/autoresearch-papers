@@ -1,0 +1,99 @@
+<svg id="A1.SS1.SSS4.p2.pic1" class="ltx_picture" height="744.28" overflow="visible" version="1.1" viewbox="0 0 477.38 744.28" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,744.28) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 738.37 C 0 741.64 2.64 744.28 5.91 744.28 L 471.47 744.28 C 474.73 744.28 477.38 741.64 477.38 738.37 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 702.03 L 475.41 702.03 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 704 L 1.97 738.37 C 1.97 740.55 3.73 742.31 5.91 742.31 L 471.47 742.31 C 473.65 742.31 475.41 740.55 475.41 738.37 L 475.41 704 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 711.39)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.25em;font-size:10pt;" height="30.44" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS4.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A1.SS1.SSS4.p2.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSS4.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Data Structure and Description for RVL-CDIP (Document Classification)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:29.88em;--ltx-fo-height:48.69em;--ltx-fo-depth:0.2em;font-size:10pt;" height="676.45" overflow="visible" transform="matrix(1 0 0 -1 0 673.68)" width="413.46"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS4.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:29.88em;">
+<span id="A1.SS1.SSS4.p2.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSS4.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Data Structure<span id="A1.SS1.SSS4.p2.pic1.2.1.1.1" class="ltx_text"></span></span></span><pre id="A1.SS1.SSS4.p2.pic1.2.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+----------
+rvl_cdip/training/inference.txt
+Content:
+File Size: 1.55 MB
+First few lines of the file:
+document
+imagesr/r/g/e/rge31d00/503210033+-0034.jpg
+imagesc/c/e/j/cej80d00/517306722+-6724.jpg
+imagesm/m/r/r/mrr36d00/50603620-3621.jpg
+----------
+rvl_cdip/training/val.txt
+Content:
+File Size: 1.64 MB
+First few lines (up to 1024 characters):
+document label
+imagesg/g/t/h/gth35e00/2024525661.jpg 11
+imagesi/i/y/k/iyk38c00/512015827+-5827.jpg 0
+imagesr/r/r/e/rre21e00/87103403.jpg 0
+----------
+rvl_cdip/training/train.txt
+Content:
+File Size: 13.09 MB
+First few lines:
+document label
+imagesq/q/o/c/qoc54c00/80035521.jpg 15
+imagese/e/w/c/ewc23d00/513280028.jpg 1
+imagesw/w/b/t/wbt26e00/2053453161.jpg 7
+----------
+rvl_cdip/training/readme.txt
+----------
+Group pattern: rvl_cdip/training/images/*/*/*/*/*/*.tiff
+(total 400000 files)
+Example file:
+rvl_cdip/training/images/imagesu/u/j/j/ujj43a00/87928159.tiff
+Content:
+File Size: 0.03 MB
+Image Format: TIFF
+Image Mode: L
+Image Size: (754, 1000)
+Array Shape: (1000, 754)
+Data Type: uint8
+Min Pixel Value: 0
+Max Pixel Value: 255
+Mean Pixel Value: 76.94
+Standard Deviation: 116.63
+----------
+</pre>
+<span id="A1.SS1.SSS4.p2.pic1.2.3" class="ltx_p"><span id="A1.SS1.SSS4.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Description (readme.txt)<span id="A1.SS1.SSS4.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span><pre id="A1.SS1.SSS4.p2.pic1.2.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+________________
+
+RVL-CDIP Dataset
+________________
+
+The RVL-CDIP (Ryerson Vision Lab Complex Document Information
+Processing) dataset consists of 400,000 grayscale images in
+16 classes, with 25,000 images per class. There are 320,000
+training images, 40,000 validation images, and 40,000 test
+images. The images are sized so their largest dimension does
+not exceed 1000 pixels.
+
+_______
+
+DETAILS
+_______
+
+The label files list the images and their categories in the
+following format:
+
+path/to/the/image.tif category
+
+where the categories are numbered 0 to 15, in the following order:
+
+0 letter
+1 form
+2 email
+3 handwritten
+4 advertisement
+5 scientific report
+6 scientific publication
+7 specification
+8 file folder
+9 news article
+10 budget
+11 invoice
+12 presentation
+13 questionnaire
+14 resume
+15 memo
+
+Prediction should be saved in a dataframe with column names &quot;document&quot;
+and &quot;label&quot;.
+</pre>
+</span></span></span></foreignobject></g></g></svg>

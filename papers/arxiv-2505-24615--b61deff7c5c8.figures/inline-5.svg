@@ -1,0 +1,93 @@
+<svg id="A1.pic2" class="ltx_picture ltx_centering" height="1142.67" overflow="visible" version="1.1" viewbox="0 0 653.15 1142.67" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1142.67) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#1C1C1C;" fill="#1C1C1C" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1142.67 L 653.15 1142.67 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFFE6;" fill="#FFFFE6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 1101.19 L 651.18 1101.19 L 651.18 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1109.78)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.19em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic2.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic2.1.1" class="ltx_p"><span id="A1.pic2.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt 2 (a):<span id="A1.pic2.1.1.1.1" class="ltx_text ltx_font_medium"> Detailed prompt for rephrased idea generation by LLMs</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1079.92)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.68em;--ltx-fo-depth:77.05em;font-size:10pt;" height="1075.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.pic2.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.pic2.2.1" class="ltx_p"><span id="A1.pic2.2.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">System<span id="A1.pic2.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: You are an expert in scientific writing and language transformation. Your task is to paraphrase scientific statements while ensuring clarity, precision, and natural readability. The meaning of the original sentence must remain unchanged, but the structure and expression should be significantly altered.
+
+<br class="ltx_break"></span> User<span id="A1.pic2.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:
+
+<br class="ltx_break">####**Task:** Given an input sentence, generate **up to 5 sentences** that retain the original information while allowing for modifications. Each generated sentence should be of the same meaning as the original, but with completely different words and structure.
+
+<br class="ltx_break">#### **Instructions:**
+
+<br class="ltx_break">1. **Change Words to Synonyms**
+
+<br class="ltx_break">- Replace key terms with scientifically appropriate synonyms while maintaining clarity and rigor.
+
+<br class="ltx_break">2. **Modify Sentence Length**
+
+<br class="ltx_break">- Either **extend or shorten** the sentence while preserving the original meaning.
+
+<br class="ltx_break">- If extending, add **clarifying details** or **restructure for better readability**.
+
+<br class="ltx_break">- If shortening, remove redundant words while retaining key scientific information.
+
+<br class="ltx_break">3. **Add or Delete Non-Essential Words**
+
+<br class="ltx_break">- Introduce or remove words **that do not alter** the fundamental meaning.
+
+<br class="ltx_break">- Improve fluency by modifying transitions or simplifying phrasing.
+
+<br class="ltx_break">4. **Alter Sentence Structure**
+
+<br class="ltx_break">- Rearrange the sentence while maintaining logical flow.
+
+<br class="ltx_break">- Convert passive to active voice (or vice versa) where appropriate.
+
+<br class="ltx_break">- Split complex sentences into simpler ones or combine shorter ones for a smoother read.
+
+<br class="ltx_break">5. **Ensure Significant Differences from the Original**
+
+<br class="ltx_break">- The paraphrased versions **must be structurally different** while still preserving the core message.
+
+<br class="ltx_break">6. **Output Format:**
+
+<br class="ltx_break">- Return **only** the elaborated subset sentences, numbered **1 to 5**, with no additional text or explanations.
+
+<br class="ltx_break">### **Example Input &amp; Output**
+
+<br class="ltx_break">#### **Example 1: Scientific Context**
+
+<br class="ltx_break">**Input Sentence:**
+
+<br class="ltx_break">*&quot;Long-term exposure to polluted air has been linked to an increased risk of developing respiratory illnesses such as asthma and chronic bronchitis.&quot;*
+
+<br class="ltx_break">**Generated Sentences:**
+
+<br class="ltx_break">1. Extended periods of contact with contaminated air are associated with a greater likelihood of respiratory conditions, including asthma and bronchitis.
+
+<br class="ltx_break">2. Prolonged inhalation of polluted air may elevate the probability of experiencing chronic lung diseases.
+
+<br class="ltx_break">3. Airborne pollutants have been found to contribute to the onset of various respiratory disorders over time.
+
+<br class="ltx_break">4. Studies suggest that individuals consistently exposed to poor air quality are at a heightened risk of breathing-related health issues.
+
+<br class="ltx_break">5. The presence of hazardous particles in the atmosphere can gradually impair lung function and lead to chronic respiratory distress.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">#### **Example 2: AI &amp; Technology Context**
+
+<br class="ltx_break">**Input Sentence:**
+
+<br class="ltx_break">*&quot;Machine learning algorithms are increasingly being used to detect patterns in large datasets, improving decision-making processes in fields such as healthcare and finance.&quot;*
+
+<br class="ltx_break">**Generated Sentences:**
+
+<br class="ltx_break">1. AI-driven models are enhancing decision-making by identifying trends in vast amounts of data.
+
+<br class="ltx_break">2. The application of machine learning techniques is revolutionizing data analysis across multiple industries.
+
+<br class="ltx_break">3. Advanced computational models help uncover hidden insights within extensive datasets.
+
+<br class="ltx_break">4. The use of artificial intelligence in fields like healthcare and banking is optimizing predictive analytics.
+
+<br class="ltx_break">5. Modern machine learning tools enable more efficient data-driven decisions through pattern recognition.
+
+<br class="ltx_break">—
+
+<br class="ltx_break">Now, generate up to k paraphrased sentences for the following input:
+
+<br class="ltx_break">**Input:** <span id="A1.pic2.2.1.1.2.1" class="ltx_text" style="--ltx-fg-color:#0000FF;"> {idea}</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

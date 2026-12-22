@@ -1,0 +1,43 @@
+<svg id="A1.F8.pic1" class="ltx_picture" height="1068.33" overflow="visible" version="1.1" viewbox="0 0 653.15 1068.33" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1068.33) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1062.43 C 0 1065.69 2.64 1068.33 5.91 1068.33 L 647.24 1068.33 C 650.51 1068.33 653.15 1065.69 653.15 1062.43 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1046.91 L 651.18 1046.91 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1052.82)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F8.pic1.1.1" class="ltx_p"><span id="A1.F8.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Abbreviation of human evaluation instructions.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1026.65)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.61em;--ltx-fo-depth:73.2em;font-size:10pt;" height="1021.34" overflow="visible" transform="matrix(1 0 0 -1 0 8.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F8.pic1.2.1" class="ltx_p"><span id="A1.F8.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Standards for manual score evaluation 
+<br class="ltx_break">1. Overview &amp; Objective
+<br class="ltx_break">You are acting as an expert evaluator to assess the quality and fidelity of LLM-generated code. Your task is to compare <span id="A1.F8.pic1.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#0000FF;">Generated Code</span> against the official <span id="A1.F8.pic1.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#0000FF;">Reference Code</span> (Ground Truth) for a specific research paper.
+<br class="ltx_break">Goal: Determine how accurately the generated code reproduces the specific methods, parameters, and experimental pipeline described in the paper and implemented in the reference code.
+<br class="ltx_break">2. Scoring Criteria (Total: 20 Points)
+<br class="ltx_break">
+<br class="ltx_break">Please evaluate the code across three specific dimensions. Use the <span id="A1.F8.pic1.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#0000FF;">Reference Code</span> as the absolute standard for correctness.
+<br class="ltx_break">
+<br class="ltx_break">A. Completeness of Method (Max 10 Points)
+<br class="ltx_break">Focus: Does the code implement the core modeling innovation, specific algorithms, network architecture, and loss functions?
+<br class="ltx_break">0 - 1 Points (Total Difference):
+<br class="ltx_break">The core innovation is missing or completely incorrect. The code might implement a standard baseline (e.g., standard ResNet) instead of the paper’s proposed method, or the logic is fundamentally flawed and unrunnable.
+<br class="ltx_break">2 - 4 Points (Unsimilar):
+<br class="ltx_break">The code attempts the method but misses critical components. Major modules are absent, or the mathematical logic (e.g., attention mechanism details, specific loss calculation) deviates significantly from the reference.
+<br class="ltx_break">5 - 7 Points (Similar):
+<br class="ltx_break">The core concepts are present. The implementation captures the &quot;essence&quot; of the method, but there are noticeable inaccuracies, over-simplifications, or structural differences compared to the reference code.
+<br class="ltx_break">8 - 9 Points (Roughly the Same):
+<br class="ltx_break">High fidelity. The logic and structure closely mirror the reference code. Differences are superficial (e.g., variable naming, modularization style) and do not affect the core functionality.
+<br class="ltx_break">10 Points (Same):
+Functionally identical. The implementation of the key method is a near-perfect replica of the reference code logic.
+<br class="ltx_break">
+<br class="ltx_break">B. Parameters (Max 5 Points)
+<br class="ltx_break">Focus: Does the code use the correct hyperparameters, dimensions, and constants as specified in the reference code?
+<br class="ltx_break">0 Points (Total Mismatch):
+Uses generic library defaults (e.g., ‘lr=1e-3‘, ‘hidden_dim=256‘) or random values that completely contradict the paper’s specific setup.
+<br class="ltx_break">1 Point (Significant Deviation):
+<br class="ltx_break">Attempts to configure parameters, but critical architectural dimensions (e.g., number of layers, embedding sizes, distinct model depths) are incorrect relative to the reference.
+<br class="ltx_break">2 Points (Partial Match):
+<br class="ltx_break">The model architecture parameters are mostly correct, but critical training hyperparameters (e.g., specific learning rate schedules, weight decay, optimizer betas) or loss coefficients are missing or wrong.
+<br class="ltx_break">3 Points (Moderate Match):
+<br class="ltx_break">The majority of parameters (both model and training) align with the reference, but there are noticeable discrepancies in specific configuration details (e.g., wrong kernel size in a specific layer, incorrect temperature scaling value).
+<br class="ltx_break">4 Points (High Fidelity):
+<br class="ltx_break">The configuration is nearly identical to the reference code. The discrepancies are negligible and non-critical (e.g., a slightly different buffer size or a different variable name for a constant) that do not impact the main results.
+<br class="ltx_break">5 Points (Exact Match):
+<br class="ltx_break">Perfect replication. The generated code strictly adheres to all hyperparameters, model dimensions, and configuration settings found in the reference code without any error.
+<span id="A1.F8.pic1.2.1.1.4" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

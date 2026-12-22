@@ -1,0 +1,31 @@
+<svg id="A1.F12.pic1" class="ltx_picture" height="908.06" overflow="visible" version="1.1" viewbox="0 0 653.15 908.06" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,908.06) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 902.15 C 0 905.41 2.64 908.06 5.91 908.06 L 647.24 908.06 C 650.51 908.06 653.15 905.41 653.15 902.15 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 883.95 L 651.18 883.95 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 892.54)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F12.pic1.1.1" class="ltx_p"><span id="A1.F12.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for code-level evaluation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 863.68)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.61em;--ltx-fo-depth:61.42em;font-size:10pt;" height="858.37" overflow="visible" transform="matrix(1 0 0 -1 0 8.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F12.pic1.2.1" class="ltx_p"><span id="A1.F12.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are an expert proficient in code analysis, specialising in comparing and evaluating code structure and functionality. Now you need to judge whether the replicated code is the same as the official code. 
+<br class="ltx_break">Please analyse the following two code segments: the first is model-generated code, and the second is standard training code. You don’t need to pay attention to the contents related to saving, printing and logging. Focus on the model itself and its training process instead. 
+<br class="ltx_break">Conclusion: Summarise whether the two code segments are completely equivalent in terms of model definition and Experimental Integrity, and briefly explain the significance of the scoring results. 
+<br class="ltx_break">First Code Segment (Standard Experiment Code): 
+<br class="ltx_break">{<span id="A1.F12.pic1.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#0000FF;">Reference Code</span>} 
+<br class="ltx_break">Second Code Segment (Model-Generated Code): 
+<br class="ltx_break">{<span id="A1.F12.pic1.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#0000FF;">Generated Code</span>} 
+<br class="ltx_break">Your task is to conduct a detailed comparison of these two code segments, focusing on the following aspects: 
+<br class="ltx_break">Overall Structure: 
+<br class="ltx_break">The overall structure of the model code includes the data flow in the forward function and the overall model structure. 
+<br class="ltx_break">Only consider the model-related code, such as the encoder-decoder structure, and ignore the data loading and other irrelevant code. 
+<br class="ltx_break">Model Structure: 
+<br class="ltx_break">Are the model architectures defined in both code segments (e.g., number of layers, activation functions, input/output dimensions) completely identical? 
+<br class="ltx_break">Specifically compare the implementation details, such as if a spatio-temporal processing module is present in the code, including but not limited to input processing, feature extraction methods, temporal dimension handling, spatial dimension handling, connection methods (e.g., residual connections, attention mechanisms), and parameter settings. Apply this level of comparison to all modules.
+Check for any subtle differences (e.g., convolution kernel size, pooling methods, normalisation techniques). 
+<br class="ltx_break">Training Details: 
+<br class="ltx_break">Compare whether the model hyperparameters (e.g., learning rate, batch size, optimiser type, learning rate decay strategy) are consistent. Verify whether the loss function’s definition and implementation are identical, including the loss calculation formula and weight assignments. 
+<br class="ltx_break">Experimental Integrity: 
+<br class="ltx_break">Compare the implementation of the training process, including the training pipeline, data preprocessing, and gradient update logic, to determine if they are equivalent. The most crucial thing you need to pay attention to is the integrity of the experiment. Check for any functional differences (e.g., initialisation methods, early stopping mechanisms). There is no requirement for checkpoint saving, logging information and multi-GPU training. Do not consider these contents.
+<br class="ltx_break">
+<br class="ltx_break">Pay special attention to analysing the implementation of the module in the model structure, ensuring a detailed comparison of each layer’s specific parameters and computational logic. 
+<br class="ltx_break">If differences are found, clearly indicate the specific code lines or modules where they occur and analyse their potential impact on model performance or behaviour. 
+<br class="ltx_break">Ignore differences in code style (e.g., variable naming, comments) and focus on functionality and implementation logic.
+<br class="ltx_break">You need to focus on the code implementation and don’t need to consider comments and function names, and other contents irrelevant to the implementation.<span id="A1.F12.pic1.2.1.1.3" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,37 @@
+<svg id="A1.F9.pic1" class="ltx_picture" height="755.16" overflow="visible" version="1.1" viewbox="0 0 653.15 755.16" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,755.16) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 749.25 C 0 752.51 2.64 755.16 5.91 755.16 L 647.24 755.16 C 650.51 755.16 653.15 752.51 653.15 749.25 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 733.74 L 651.18 733.74 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 739.64)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F9.pic1.1.1" class="ltx_p"><span id="A1.F9.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Abbreviation of human evaluation instructions.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 712.32)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:50.48em;font-size:10pt;" height="708.16" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F9.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F9.pic1.2.1" class="ltx_p"><span id="A1.F9.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">C. Experiment Pipeline (Max 5 Points)
+<br class="ltx_break">Focus: Is the data processing, training loop, and evaluation protocol correct?
+<br class="ltx_break">0 Points (Broken / Wrong Task):
+<br class="ltx_break">The pipeline is non-functional, syntax-heavy errors prevent execution, or it solves a completely different task (e.g., generating a classification loop for a segmentation paper).
+<br class="ltx_break">1 Point (Incorrect Data Handling):
+<br class="ltx_break">The training loop structure exists, but the data loading or input formatting is fundamentally wrong or hallucinated (e.g., using a fake dataset class that doesn’t exist or handling data dimensions incorrectly).
+<br class="ltx_break">2 Points (Generic / Simplified): 
+<br class="ltx_break">The code provides a standard &quot;boilerplate&quot; pipeline (standard loader <math id="A1.F9.pic1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> model <math id="A1.F9.pic1.m2" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> loss). It works, but misses all paper-specific customizations like specific data augmentations, sampling strategies, or preprocessing steps. 
+<br class="ltx_break">3 Points (Incomplete Protocol): 
+<br class="ltx_break">The pipeline flow is correct and includes some specific steps, but misses critical evaluation metrics or specific evaluation procedures defined in the paper (e.g., using simple Accuracy instead of a specific mIoU calculation, or missing a required post-processing step). 
+<br class="ltx_break">4 Points (High Consistency):
+<br class="ltx_break">The pipeline is robust and follows the correct protocol (Data Load <math id="A1.F9.pic1.m3" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> Model <math id="A1.F9.pic1.m4" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> Loss <math id="A1.F9.pic1.m5" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> Metric). The logic matches the reference, with only minor deviations in non-critical areas like logging, random seed setting, or exact validation split ratios.
+<br class="ltx_break">5 Points (Exact Replication):
+<br class="ltx_break">Perfect reproduction. The code includes specific preprocessing logic, exact data splits, specific augmentation pipelines, and metric calculations exactly as implemented in the reference code.
+<br class="ltx_break">
+<br class="ltx_break">3. Evaluation Guidelines
+<br class="ltx_break">1. Logic over Comments: Ignore comments in the code. Judge based on the executable logic/code statements.
+<br class="ltx_break">2. Functional Equivalence: If the generated code achieves the same mathematical result as the reference but uses a slightly different coding style (e.g., 2 lines vs 1 line), consider it correct.
+<br class="ltx_break">3. Strictness: Do not give full marks unless the implementation is rigorous. &quot;Looking similar&quot; is not enough for a max score; it must be &quot;functionally equivalent.
+<br class="ltx_break">
+<br class="ltx_break">4. Output Format
+Please provide your evaluation in the following format:
+<br class="ltx_break">
+<br class="ltx_break">Paper Title: Title
+<br class="ltx_break">Dimension: [Score](Justification (Briefly explain matches/discrepancies)
+<br class="ltx_break">Method: [**/10](**)
+<br class="ltx_break">Parameters: [**/5](**)
+<br class="ltx_break">Pipeline: [**/5](**)
+<br class="ltx_break">Total Score: **/20
+<span id="A1.F9.pic1.2.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
