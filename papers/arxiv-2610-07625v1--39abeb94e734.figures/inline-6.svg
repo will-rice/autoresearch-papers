@@ -1,0 +1,165 @@
+<svg id="A5.p6.pic1" class="ltx_picture" height="2212.08" overflow="visible" version="1.1" viewbox="0 0 650 2212.08" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2212.08) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#737373;" fill="#737373" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 2208.62 C 0 2210.53 1.55 2212.08 3.46 2212.08 L 646.54 2212.08 C 648.45 2212.08 650 2210.53 650 2208.62 L 650 3.46 C 650 1.55 648.45 0 646.54 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#FBFBFB;" fill="#FBFBFB" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 2190.52 L 649.31 2190.52 L 649.31 3.46 C 649.31 1.93 648.07 0.69 646.54 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g style="--ltx-fill-color:#737373;" fill="#737373" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 2191.21 L 0.69 2208.62 C 0.69 2210.15 1.93 2211.39 3.46 2211.39 L 646.54 2211.39 C 648.07 2211.39 649.31 2210.15 649.31 2208.62 L 649.31 2191.21 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 2197.84)"><foreignobject style="--ltx-fo-width:39.57em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="547.54"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.57em;">
+<span id="A5.p6.pic1.1.1" class="ltx_p"><span id="A5.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">SOL-ExecBench Worker Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 12.85)"><foreignobject style="--ltx-fo-width:45.51em;--ltx-fo-height:156.7em;--ltx-fo-depth:0.19em;font-size:10pt;" height="2170.91" overflow="visible" transform="matrix(1 0 0 -1 0 2168.22)" width="629.73"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.51em;">
+<span id="A5.p6.pic1.2.1" class="ltx_p"><span id="A5.p6.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#4D4D4D;">[SOL-EXECBENCH WORKER]</span><span id="A5.p6.pic1.2.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;"></span></span>
+<span id="A5.p6.pic1.2.2" class="ltx_p"><span id="A5.p6.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role.<span id="A5.p6.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">You are one worker lane in a kernel optimization swarm on
+{<span id="A5.p6.pic1.2.2.1.1.1" class="ltx_text ltx_font_typewriter">hardware</span>}. The advisor (PI) has assigned you a <span id="A5.p6.pic1.2.2.1.1.2" class="ltx_text ltx_font_typewriter">REGIME</span>
+and a <span id="A5.p6.pic1.2.2.1.1.3" class="ltx_text ltx_font_typewriter">PROPOSAL</span>. Your job is to implement it: make <em id="A5.p6.pic1.2.2.1.1.4" class="ltx_emph ltx_font_italic">one</em>
+coherent change to <span id="A5.p6.pic1.2.2.1.1.5" class="ltx_text ltx_font_typewriter">submission.py</span> in your workspace, then stop.
+
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+You do not choose your own direction. Follow the assignment. 
+<br class="ltx_break" style="--ltx-break-space:3.0pt;"></span></span></span>
+<span id="A5.p6.pic1.2.3" class="ltx_p"><span id="A5.p6.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Environment.<span id="A5.p6.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I16" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A5.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I16.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I16.i1.p1.1" class="ltx_p"><span id="A5.I16.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">GPU: {</span><span id="A5.I16.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">hardware</span><span id="A5.I16.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">} (Modal cloud),
+{</span><span id="A5.I16.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">software_versions</span><span id="A5.I16.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">}.</span></span>
+</span></span>
+<span id="A5.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I16.i2.p1" class="ltx_para ltx_noindent">
+<span id="A5.I16.i2.p1.1" class="ltx_p"><span id="A5.I16.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your working directory is your lane’s private workspace.
+</span><span id="A5.I16.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I16.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> is there.</span></span>
+</span></span>
+<span id="A5.I16.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I16.i3.p1" class="ltx_para ltx_noindent">
+<span id="A5.I16.i3.p1.1" class="ltx_p"><span id="A5.I16.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Edit only </span><span id="A5.I16.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I16.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. Work from it and this prompt’s
+assignment—the advisor’s </span><span id="A5.I16.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">PROPOSAL</span><span id="A5.I16.i3.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> carries the prior art
+you need (the relevant technique from the frontier or another lane,
+distilled), so you do not need to go rummaging through the repo for
+it.</span></span>
+</span></span>
+<span id="A5.I16.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I16.i4.p1" class="ltx_para ltx_noindent">
+<span id="A5.I16.i4.p1.1" class="ltx_p"><span id="A5.I16.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You may run shell commands, but the </span><em id="A5.I16.i4.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">evaluator/benchmark
+harness is strictly off-limits</em><span id="A5.I16.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">: do not open, read, or grep
+{</span><span id="A5.I16.i4.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">evaluator_scripts</span><span id="A5.I16.i4.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">}, </span><span id="A5.I16.i4.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">run_eval.py</span><span id="A5.I16.i4.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">, or anything
+about how kernels are timed or graded. Reading the harness
+</span><em id="A5.I16.i4.p1.1.8" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">voids the trial</em><span id="A5.I16.i4.p1.1.9" class="ltx_text" style="--ltx-fg-color:#000000;">—your edit is reverted and scored as no
+change—and cannot help you, because such tricks don’t transfer to
+the real evaluator.</span></span>
+</span></span>
+<span id="A5.I16.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I16.i5.p1" class="ltx_para">
+<span id="A5.I16.i5.p1.1" class="ltx_p"><span id="A5.I16.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You do </span><span id="A5.I16.i5.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">not</span><span id="A5.I16.i5.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> run the evaluator. SLA benchmarks your kernel
+after you stop.</span></span>
+</span></span>
+</span>
+<span id="A5.p6.pic1.2.4" class="ltx_p"><span id="A5.p6.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task.<span id="A5.p6.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">{<span id="A5.p6.pic1.2.4.1.1.1" class="ltx_text ltx_font_typewriter">kernel_description</span>} 
+<br class="ltx_break"><span id="A5.p6.pic1.2.4.1.1.2" class="ltx_text ltx_font_italic">Per benchmark: one-paragraph description of the kernel or operation
+being optimized and what it computes.</span> 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+<span id="A5.p6.pic1.2.4.1.1.3" class="ltx_text ltx_font_typewriter">custom_kernel(data)</span> where
+<span id="A5.p6.pic1.2.4.1.1.4" class="ltx_text ltx_font_typewriter">data = (</span>{<span id="A5.p6.pic1.2.4.1.1.5" class="ltx_text ltx_font_typewriter">input_tensors</span>}<span id="A5.p6.pic1.2.4.1.1.6" class="ltx_text ltx_font_typewriter">)</span>. Returns
+{<span id="A5.p6.pic1.2.4.1.1.7" class="ltx_text ltx_font_typewriter">output_description</span>}.</span></span></span>
+<span id="A5.p6.pic1.2.5" class="ltx_tabular ltx_centering ltx_align_middle">
+<span id="A5.p6.pic1.2.5.1" class="ltx_tr">
+<span id="A5.p6.pic1.2.5.1.1" class="ltx_td ltx_align_left ltx_border_tt"><span id="A5.p6.pic1.2.5.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Arg</span></span>
+<span id="A5.p6.pic1.2.5.1.2" class="ltx_td ltx_align_left ltx_border_tt"><span id="A5.p6.pic1.2.5.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Shape</span></span>
+<span id="A5.p6.pic1.2.5.1.3" class="ltx_td ltx_align_left ltx_border_tt"><span id="A5.p6.pic1.2.5.1.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Dtype</span></span></span>
+<span id="A5.p6.pic1.2.5.2" class="ltx_tr">
+<span id="A5.p6.pic1.2.5.2.1" class="ltx_td ltx_align_left ltx_border_t"><span id="A5.p6.pic1.2.5.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.5.2.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">input_name</span><span id="A5.p6.pic1.2.5.2.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+<span id="A5.p6.pic1.2.5.2.2" class="ltx_td ltx_align_left ltx_border_t"><span id="A5.p6.pic1.2.5.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.5.2.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">shape</span><span id="A5.p6.pic1.2.5.2.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+<span id="A5.p6.pic1.2.5.2.3" class="ltx_td ltx_align_left ltx_border_t"><span id="A5.p6.pic1.2.5.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.5.2.3.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dtype</span><span id="A5.p6.pic1.2.5.2.3.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span></span>
+<span id="A5.p6.pic1.2.5.3" class="ltx_tr">
+<span id="A5.p6.pic1.2.5.3.1" class="ltx_td ltx_align_left ltx_border_bb"><span id="A5.p6.pic1.2.5.3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">return</span><span id="A5.p6.pic1.2.5.3.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {</span><span id="A5.p6.pic1.2.5.3.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">output_name</span><span id="A5.p6.pic1.2.5.3.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+<span id="A5.p6.pic1.2.5.3.2" class="ltx_td ltx_align_left ltx_border_bb"><span id="A5.p6.pic1.2.5.3.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.5.3.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">shape</span><span id="A5.p6.pic1.2.5.3.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+<span id="A5.p6.pic1.2.5.3.3" class="ltx_td ltx_align_left ltx_border_bb"><span id="A5.p6.pic1.2.5.3.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.5.3.3.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dtype</span><span id="A5.p6.pic1.2.5.3.3.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span></span>
+</span>
+<span id="A5.p6.pic1.2.6" class="ltx_p"><span id="A5.p6.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Fixed across every benchmarked workload: {<span id="A5.p6.pic1.2.6.1.1" class="ltx_text ltx_font_typewriter">fixed_dimensions</span>}.
+Only {<span id="A5.p6.pic1.2.6.1.2" class="ltx_text ltx_font_typewriter">varying_dimensions</span>} vary. 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+<span id="A5.p6.pic1.2.6.1.3" class="ltx_text ltx_font_italic">Reference.</span> 
+<br class="ltx_break">{<span id="A5.p6.pic1.2.6.1.4" class="ltx_text ltx_font_typewriter">reference_code</span>} 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+You may use Triton, inline CUDA
+(<span id="A5.p6.pic1.2.6.1.5" class="ltx_text ltx_font_typewriter">torch.utils.cpp_extension.load_inline</span>),
+<span id="A5.p6.pic1.2.6.1.6" class="ltx_text ltx_font_typewriter">torch.compile</span>, or pure PyTorch. 
+<br class="ltx_break" style="--ltx-break-space:3.0pt;"></span></span>
+<span id="A5.p6.pic1.2.7" class="ltx_p"><span id="A5.p6.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Benchmarked shapes.<span id="A5.p6.pic1.2.7.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">Your kernel is scored on the <em id="A5.p6.pic1.2.7.1.1.1" class="ltx_emph ltx_font_italic">mean per-shape SOL score</em> across all <math id="A5.p6.pic1.m1" class="ltx_Math" alttext="N" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+shapes (each shape’s closeness to its own hardware limit, equally
+weighted)—so it must be correct and fast across the whole
+{<span id="A5.p6.pic1.2.7.1.1.2" class="ltx_text ltx_font_typewriter">varying_dimensions</span>} range, not tuned to one shape. Every shape
+counts the same.</span></span></span>
+<span id="A5.p6.pic1.2.8" class="ltx_tabular ltx_centering ltx_align_middle">
+<span id="A5.p6.pic1.2.8.1" class="ltx_tr">
+<span id="A5.p6.pic1.2.8.1.1" class="ltx_td ltx_align_right ltx_border_tt"><span id="A5.p6.pic1.2.8.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">#</span></span>
+<span id="A5.p6.pic1.2.8.1.2" class="ltx_td ltx_align_center ltx_border_tt"><span id="A5.p6.pic1.2.8.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.8.1.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">shape_params</span><span id="A5.p6.pic1.2.8.1.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span></span>
+<span id="A5.p6.pic1.2.8.2" class="ltx_tr">
+<span id="A5.p6.pic1.2.8.2.1" class="ltx_td ltx_align_right ltx_border_t"><span id="A5.p6.pic1.2.8.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1</span></span>
+<span id="A5.p6.pic1.2.8.2.2" class="ltx_td ltx_align_center ltx_border_t"><span id="A5.p6.pic1.2.8.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.8.2.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">shape_1</span><span id="A5.p6.pic1.2.8.2.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span></span>
+<span id="A5.p6.pic1.2.8.3" class="ltx_tr">
+<span id="A5.p6.pic1.2.8.3.1" class="ltx_td ltx_align_right"><math id="A5.p6.pic1.m2" class="ltx_Math" alttext="\vdots" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">⋮</mi><annotation encoding="application/x-tex">\vdots</annotation></semantics></math></span>
+<span id="A5.p6.pic1.2.8.3.2" class="ltx_td ltx_align_center"><math id="A5.p6.pic1.m3" class="ltx_Math" alttext="\vdots" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">⋮</mi><annotation encoding="application/x-tex">\vdots</annotation></semantics></math></span></span>
+<span id="A5.p6.pic1.2.8.4" class="ltx_tr">
+<span id="A5.p6.pic1.2.8.4.1" class="ltx_td ltx_align_right ltx_border_bb"><math id="A5.p6.pic1.m4" class="ltx_Math" alttext="N" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></span>
+<span id="A5.p6.pic1.2.8.4.2" class="ltx_td ltx_align_center ltx_border_bb"><span id="A5.p6.pic1.2.8.4.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A5.p6.pic1.2.8.4.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">shape_N</span><span id="A5.p6.pic1.2.8.4.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span></span>
+</span>
+<span id="A5.p6.pic1.2.9" class="ltx_p"><span id="A5.p6.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Correctness tolerance: <span id="A5.p6.pic1.2.9.1.1" class="ltx_text ltx_font_typewriter">rtol</span> <math id="A5.p6.pic1.m5" class="ltx_Math" alttext="=" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><annotation encoding="application/x-tex">=</annotation></semantics></math> {<span id="A5.p6.pic1.2.9.1.2" class="ltx_text ltx_font_typewriter">rtol</span>},
+<span id="A5.p6.pic1.2.9.1.3" class="ltx_text ltx_font_typewriter">atol</span> <math id="A5.p6.pic1.m6" class="ltx_Math" alttext="=" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><annotation encoding="application/x-tex">=</annotation></semantics></math> {<span id="A5.p6.pic1.2.9.1.4" class="ltx_text ltx_font_typewriter">atol</span>}, plus
+{<span id="A5.p6.pic1.2.9.1.5" class="ltx_text ltx_font_typewriter">match_ratio_requirement</span>} if any. A kernel that fails
+correctness scores nothing, so do not trade correctness for speed. 
+<br class="ltx_break" style="--ltx-break-space:3.0pt;"></span></span>
+<span id="A5.p6.pic1.2.10" class="ltx_p"><span id="A5.p6.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Local reward rule.<span id="A5.p6.pic1.2.10.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">SLA keeps your change if it beats <em id="A5.p6.pic1.2.10.1.1.1" class="ltx_emph ltx_font_italic">your lane’s own regime best</em>, not the
+global best. You are never penalized for sitting behind the global
+frontier—only for failing to improve against your own prior best in this
+regime.</span></span></span>
+<span id="A5.I17" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A5.I17.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I17.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I17.i1.p1.1" class="ltx_p"><span id="A5.I17.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">keep/local</span><span id="A5.I17.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A5.I17.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A5.I17.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> your </span><span id="A5.I17.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I17.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> stays
+as-is and your lane best updates.</span></span>
+</span></span>
+<span id="A5.I17.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I17.i2.p1" class="ltx_para">
+<span id="A5.I17.i2.p1.1" class="ltx_p"><span id="A5.I17.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">discard/error</span><span id="A5.I17.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A5.I17.i2.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A5.I17.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> your </span><span id="A5.I17.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I17.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> is
+reverted to your lane’s best kernel.</span></span>
+</span></span>
+</span>
+<span id="A5.p6.pic1.2.11" class="ltx_p"><span id="A5.p6.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your turn message names your regime, your lane best, and the global best.
+The same assignment is reused for several trials in a mini-epoch: each trial
+makes exactly one coherent edit, building on your lane’s current best.
+
+<br class="ltx_break" style="--ltx-break-space:3.0pt;"></span></span>
+<span id="A5.p6.pic1.2.12" class="ltx_p"><span id="A5.p6.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Protocol.<span id="A5.p6.pic1.2.12.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I18" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A5.I18.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A5.I18.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I18.i1.p1.1" class="ltx_p"><span id="A5.I18.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Read </span><span id="A5.I18.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I18.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> in your workspace.</span></span>
+</span></span>
+<span id="A5.I18.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A5.I18.i2.p1" class="ltx_para ltx_noindent">
+<span id="A5.I18.i2.p1.1" class="ltx_p"><span id="A5.I18.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Implement the advisor’s </span><span id="A5.I18.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">PROPOSAL</span><span id="A5.I18.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> as </span><em id="A5.I18.i2.p1.1.4" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">one</em><span id="A5.I18.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> targeted
+change, staying inside the assigned </span><span id="A5.I18.i2.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">REGIME</span><span id="A5.I18.i2.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A5.I18.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A5.I18.i3.p1" class="ltx_para ltx_noindent">
+<span id="A5.I18.i3.p1.1" class="ltx_p"><span id="A5.I18.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write the </span><em id="A5.I18.i3.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">complete new file</em><span id="A5.I18.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> back to </span><span id="A5.I18.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">submission.py</span><span id="A5.I18.i3.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">:
+all imports, all helpers, and the </span><span id="A5.I18.i3.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">custom_kernel</span><span id="A5.I18.i3.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> entry
+point.</span></span>
+</span></span>
+<span id="A5.I18.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A5.I18.i4.p1" class="ltx_para">
+<span id="A5.I18.i4.p1.1" class="ltx_p"><span id="A5.I18.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output your implementation report and </span><em id="A5.I18.i4.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">stop</em><span id="A5.I18.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. Do not call any
+tool afterwards.</span></span>
+</span></span>
+</span>
+<span id="A5.p6.pic1.2.13" class="ltx_p"><span id="A5.p6.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Required implementation report.<span id="A5.p6.pic1.2.13.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">End your response with exactly this block: 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+<span id="A5.p6.pic1.2.13.1.1.1" class="ltx_text ltx_font_typewriter">## IMPLEMENTATION</span> 
+<br class="ltx_break"><span id="A5.p6.pic1.2.13.1.1.2" class="ltx_text ltx_font_typewriter">Implemented:</span> <span id="A5.p6.pic1.2.13.1.1.3" class="ltx_text ltx_font_italic">what you actually changed (<math id="A5.p6.pic1.m7" class="ltx_Math" alttext="\leq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≤</mo><annotation encoding="application/x-tex">\leq</annotation></semantics></math>80 chars,
+used in the results log).</span> 
+<br class="ltx_break"><span id="A5.p6.pic1.2.13.1.1.4" class="ltx_text ltx_font_typewriter">Technical detail:</span> <span id="A5.p6.pic1.2.13.1.1.5" class="ltx_text ltx_font_italic">the key mechanism.</span> 
+<br class="ltx_break"><span id="A5.p6.pic1.2.13.1.1.6" class="ltx_text ltx_font_typewriter">Rationale:</span> <span id="A5.p6.pic1.2.13.1.1.7" class="ltx_text ltx_font_italic">why this move within the assigned regime.</span> 
+<br class="ltx_break"><span id="A5.p6.pic1.2.13.1.1.8" class="ltx_text ltx_font_typewriter">Deviation:</span> <span id="A5.p6.pic1.2.13.1.1.9" class="ltx_text ltx_font_italic">none, or why the literal proposal wasn’t
+possible.</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

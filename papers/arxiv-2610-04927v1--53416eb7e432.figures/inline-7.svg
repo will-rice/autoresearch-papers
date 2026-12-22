@@ -1,0 +1,108 @@
+<svg id="S2.F2.pic2" class="ltx_picture" height="548.51" overflow="visible" style="vertical-align:-548.51px" version="1.1" viewbox="0 0 257.78 548.51" width="257.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,548.51) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8C8C8C;" fill="#8C8C8C" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.77 L 0 545.74 C 0 547.27 1.24 548.51 2.77 548.51 L 255.01 548.51 C 256.54 548.51 257.78 547.27 257.78 545.74 L 257.78 2.77 C 257.78 1.24 256.54 0 255.01 0 L 2.77 0 C 1.24 0 0 1.24 0 2.77 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 2.77 L 0.69 516.95 L 257.09 516.95 L 257.09 2.77 C 257.09 1.62 256.16 0.69 255.01 0.69 L 2.77 0.69 C 1.62 0.69 0.69 1.62 0.69 2.77 Z" /></g><g style="--ltx-fill-color:#EBEBEB;" fill="#EBEBEB" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 517.64 L 0.69 545.74 C 0.69 546.89 1.62 547.81 2.77 547.81 L 255.01 547.81 C 256.16 547.81 257.09 546.89 257.09 545.74 L 257.09 517.64 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 0.69 521.87)"><foreignobject style="--ltx-fo-width:25.21em;--ltx-fo-height:1.73em;--ltx-fo-depth:0.16em;font-size:10pt;" height="26.02" overflow="visible" transform="matrix(1 0 0 -1 0 23.87)" width="348.84"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.F2.pic2.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:25.21em;">
+<span id="S2.F2.pic2.1.1" class="ltx_p"><span id="S2.F2.pic2.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">(b) Solution:<span id="S2.F2.pic2.1.1.1.1" class="ltx_text ltx_font_medium"> <span id="S2.F2.pic2.1.1.1.1.1" class="ltx_text ltx_font_typewriter">solution.py</span></span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 0.69 21.52)"><foreignobject style="--ltx-fo-width:25.21em;--ltx-fo-height:35.65em;--ltx-fo-depth:1.36em;font-size:10pt;" height="512.11" overflow="visible" transform="matrix(1 0 0 -1 0 493.36)" width="348.84"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S2.F2.pic2.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:25.21em;">
+<span id="S2.F2.pic2.p1" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p1.1" class="ltx_p"><span id="S2.F2.pic2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p1.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p1.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#2665A8;"># data preparation</span></span><span id="S2.F2.pic2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p2" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p2.1" class="ltx_p"><span id="S2.F2.pic2.p2.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p2.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> train = pd.read_csv(’/kaggle/input/train.csv’)</span><span id="S2.F2.pic2.p2.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p3" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p3.1" class="ltx_p"><span id="S2.F2.pic2.p3.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p3.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> test = pd.read_csv(’/kaggle/input/test.csv’)</span><span id="S2.F2.pic2.p3.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p4" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p4.1" class="ltx_p"><span id="S2.F2.pic2.p4.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p4.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> enc = SentenceTransformer(’intfloat/e5-large-v2’).encode</span><span id="S2.F2.pic2.p4.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p5" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p5.1" class="ltx_p"><span id="S2.F2.pic2.p5.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p5.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p5.1.1.2" class="ltx_text ltx_font_bold">def</span> build_features(df):</span><span id="S2.F2.pic2.p5.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p6" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p6.1" class="ltx_p"><span id="S2.F2.pic2.p6.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p6.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     body = enc(df[’body’])</span><span id="S2.F2.pic2.p6.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p7" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p7.1" class="ltx_p"><span id="S2.F2.pic2.p7.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p7.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     sims = [cos(body, enc(df[c])) <span id="S2.F2.pic2.p7.1.1.2" class="ltx_text ltx_font_bold">for</span> c <span id="S2.F2.pic2.p7.1.1.3" class="ltx_text ltx_font_bold">in</span> [’rule’,</span><span id="S2.F2.pic2.p7.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p8" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p8.1" class="ltx_p"><span id="S2.F2.pic2.p8.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p8.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>         ’positive_example_1’, ..., ’negative_example_2’]]</span><span id="S2.F2.pic2.p8.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p9" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p9.1" class="ltx_p"><span id="S2.F2.pic2.p9.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p9.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     <span id="S2.F2.pic2.p9.1.1.2" class="ltx_text ltx_font_bold">return</span> np.stack(sims + [df[’body’].str.count(’http’),</span><span id="S2.F2.pic2.p9.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p10" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p10.1" class="ltx_p"><span id="S2.F2.pic2.p10.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p10.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>                            ...], axis=1)</span><span id="S2.F2.pic2.p10.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p11" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p11.1" class="ltx_p"><span id="S2.F2.pic2.p11.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p11.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> X, y = build_features(train), train[’rule_violation’]</span><span id="S2.F2.pic2.p11.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p12" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p12.1" class="ltx_p"><span id="S2.F2.pic2.p12.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p12.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p12.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#2665A8;"># validation: leave one rule out</span></span><span id="S2.F2.pic2.p12.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p13" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p13.1" class="ltx_p"><span id="S2.F2.pic2.p13.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p13.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> aucs = []</span><span id="S2.F2.pic2.p13.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p14" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p14.1" class="ltx_p"><span id="S2.F2.pic2.p14.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p14.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p14.1.1.2" class="ltx_text ltx_font_bold">for</span> rule <span id="S2.F2.pic2.p14.1.1.3" class="ltx_text ltx_font_bold">in</span> train[’rule’].unique():</span><span id="S2.F2.pic2.p14.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p15" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p15.1" class="ltx_p"><span id="S2.F2.pic2.p15.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p15.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     held = (train[’rule’] == rule)</span><span id="S2.F2.pic2.p15.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p16" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p16.1" class="ltx_p"><span id="S2.F2.pic2.p16.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p16.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     clf = LogisticRegression().fit(X[~held], y[~held])</span><span id="S2.F2.pic2.p16.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p17" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p17.1" class="ltx_p"><span id="S2.F2.pic2.p17.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p17.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     p = clf.predict_proba(X[held])[:, 1]</span><span id="S2.F2.pic2.p17.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p18" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p18.1" class="ltx_p"><span id="S2.F2.pic2.p18.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p18.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>     aucs.append(roc_auc_score(y[held], p))</span><span id="S2.F2.pic2.p18.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p19" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p19.1" class="ltx_p"><span id="S2.F2.pic2.p19.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p19.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> print(’Validation AUC:’, np.mean(aucs))</span><span id="S2.F2.pic2.p19.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p20" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p20.1" class="ltx_p"><span id="S2.F2.pic2.p20.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p20.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p20.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#2665A8;"># training</span></span><span id="S2.F2.pic2.p20.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p21" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p21.1" class="ltx_p"><span id="S2.F2.pic2.p21.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p21.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> clf = LogisticRegression().fit(X, y)</span><span id="S2.F2.pic2.p21.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p22" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p22.1" class="ltx_p"><span id="S2.F2.pic2.p22.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p22.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> <span id="S2.F2.pic2.p22.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#2665A8;"># test</span></span><span id="S2.F2.pic2.p22.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p23" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p23.1" class="ltx_p"><span id="S2.F2.pic2.p23.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p23.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> proba = clf.predict_proba(build_features(test))[:, 1]</span><span id="S2.F2.pic2.p23.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p24" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p24.1" class="ltx_p"><span id="S2.F2.pic2.p24.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p24.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span> pd.DataFrame({’row_id’: test[’row_id’],</span><span id="S2.F2.pic2.p24.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p25" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p25.1" class="ltx_p"><span id="S2.F2.pic2.p25.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p25.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>               ’rule_violation’: proba})</span><span id="S2.F2.pic2.p25.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="S2.F2.pic2.p26" class="ltx_para ltx_noindent">
+<span id="S2.F2.pic2.p26.1" class="ltx_p"><span id="S2.F2.pic2.p26.1.1" class="ltx_text ltx_font_typewriter ltx_align_left ltx_inline-block" style="font-size:70%;width:185.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#FFFFFF;"><span id="S2.F2.pic2.p26.1.1.1" class="ltx_text ltx_align_right ltx_inline-block" style="width:3.6pt;"></span>   .to_csv(’/kaggle/working/submission/submission.csv’)</span><span id="S2.F2.pic2.p26.1.2" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
