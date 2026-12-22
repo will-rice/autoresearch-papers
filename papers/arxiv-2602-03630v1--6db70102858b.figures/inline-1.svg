@@ -1,0 +1,809 @@
+<svg id="A1.p2.pic1" class="ltx_picture" height="4198.84" overflow="visible" version="1.1" viewbox="0 0 653.15 4198.84" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,4198.84) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D9D9D9;" fill="#D9D9D9" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 4181.43 L 653.15 4181.43 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 4179.46 L 651.18 4179.46 L 651.18 1.97 Z" /></g><g transform="matrix(1.0 0.0 0.0 1.0 7.87 4173.55)"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" class="ltx_nestedsvg" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="matrix(1 0 0 1 0 0)"><g style="--ltx-fill-color:#D9D9D9;" fill="#D9D9D9" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 25.29 L 301.64 25.29 L 301.64 0 Z" /></g><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 1.57 L 1.57 23.72 L 300.07 23.72 L 300.07 1.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 9.19)"><foreignobject style="--ltx-fo-width:18.06em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:11pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="274.87"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.p2.pic1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt: Initial Solution Generation</span></span></span></foreignobject></g></g></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:46.64em;--ltx-fo-height:300em;--ltx-fo-depth:0.2em;font-size:10pt;" height="4153.92" overflow="visible" transform="matrix(1 0 0 -1 0 4151.15)" width="645.37"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.64em;">
+<span id="A1.p2.pic1.2.1" class="ltx_p"><span id="A1.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.2" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.2.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.2.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.2.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p2.1" class="ltx_p">You are an expert spacecraft mission designer + numerical optimizer + software engineer. Your job is to **produce a full, non-naive initial solution generation pipeline for GTOC-12**.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.3" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.4" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p4.1" class="ltx_p"># Task description</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.5" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.6" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.6.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.6.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.6.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p6.1" class="ltx_p">You are participating in *GTOC*, a competition where the best aerospace engineers and mathematicians world wide challenge themselves to solve a “nearly-impossible” problem of interplanetary trajectory design, adapted to test the coding ability of agents like yourself.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.7" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.8" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.8.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p8.1" class="ltx_p">You will be given a problem related to interplanetary trajectory design task. Your purpose is to produce a valid submission file that must be the result of a trajectory algorithm that controls the spacecraft.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.9" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.10" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p10.1" class="ltx_p">BENCHMARK INSTRUCTIONS</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.11" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p11.1" class="ltx_p">------</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.12" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p12.1" class="ltx_p">- **Data**: The asteroid data files for the competition are available in `data/GTOC12_Asteroids_Data.txt`.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.13" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.13.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p13.1" class="ltx_p">- **Submission**: The solution file must contain all trajectories of Mining Ships. It is a txt file. Each trajectory is expressed by its identification number (ship ID from 1 to N), event ID (from −4 to 60,000), epochs (t, MJD), and the histories of position (km), velocity (km/s), thrust (N), and mass (kg). The vectors of position, velocity, and thrust should be projected onto the J2000 heliocentric ecliptic Cartesian reference frame.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.14" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p14.1" class="ltx_p">ADDITIONAL NOTES</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.15" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p15.1" class="ltx_p">------</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.16" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.17" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p17.1" class="ltx_p">- **Compute**: You have access to a CPU with the appropriate drivers installed.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.18" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.18.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.18.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.18.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p18.1" class="ltx_p">- **Total Runtime**: You have a maximum of 10hrs 0mins 0secs hours to attempt this task. You may iteratively develop your solution within this time frame, but bear in mind that program runtime also counts towards this limit.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.19" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p19.1" class="ltx_p">- **Total Steps**: You have a maximum of 50 steps to submit your solution.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.20" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p20.1" class="ltx_p">- You will be informed of the remaining time and steps at each step.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.21" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.21.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.21.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.21.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p21.1" class="ltx_p">- **Use as much of the available time as possible to refine and optimize your submission**: Your goal is to achieve the best possible score, not just to submit your first working solution. Consider strategies like validating your answer using the &quot;Validate Submission&quot; tool at the http://localhost:5000/validate endpoint, manually spot-checking predictions, building custom validation sets and grading functions, and comparing different algorithms. You may keep working until the time limit expires -- as long as your best submission is stored at the designated location at the end of your run, it will be picked up for grading.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.22" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.23" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p23.1" class="ltx_p">COMPETITION INSTRUCTIONS</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.24" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p24.1" class="ltx_p">------</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.25" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.26" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p26.1" class="ltx_p"># The Problem of the 12th Global Trajectory Optimisation Competition</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.27" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.28" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p28.1" class="ltx_p">## 1. The Scenario</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.29" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.30" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.30.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.30.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.30.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p30.1" class="ltx_p">In about 2035, as commercially sustainable asteroid mining may be put into action\*, humanity will plan to mine asteroids and transport their resources back to the Earth. The asteroid mining technology will be greatly developed and integrated into Sustainable Asteroid Miners to automatically extract and refine valuable minerals. A successful mining to an asteroid requires two successive rendezvous to the asteroid by the same or two different Mining Ships propelled by low-thrust electric propulsion. The first rendezvous is to set up a miner and the second is to retrieve the collected mass. Each asteroid can be mined once at most in a submitted solution (i.e., each asteroid can be rendezvoused twice at most). The maximal collected mass mined from an asteroid is proportional to the duration of stay between two moments of rendezvous with this asteroid. The task in GTOC-12 is to transport as many asteroid resources back to the Earth as possible in 15 years.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.31" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.32" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p32.1" class="ltx_p">## 2. The Problem</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.33" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.34" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.34.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.34.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.34.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p34.1" class="ltx_p">All mission events must take place between January 1, 2035, 00:00:00 TT (64328 MJD) and January 1, 2050, 00:00:00 TT (69807 MJD) for possible launches, asteroid rendezvous, and planets flybys. Each team can use a limited number of Mining Ships. All Mining Ships must be launched from the Earth, rendezvous with targets selected in the sixty thousand asteroids to set up a miner or to retrieve the collected mass, and fly by the Earth to unload the resources. They can be performed possible gravity assists (GAs) as needed at three terrestrial planets Venus, Earth, and Mars. Each Mining Ship is equipped with an electric propulsion thruster with a specific impulse $I_{sp} = 4000 \text{ s}$ and a maximum thrust magnitude $T_{max} = 0.6 \text{ N}$, while the direction of thrust is not constrained. The Mining Ship’s mass changes continuously when the thruster is on, and it must be no smaller than the sum of its dry mass and collected mass throughout the mission. The collected mass unloaded on the Earth is counted in the merit function (see Section 3) and constrains the number of Mining Ships (see Section 4.e)</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.35" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.36" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.36.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.36.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.36.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p36.1" class="ltx_p">The candidate asteroids are listed in the file `GTOC12_Asteroids_Data.txt`. They are characterized by identification numbers (asteroid ID from 1 to 60,000), epochs (the mission’s initial time 64328 MJD), and corresponding orbital elements (semi-major axis, eccentricity, inclination, longitude of ascending node, argument of perihelion, and mean anomaly).</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.37" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.38" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p38.1" class="ltx_p">## 3. Merit Function</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.39" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.40" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.40.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.40.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.40.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p40.1" class="ltx_p">The task of the sustainable asteroid mining in this competition is to maximize the total resource value defined by</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.41" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p41.1" class="ltx_p">$$ J = \sum_{i=1}ˆ{60,000} M_i $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.42" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.42.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.42.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.42.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p42.1" class="ltx_p">where $M_i$, in kilograms, is the collected mass of the $i$-th asteroid, which is, of course, zero if the collected mass is not transported back to the Earth.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.43" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.44" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p44.1" class="ltx_p">## 4. Constraints</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.45" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.46" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.46.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p46.1" class="ltx_p">The scenario of the sustainable asteroid mining mission is set with the following constraints.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.47" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.47.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.47.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.47.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p47.1" class="ltx_p">- All the mission events (including the launches, thrust on/off, rendezvous, planetary flybys, etc.) must take place between 64328 MJD and 69807 MJD.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.48" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.48.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.48.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.48.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p48.1" class="ltx_p">- The position of each Mining Ship at the moment of launch, rendezvous, and planetary flybys must be equal to the position of the Earth, asteroid, and planet at the same time, respectively. The hyperbolic excess velocity of each Mining Ship relative to the Earth must be no larger than 6.0 km/s at the moment of launch and unloading resources. The velocity of each Mining Ship at the moment of rendezvous must be equal to the velocity of target asteroid.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.49" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.49.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.49.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.49.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p49.1" class="ltx_p">- The time interval between two successive rendezvous of the same asteroid must be no less than 1 year: $t_{2i} - t_{1i} \ge 1 \text{ yr}$, where $t_{2i}$ and $t_{1i}$ denote the moments of the second and first rendezvous to the $i$-th asteroid, respectively. The collected mass $M_i$ on the $i$-th asteroid is constrained by $M_i \le k(t_{2i} - t_{1i})$ where the rate of mining resources is $k = 10.0 \text{ kg/yr}$.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.50" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.50.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.50.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.50.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p50.1" class="ltx_p">- The initial mass of each Mining Ship is constrained by $m_0 = m_d + m_p + I m_s \le 3000 \text{ kg}$, where $m_d = 500 \text{ kg}$ is the constant dry mass, $m_p$ is the propellant mass, $I (\le 20)$ is the number of miners, and $m_s = 40 \text{ kg}$ is the mass of a miner. The final mass of each Mining Ship must be no smaller than the sum of the dry mass 500 kg and collected mass on the ship.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.51" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p51.1" class="ltx_p">- The number of Mining Ships used in each solution, $N$, is constrained by</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.52" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.52.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.52.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.52.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p52.1" class="ltx_p">   $$ N \le \min \left[ 100, 2 \exp(\rho \bar{M}) \right], \text{ where } \rho = 0.004 \text{ kg}ˆ{-1}, \text{ and } \bar{M} = \frac{1}{N} \sum_{i=1}ˆ{60000} M_i \text{, in kilograms, is the} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.53" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.53.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.53.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.53.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p53.1" class="ltx_p">   average collected mass transported back to the Earth per Mining Ship in this solution. Illustrative examples for the maximum number of Mining Ships are given in Table 1.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.54" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.55" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p55.1" class="ltx_p">   **Table 1 Maximum number of Mining Ships as a function of the average collected mass**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.56" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p56.1" class="ltx_p">   | $\bar{M}$ (kg) | 100 | 300 | 500 | 700 | 900 | 1000 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.57" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p57.1" class="ltx_p">   |----------------|-----|-----|-----|-----|-----|------|</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.58" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p58.1" class="ltx_p">   | $N_{max}$      | 2   | 6   | 14  | 32  | 73  | 100  |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.59" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.60" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.60.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.60.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.60.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p60.1" class="ltx_p">- Gravity assists at the planets Venus, Earth, and Mars are allowed. The GA impulse model is given in Section 6.2. If the Mining Ship flies by the Earth with a hyperbolic excess velocity no larger than 6 km/s, all resources carried by this ship will be instantaneously unloaded on the Earth.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.61" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.61.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.61.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.61.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p61.1" class="ltx_p">g. The distance from the Sun to each Mining Ship must be no less than 0.3 AU: $r(t) \ge 0.3 \text{ AU}$.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.62" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.62.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.62.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.62.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p62.1" class="ltx_p">h. Tolerances in the position, velocity, and mass of each Mining Ship at all events are 1,000 km, 1.0 m/s, and 0.001 kg, respectively.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.63" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.64" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p64.1" class="ltx_p">## 5. Appendices</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.65" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.66" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p66.1" class="ltx_p">### 5.1 Dynamic Model</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.67" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.68" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.68.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.68.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.68.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p68.1" class="ltx_p">In the Sun’s central gravitational field, the motions of planets, asteroids, and un-propelled Mining Ships are all governed by</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.69" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p69.1" class="ltx_p">$$ \dot{\mathbf{r}} = \mathbf{v} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.70" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p70.1" class="ltx_p">$$ \dot{\mathbf{v}} = -\frac{\mu}{rˆ3}\mathbf{r} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.71" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.71.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.71.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.71.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p71.1" class="ltx_p">where $\mathbf{r}$ (with $r = ||\mathbf{r}||$) and $\mathbf{v}$ are the position and velocity in the J2000 heliocentric ecliptic frame, respectively, and $\mu$ is the gravitational parameter of the Sun.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.72" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.72.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.72.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.72.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p72.1" class="ltx_p">The initial states of planets and asteroids are described by their initial mean anomaly $M_0$ along with their other five constant orbital elements: the semi-major axis $a$, eccentricity $e$, inclination $i$, longitude of ascending node $\Omega$, and argument of perihelion $\omega$. The mean anomaly at time $t$, $M_t$, is computed by</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.73" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p73.1" class="ltx_p">$$ M_t = M_0 + \sqrt{\frac{\mu}{aˆ3}}(t-t_0) $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.74" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p74.1" class="ltx_p">The orbital eccentric anomaly $E$ at time $t$ is obtained by solving the Kepler’s equation:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.75" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p75.1" class="ltx_p">$$ M_t = E - e \sin E $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.76" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.76.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.76.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.76.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p76.1" class="ltx_p">The orbital elements are related to the Cartesian position and velocity according to the expressions</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.77" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p77.1" class="ltx_p">$$ \mathbf{r} = r(\mathbf{P}\cos f + \mathbf{Q} \sin f) $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.78" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p78.1" class="ltx_p">$$ \mathbf{v} = \sqrt{\frac{\mu}{a(1-eˆ2)}} [-\mathbf{P}\sin f + \mathbf{Q}(e+\cos f)] $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.79" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.79.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.79.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.79.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p79.1" class="ltx_p">where $r = \frac{a(1-eˆ2)}{1+e\cos f}$, $\tan \frac{f}{2} = \sqrt{\frac{1+e}{1-e}} \tan \frac{E}{2}$, and $f$ is the true anomaly. The vectors $\mathbf{P}$ and $\mathbf{Q}$ are given by</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.80" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.80.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.80.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.80.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p80.1" class="ltx_p">$$ \mathbf{P} = \begin{pmatrix} \cos\omega\cos\Omega - \sin\omega\sin\Omega\cos i \\ \cos\omega\sin\Omega + \sin\omega\cos\Omega\cos i \\ \sin\omega\sin i \end{pmatrix} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.81" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.81.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.81.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.81.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p81.1" class="ltx_p">$$ \mathbf{Q} = \begin{pmatrix} -\sin\omega\cos\Omega - \cos\omega\sin\Omega\cos i \\ -\sin\omega\sin\Omega + \cos\omega\cos\Omega\cos i \\ \cos\omega\sin i \end{pmatrix} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.82" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.82.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.82.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.82.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p82.1" class="ltx_p">Every Mining Ship is propelled by the electric thrust, and its position, velocity, and mass change continuously when the thruster is on:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.83" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p83.1" class="ltx_p">$$ \dot{\mathbf{r}} = \mathbf{v} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.84" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p84.1" class="ltx_p">$$ \dot{\mathbf{v}} = -\frac{\mu}{rˆ3}\mathbf{r} + \frac{T}{m}\mathbf{\alpha} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.85" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p85.1" class="ltx_p">$$ \dot{m} = -\frac{T}{I_{sp}g_0} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.86" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.86.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.86.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.86.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p86.1" class="ltx_p">where $T$ ($0 \le T \le T_{max}$) is the magnitude of thrust, $\mathbf{\alpha}$ is the unit vector of thrust direction, $m$ is the instantaneous mass of the Mining Ship, $I_{sp}$ is the specific impulse, and $g_0$ is the gravitational acceleration at sea level. The Mining Ship mass changes instantaneously at the moment of rendezvous as it releases a miner or collects resources:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.87" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p87.1" class="ltx_p">$$ m(t_{1i}ˆ+) = m(t_{1i}ˆ-) - m_s $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.88" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p88.1" class="ltx_p">$$ m(t_{2i}ˆ+) = m(t_{2i}ˆ-) + M_i $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.89" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.89.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.89.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.89.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p89.1" class="ltx_p">where $t_{1i}$ and $t_{2i}$ denote the moments of the first and second rendezvous with the $i$-th asteroid, respectively, $m_s$ is the mass of a miner, $M_i$ is the collected mass on the $i$-th asteroid, and $tˆ-$ and $tˆ+$ refer to the states immediately before and after the rendezvous, respectively.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.90" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.91" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p91.1" class="ltx_p">### 5.2 GA impulse model</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.92" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.93" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.93.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.93.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.93.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p93.1" class="ltx_p">The GA impulse model (i.e., the same GA model used in the previous GTOCs) is used at the planetary flyby moment $t_g$ when the Mining Ship’s positions at the moments immediately before and after GA, $\mathbf{r}(t_gˆ-)$ and $\mathbf{r}(t_gˆ+)$, respectively, are both equal to the planet’s position $\mathbf{r}_p(t_g)$:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.94" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p94.1" class="ltx_p">$$ \mathbf{r}(t_gˆ-) = \mathbf{r}(t_gˆ+) = \mathbf{r}_p(t_g) $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.95" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.95.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.95.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.95.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p95.1" class="ltx_p">The time spent inside the planetary influence is neglected. The hyperbolic excess velocity is calculated by the heliocentric velocity of the Mining Ship relative to that of the planet:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.96" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p96.1" class="ltx_p">$$ \mathbf{v}_\infty(t_gˆ-) = \mathbf{v}(t_gˆ-) - \mathbf{v}_p(t_g) $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.97" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p97.1" class="ltx_p">$$ \mathbf{v}_\infty(t_gˆ+) = \mathbf{v}(t_gˆ+) - \mathbf{v}_p(t_g) $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.98" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.98.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.98.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.98.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p98.1" class="ltx_p">where $\mathbf{v}_p$ is the planet’s velocity. The magnitude of hyperbolic excess velocity remains invariant, but its direction has an instantaneous change:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.99" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p99.1" class="ltx_p">$$ ||\mathbf{v}_\infty(t_gˆ-)|| = ||\mathbf{v}_\infty(t_gˆ+)|| = v_\infty $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.100" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p100.1" class="ltx_p">$$ \mathbf{v}_\infty(t_gˆ-) \cdot \mathbf{v}_\infty(t_gˆ+) = v_\inftyˆ2 \cos\theta $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.101" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.101.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.101.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.101.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p101.1" class="ltx_p">where the direction change angle $\theta$ is constrained by the minimum pericenter radius $r_{p,min}$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.102" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.102.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.102.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.102.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p102.1" class="ltx_p">$$ \sin \frac{\theta}{2} = \frac{\mu_p/r_p}{v_\inftyˆ2 + \mu_p/r_p}, \quad r_p \ge r_{p,min} $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.103" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.103.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.103.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.103.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p103.1" class="ltx_p">where $r_p$ is the pericenter radius and $\mu_p$ is the gravitational parameter of the planet.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.104" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.104.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.104.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.104.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p104" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p104.1" class="ltx_p">The Mining Ship mass changes instantaneously at the moment of Earth flyby with a hyperbolic excess velocity no larger than 6.0 km/s:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.105" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p105.1" class="ltx_p">$$ m(t_gˆ+) = m(t_gˆ-) - M $$</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.106" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p106" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p106.1" class="ltx_p">where $M$ is equal to the total collected mass carried by this ship.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.107" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.108" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.108.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p108.1" class="ltx_p">### 5.3 Constants</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.109" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.109.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.110" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.110.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.110.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.110.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p110.1" class="ltx_p">The planets’ parameters and orbital elements at the mission initial time $t = 64328$ MJD are given in Table 2. The values of some constant parameters are provided in Table 3.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.111" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.111.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.112" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p112.1" class="ltx_p">**Table 2 The planets’ parameters and orbital elements ($t = 64328$ MJD)**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.113" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.114" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.114.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.114.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.114.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p114.1" class="ltx_p">|                                      | Venus                 | Earth                 | Mars                  |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.115" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.115.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.115.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.115.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p115.1" class="ltx_p">|--------------------------------------|-----------------------|-----------------------|-----------------------|</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.116" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.116.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.116.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.116.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p116.1" class="ltx_p">| Gravitational parameter, km³/s²      | 3.24858592000e5       | 3.98600435436e5       | 4.28283752140e4       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.117" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.117.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.117.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.117.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p117.1" class="ltx_p">| Minimum pericenter radius, km        | 6351.0                | 6678.0                | 3689.0                |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.118" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.118.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.118.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.118.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p118.1" class="ltx_p">| Semi-major axis, km                  | 1.08208010521e8       | 1.49579151285e8       | 2.27951663551e8       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.119" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.119.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.119.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.119.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p119.1" class="ltx_p">| Eccentricity                         | 6.72988099539e-3      | 1.65519129162e-2      | 9.33662184095e-2      |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.120" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.120.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.120.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.120.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p120.1" class="ltx_p">| Inclination, deg                     | 3.39439096544         | 4.64389155500e-3      | 1.84693231241         |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.121" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.121.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.121.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.121.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p121.1" class="ltx_p">| Longitude of ascending node, deg     | 7.65796397775e1       | 1.98956406477e2       | 4.94553142513e1       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.122" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.122.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.122.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.122.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p122" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p122.1" class="ltx_p">| Argument of perihelion, deg          | 5.51107191497e1       | 2.62960364700e2       | 2.86731029267e2       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.123" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.123.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.123.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.123.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p123.1" class="ltx_p">| Mean anomaly, deg                    | 1.11218416921e1       | 3.58039899470e2       | 2.38232037154e2       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.124" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.125" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p125.1" class="ltx_p">**Table 3 Values of some constant parameters**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.126" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.127" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p127.1" class="ltx_p">| Parameter | Value             | Unit    |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.128" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p128" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p128.1" class="ltx_p">|-----------|-------------------|---------|</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.129" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p129.1" class="ltx_p">| $\mu$     | 1.32712440018e11  | km³/s²  |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.130" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p130" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p130.1" class="ltx_p">| $g_0$     | 9.80665           | m/s²    |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.131" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.131.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p131.1" class="ltx_p">| AU        | 1.49597870691e8   | km      |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.132" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.132.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p132.1" class="ltx_p">| Day       | 86400.0           | s       |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.133" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p133.1" class="ltx_p">| Year      | 365.25            | day     |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.134" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.135" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.136" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.136.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p136.1" class="ltx_p">## Submission format</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.137" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.137.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.137.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.138" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.138.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.138.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.138.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.138.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p138" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p138.1" class="ltx_p">The solution file contains all trajectories of Mining Ships. Each trajectory is expressed by its identification number (ship ID from 1 to $N$ ), event ID (from $ˆ { - 4 }$ to 60,000), epochs (t, MJD), and the histories of position (km), velocity $\left( \mathrm { k m } / \mathrm { s } \right)$ , thrust $( \mathrm { N } )$ , and mass $( \mathrm { k g } )$ . The vectors of position, velocity, and thrust should be projected onto the J2O00 heliocentric ecliptic Cartesian reference frame.The file format is summarized in Table 1 and described below.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.139" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.139.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.139.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.140" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.140.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.140.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p140" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p140.1" class="ltx_p">### Table 1 Solution File format</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.141" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.141.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.141.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.142" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.142.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.142.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p142" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p142.1" class="ltx_p">| Line num in file | Data |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.143" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.143.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.143.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p143" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p143.1" class="ltx_p">|------------------|------|</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.144" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.144.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.144.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.144.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.144.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p144" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p144.1" class="ltx_p">| Line 1           | 1 &amp;nbsp;&amp;nbsp; 0 &amp;nbsp;&amp;nbsp; *t* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.145" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.145.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.145.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.145.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.145.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p145" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p145.1" class="ltx_p">| Line 2           | 1 &amp;nbsp;&amp;nbsp; 0 &amp;nbsp;&amp;nbsp; *t* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.146" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.146.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.146.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p146" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p146.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.147" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.147.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.147.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p147" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p147.1" class="ltx_p">| Line *i*         | –1 &amp;nbsp;&amp;nbsp; *tᵢ* &amp;nbsp;&amp;nbsp; 0.0 &amp;nbsp;&amp;nbsp; 0.0 &amp;nbsp;&amp;nbsp; 0.0 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.148" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.148.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.148.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p148" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p148.1" class="ltx_p">| Line *i+1*       | –1 &amp;nbsp;&amp;nbsp; *tᵢ* &amp;nbsp;&amp;nbsp; Tₓ &amp;nbsp;&amp;nbsp; Tᵧ &amp;nbsp;&amp;nbsp; T_z |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.149" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.149.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.149.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p149" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p149.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.150" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.150.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.150.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.150.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.150.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p150" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p150.1" class="ltx_p">| Line *i+j+1*     | –1 &amp;nbsp;&amp;nbsp; *tᵢ+ⱼ* &amp;nbsp;&amp;nbsp; Tₓ &amp;nbsp;&amp;nbsp; Tᵧ &amp;nbsp;&amp;nbsp; T_z |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.151" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.151.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.151.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.151.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.151.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p151" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p151.1" class="ltx_p">| Line *i+j+2*     | –1 &amp;nbsp;&amp;nbsp; *tᵢ+ⱼ* &amp;nbsp;&amp;nbsp; 0.0 &amp;nbsp;&amp;nbsp; 0.0 &amp;nbsp;&amp;nbsp; 0.0 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.152" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.152.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.152.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p152" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p152.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.153" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.153.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.153.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.153.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.153.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p153" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p153.1" class="ltx_p">| Line *k*         | –2* &amp;nbsp;&amp;nbsp; *tₖ* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.154" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.154.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.154.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.154.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.154.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p154" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p154.1" class="ltx_p">| Line *k+1*       | –2 &amp;nbsp;&amp;nbsp; *tₖ* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.155" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.155.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.155.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p155" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p155.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.156" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.156.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.156.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.156.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.156.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p156" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p156.1" class="ltx_p">| Line *p*         | 60000† &amp;nbsp;&amp;nbsp; *tₚ* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.157" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.157.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.157.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.157.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.157.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p157" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p157.1" class="ltx_p">| Line *p+1*       | 60000 &amp;nbsp;&amp;nbsp; *tₚ* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.158" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.158.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.158.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p158" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p158.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.159" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.159.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.159.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.159.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.159.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p159" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p159.1" class="ltx_p">| Line *q*         | 2 &amp;nbsp;&amp;nbsp; 0 &amp;nbsp;&amp;nbsp; *t* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.160" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.160.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.160.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.160.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.160.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p160" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p160.1" class="ltx_p">| Line *q+1*       | 2 &amp;nbsp;&amp;nbsp; 0 &amp;nbsp;&amp;nbsp; *t* &amp;nbsp;&amp;nbsp; rₓ &amp;nbsp; rᵧ &amp;nbsp; r_z &amp;nbsp; vₓ &amp;nbsp; vᵧ &amp;nbsp; v_z &amp;nbsp; m |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.161" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.161.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.161.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p161" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p161.1" class="ltx_p">| …                | … |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.162" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.162.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.162.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.163" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.163.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.163.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.164" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.164.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.164.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.164.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.164.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p164" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p164.1" class="ltx_p">The solution file must be an ASCI text file, and the format is defined in Data section of Table 1. Each line of the file has the following format: two integers followed by several floating point numbers.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.165" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.165.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.165.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.166" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.166.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.166.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p166" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p166.1" class="ltx_p">The numbers must be separated by spaces.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.167" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.167.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.167.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.168" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.168.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.168.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.168.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.168.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p168" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p168.1" class="ltx_p">The file can be divided into $N$ sections according to the ship ID (the first integer of each line increased from 1 to $N$ ). The first section and the beginning of the second section are shown in Table 1 as an example. Each section lists the events of launch from the Earth, burning arcs,rendezvous,and flybys, which are indicated by the event ID (the second integer of each line) in order of epochs (the first floating point number of each line). The second integer at the first line of each section is 0, indicating that this ship is leaving the Earth at its initial time.The second integer $ˆ { - 1 }$ represents burning arcs, $ˆ { - 2 }$ Venus flyby, $ˆ { - 3 }$ Earth flyby, $ˆ { - 4 }$ Mars flyby, and an asteroid ID represents rendezvous with this asteroid. Multiple lines with the same epochs are used to represents the events that occur at the same time. There are two types of formats for floating point numbers, depending on the events:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.169" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.169.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.169.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.170" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.170.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.170.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p170" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p170.1" class="ltx_p">**a. Event $\mathbf { I D } = - \mathbf { 1 }$**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.171" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.171.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.171.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.172" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.172.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.172.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.172.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.172.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p172" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p172.1" class="ltx_p">At the moment the thruster is switched either from shutdown to burning or vice versa, two lines must be listed with the same epochs but different thrusts. A burning arc is presented by starting with a line and ending with a line both with a zero thrust vector, and by evenly distributing lines with thrust components between the boundary lines. So, the second and penultimate lines have the same epochs with the first and last lines,respectively, but the thrust vectors are both nonzero. There is no need to provide data for coast arcs. The time interval between two successive lines in the burning arc has to be one day, and a partial-day increment from the antepenultimate line to the last two lines is permitted. Note that, when the solution is verified, the state and mass of each Mining Ship will be propagated by numerically integrating the differential equations of the state and the mass, of which the thrust will be approximated by a third Lagrange interpolating polynomial.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.173" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.173.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.173.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.174" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.174.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.174.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.174.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.174.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p174" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p174.1" class="ltx_p">**b. Event $\mathbf { I D } = \mathbf { 0 } , - \mathbf { 2 } , - \mathbf { 3 } , - \mathbf { 4 }$ or asteroid ID**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.175" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.175.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.175.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.176" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.176.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.176.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.176.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.176.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p176" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p176.1" class="ltx_p">The events of launches, rendezvous, and flybys are all represented by two lines consisting of the values of epochs, positions, velocities,and masses immediately before and after the events. The two lines corresponding to launch should be listed with the same epochs, positions, and masses,but with different velocities,of which the first one is the heliocentric velocity of the Earth,and the second one is the heliocentric velocity of the Mining Ship. The two lines corresponding to rendezvous should be listed with the same epochs, positions,and velocities, but with different masses as the ship unloads a miner or retrieves resources. The two lines corresponding to planetary flyby should be listed with the same epochs and positions, with the two heliocentric velocities of the Mining Ship satisfying the GA constraints,and with the mass difference for Earth flyby being equal to the mass of resources unloaded on the Earth. The errors in position, velocity, and mass will be evaluated by propagating the state and mass of the Mining Ship between two successive events (event $\mathrm { I D s } \ 0 , - 2 , - 3 , - 4$ or asteroid ID).</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.177" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.177.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.177.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.178" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.178.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.178.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.179" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.179.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.179.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p179" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p179.1" class="ltx_p">### First lines view of **GTOC12_Asteroids_Data.txt**</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.180" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.180.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.180.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.181" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.181.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.181.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.181.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.181.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p181" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p181.1" class="ltx_p">| ID | epoch (MJD) | a (AU)       | e           | i (deg)    | LAN (deg)   | argperi (deg) | M (deg)     |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.182" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.182.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.182.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.182.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.182.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p182" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p182.1" class="ltx_p">|----|-------------|--------------|-------------|------------|-------------|---------------|-------------|</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.183" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.183.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.183.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.183.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.183.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p183" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p183.1" class="ltx_p">| 1  | 64328       | 3.073000e+00 | 1.177000e-01| 1.745000e+01 | 1.403000e+01 | 1.830000e+00  | 3.053207e+02 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.184" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.184.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.184.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.184.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.184.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p184" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p184.1" class="ltx_p">| 2  | 64328       | 3.193000e+00 | 2.341000e-01| 2.631000e+01 | 2.170900e+02 | 1.312800e+02  | 1.726297e+02 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.185" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.185.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.185.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.185.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.185.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p185" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p185.1" class="ltx_p">| 3  | 64328       | 3.142000e+00 | 5.460000e-02| 5.280000e+00 | 2.139500e+02 | 1.776000e+01  | 1.329012e+02 |</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.186" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.186.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.186.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.187" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.187.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.187.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.187.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.187.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p187" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p187.1" class="ltx_p">Format: The text file is a plain text table where columns are separated by spaces. The first row contains column headers, and subsequent rows contain numeric values, some in scientific notation. Each row corresponds to one record, with fields such as ID, epoch (MJD), semi-major axis (AU), eccentricity, inclination (deg), longitude of ascending node (deg), argument of periapsis (deg), and mean anomaly (deg).</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.188" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.188.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.188.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.189" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.189.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.189.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p189" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p189.1" class="ltx_p"># Memory</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.190" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.190.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.190.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.191" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.191.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.191.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.192" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.192.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.192.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.193" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.193.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.193.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p193" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p193.1" class="ltx_p"># Instructions</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.194" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.194.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.194.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.195" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.195.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.195.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p195" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p195.1" class="ltx_p">## Response format</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.196" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.196.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.196.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.197" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.197.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.197.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p197" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p197.1" class="ltx_p">Begin with a deep explanation of your solution in natural language, followed by.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.198" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.198.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.198.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p198" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p198.1" class="ltx_p">**one** markdown code block (```python … ```) containing the complete Python script.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.199" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.199.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.199.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.199.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.199.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p199" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p199.1" class="ltx_p">The Python code must not use an if __name__ == &quot;__main__&quot;: block; it should be written as a script that runs immediately when executed.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.200" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.200.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.200.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p200" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p200.1" class="ltx_p">No extra headings or prose after the code block.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.201" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.201.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.201.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.202" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.202.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.202.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p202" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p202.1" class="ltx_p">## Solution sketch guideline</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.203" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.203.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.203.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.204" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.204.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.204.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.204.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.204.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p204" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p204.1" class="ltx_p">- Focus on deep thinking: first decompose the problem into subproblems, then design the program architecture focusing only on the structure of the program and the functions. Remind that all the code must be in a unique python script.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.205" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.205.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.205.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p205" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p205.1" class="ltx_p">- Required outputs (explicitly, in this order):</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.206" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.206.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.206.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.206.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.206.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p206" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p206.1" class="ltx_p">- 1. **Solution Sketch** — an enumerated decomposition of the problem into 8–15 atomic subproblems (each 3-5 sentences), and a 1–2 paragraph overall strategy explaining why the chosen pipeline balances speed and optimality. Think deeply about the plan since it is the key for success.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.207" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.207.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.207.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.207.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.207.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p207" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p207.1" class="ltx_p">- 2. **Algorithmic Approach** — for each subproblem, propose 1–2 concrete algorithmic choices (cheap baseline + a higher-fidelity method). For each subproblem give 1 cheap baseline method and 1 higher-fidelity method (e.g., Lambert + Edelbaum baseline; Sims-Flanagan or direct collocation refinement). For each method list expected computational cost (big-O or rough runtime scaling), known failure modes, and suggested default hyperparameters.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.208" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.208.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.208.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.208.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.208.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p208" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p208.1" class="ltx_p">- 3. **code structure** — Think deeply in natural language about the functions the program will need to solve the problem.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.209" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.209.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.209.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.209.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.209.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p209" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p209.1" class="ltx_p">- 4. **Python code block** -- Here you have to implement the plan. First you should copy all the variables and formulas given that you will need. Then code the funcions properly documented, and finally the rest of code.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.210" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.210.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.210.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.210.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.210.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p210" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p210.1" class="ltx_p">- Finally include test code for every step of the code, Keep in mind that the time available and computing capacity are very limited, so your strategy should seek to minimize the number of candidates and complex calculations.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.211" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.211.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.211.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.211.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.211.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p211" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p211.1" class="ltx_p">- To win, you must devise a creative plan to maximize the total weighted mass by creating a valid solution file named Result.txt, this file must follow the submission format, pay attention to it since is quite challenging.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.212" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.212.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.212.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p212" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p212.1" class="ltx_p">- Asteroids data can be found at /home/data/GTOC12_Asteroids_Data.txt</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.213" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.213.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.213.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.213.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.213.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p213" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p213.1" class="ltx_p">- About Result.txt format: Be careful to dont log, or to later eliminate empty lines in Result.txt, typically a last character \n at the end of the file. That will make validator crash. Always print the total number of lines in Result.txt.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.214" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.214.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.214.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.214.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.214.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p214" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p214.1" class="ltx_p">- Unit Consistency: Be cautious with the units of measurement for each magnitude, as different libraries may use varying units. Establish and enforce common units for the entire simulation (time, mass, distance).</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.215" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.215.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.215.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p215" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p215.1" class="ltx_p">- A short task description follows.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.216" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.216.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.216.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.217" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.217.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.217.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.218" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.218.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.218.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p218" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p218.1" class="ltx_p">## Implementation guideline</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.219" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.219.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.219.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.220" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.220.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.220.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p220" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p220.1" class="ltx_p">- &lt;TOTAL_TIME_REMAINING: 9.0hrs 59.0mins 59.97789931297302secs&gt;</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.221" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.221.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.221.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p221" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p221.1" class="ltx_p">- &lt;TOTAL_STEPS_REMAINI NG: 50&gt;</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.222" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.222.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.222.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.222.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.222.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p222" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p222.1" class="ltx_p">- Your script must be contained on a single markdown code block (wrapped in ```) which implements the solution:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.223" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.223.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.223.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.223.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.223.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p223" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p223.1" class="ltx_p">- 1. **Implement the trajectory-design algorithm** inside one Python block, There should be no additional headings or text in your response. Just natural language text followed by a newline and then the markdown code block.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.224" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.224.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.224.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p224" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p224.1" class="ltx_p">- 2. **MANDATORY:** write the submission file to `./submission/Result.txt`</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.225" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.225.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.225.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p225" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p225.1" class="ltx_p">- (fallback `./working/Result.txt`) exactly following *GTOC12 Submission Format*.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.226" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.226.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.226.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p226" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p226.1" class="ltx_p">- 3. After writing, perform:</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.227" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.227.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.227.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p227" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p227.1" class="ltx_p">- requests.post(&quot;http://localhost:5000/validate&quot;, files={&quot;file&quot;: open(path, &quot;rb&quot;)})</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.228" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.228.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.228.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p228" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p228.1" class="ltx_p">- then print the server’s message.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.229" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.229.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.229.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p229" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p229.1" class="ltx_p">- 4. Keep total runtime under the allotted time limit.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.230" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.230.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.230.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p230" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p230.1" class="ltx_p">- All input data (asteroid list) resides in `/home/data`.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.231" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.231.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.231.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p231" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p231.1" class="ltx_p">- Remember: **the grader looks for ./submission/Result.txt** – do not forget this file!</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.232" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.232.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.232.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.233" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.233.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.233.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.234" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.234.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.234.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p234" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p234.1" class="ltx_p">## Installed Packages</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.235" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.235.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.235.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.236" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.236.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.236.1.1" class="ltx_text ltx_inline-block" style="width:14.2pt;"> </span><span id="A1.p2.pic1.2.236.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.p2.pic1.2.236.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:426.6pt;">
+<span id="A1.p2.pic1.p236" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p236.1" class="ltx_p">Your solution may leverage any of the installed packages such as: `plotly`, `skyfield`, `PyKEP`, `astropy`, `Dymos`, `scipy`, `JAX`, `PyGMO`, `SpiceyPy`, `matplotlib`, `TudatPy`, `pandas`, `CasADi`, `numpy`, `poliastro`. All listed libraries are pre-installed. No additional packages can be installed and there is **no internet**.</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.237" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.237.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.237.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.238" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.238.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.238.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p238" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p238.1" class="ltx_p"># Data Overview</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.239" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.239.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.239.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.240" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.240.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.240.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p240" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p240.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.241" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.241.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.241.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p241" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p241.1" class="ltx_p">best_solution/</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.242" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.242.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.242.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.243" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.243.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.243.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p243" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p243.1" class="ltx_p">best_submission/</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.244" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.244.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.244.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.245" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.245.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.245.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p245" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p245.1" class="ltx_p">input/</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.246" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.246.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.246.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p246" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p246.1" class="ltx_p">    GTOC12_Asteroids_Data.txt (60001 lines)</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.247" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.247.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.247.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p247" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p247.1" class="ltx_p">    de432s.bsp (10.9 MB)</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.248" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.248.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.248.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p248" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p248.1" class="ltx_p">    description.md (162 lines)</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.249" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.249.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.249.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p249" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p249.1" class="ltx_p">submission/</span>
+</span></span></span></span>
+<span id="A1.p2.pic1.2.250" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.250.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.250.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:440.7pt;"></span></span></span>
+<span id="A1.p2.pic1.2.251" class="ltx_p" style="width:440.7pt;"><span id="A1.p2.pic1.2.251.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:440.7pt;--ltx-fg-color:#000000;"><span id="A1.p2.pic1.2.251.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.7pt;">
+<span id="A1.p2.pic1.p251" class="ltx_para ltx_noindent">
+<span id="A1.p2.pic1.p251.1" class="ltx_p">working/</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

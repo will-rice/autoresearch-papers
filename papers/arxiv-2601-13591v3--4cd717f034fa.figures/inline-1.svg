@@ -1,0 +1,89 @@
+<svg id="A3.p1.pic1" class="ltx_picture" height="1382.6" overflow="visible" version="1.1" viewbox="0 0 629.92 1382.6" width="629.92"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1382.6) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#29CCCC;" fill="#29CCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 7.87 L 0 1374.73 C 0 1379.08 3.53 1382.6 7.87 1382.6 L 622.05 1382.6 C 626.4 1382.6 629.92 1379.08 629.92 1374.73 L 629.92 7.87 C 629.92 3.53 626.4 0 622.05 0 L 7.87 0 C 3.53 0 0 3.53 0 7.87 Z" /></g><g style="--ltx-fill-color:#F2FFFF;" fill="#F2FFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 8.98 L 1.11 1344.47 L 628.81 1344.47 L 628.81 8.98 C 628.81 4.63 625.29 1.11 620.94 1.11 L 8.98 1.11 C 4.63 1.11 1.11 4.63 1.11 8.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.85 1360.07)"><foreignobject style="--ltx-fo-width:37.47em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="518.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.47em;">
+<span id="A3.p1.pic1.1.1" class="ltx_p"><span id="A3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Generating QRA Pairs</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.85 19.93)"><foreignobject style="--ltx-fo-width:41.04em;--ltx-fo-height:94.59em;--ltx-fo-depth:0.22em;font-size:10pt;" height="1311.88" overflow="visible" transform="matrix(1 0 0 -1 0 1308.8)" width="567.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:41.04em;">
+<span id="A3.p1.pic1.p1" class="ltx_para ltx_indent">
+<span id="A3.p1.pic1.p1.1" class="ltx_p"><span id="A3.p1.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are the examiner, and you need to create some data science questions based on a answered jupyter notebook for exam. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Your mission is to carefully analyze the given Jupyter Notebook and generate a list of high-quality data science ’Question–Reasoning–Answer’ (QRA) triplets. These triplets will serve as benchmark data to evaluate LLM performance on data science tasks. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">==================== </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">### Important Requirements </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- The task granularity is flexible. For example, a &quot;modeling&quot; task may encompass a full workflow (data loading </span><math id="A3.p1.pic1.p1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A3.p1.pic1.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> cleaning </span><math id="A3.p1.pic1.p1.m2" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A3.p1.pic1.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> visualization </span><math id="A3.p1.pic1.p1.m3" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A3.p1.pic1.p1.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> feature engineering </span><math id="A3.p1.pic1.p1.m4" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A3.p1.pic1.p1.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> modeling </span><math id="A3.p1.pic1.p1.m5" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A3.p1.pic1.p1.1.10" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> evaluation) if these steps form a coherent chain. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p1.1.11" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- However, every reasoning chain must start from the raw data or a logically prior step, not from a later checkpoint (e.g., do NOT start with “load the pre-trained model A1” unless the notebook itself explicitly includes that step). </span>
+<br class="ltx_break">
+<br class="ltx_break"></span>
+</span>
+<span id="A3.p1.pic1.p2" class="ltx_para ltx_indent">
+<span id="A3.p1.pic1.p2.1" class="ltx_p"><span id="A3.p1.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">### Output Format </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You MUST return a valid JSON object in the following structure:</span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[ </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> { </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;data_type&quot; : &quot;one or more of the data type used in the task...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;domain&quot; : &quot;one or more of the notebook’s task domain...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;task_type&quot;: &quot;one or more of the data science task categories...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;language&quot;: &quot;The programming languages, (e.g. Python)&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;question&quot;: &quot;A clear, specific data science question...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.10" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;reasoning&quot;: &quot;A detailed, step-by-step logical explanation...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.11" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;answer&quot;: &quot;The specific answer... For data visualization, keeping the image id in the last (e.g. &lt;image_id:1&gt;).&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.12" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;best_score (Optional)&quot;: &quot;This is only valid for modeling and evaluation...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.13" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;confidence&quot;: &quot;The confidence score for the answer... (range from 1 to 4)&quot; </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.14" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> }, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.15" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> ... </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p2.1.16" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">]
+</span></span>
+</span>
+<span id="A3.p1.pic1.p3" class="ltx_para ltx_indent">
+<span id="A3.p1.pic1.p3.1" class="ltx_p"><span id="A3.p1.pic1.p3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">### Detailed Instructions </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. Data type and domain </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Typically, the data type and domain of QRA are the same in each notebook. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. Question </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Must be a data science questions in user style with data and target (e.g. I have the data mlg-ulb/creditcardfraud...). </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Should align with a clear analytical step such as dataset inspection, preprocessing, visualization... </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - DO not ask question directly within the notebook. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - MUST start from row data, can not ask questions depend on the last step. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3. Reasoning </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.10" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Must provide a comprehensive, logically connected, and step-by-step explanation... </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.11" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Do not include or describe code syntax or variable names. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.12" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - The reasoning should form a clear “chain of thought” from raw data understanding to final result. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.13" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4. Answer </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.14" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - The answer MUST be real output from the notebook. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.15" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - For data visualization, keeping the image id in the last (e.g. &lt;image_id:1&gt;). </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.16" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - For the confidence score. 1 is totally uncertain, 4 is totally certain. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.17" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">5. Quality Requirements </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.18" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Do no mention the notebook hence the student can not see a notebook. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.19" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - Ensure diversity across task types. </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.20" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> - The final output must be valid JSON, parsable without syntax errors. </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.21" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">==================== </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.22" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">### Example </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.23" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[ </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.24" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> { </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.25" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;data_type&quot; : &quot;tabular data&quot;, &quot;domain&quot; : &quot;exploratory data analysis&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.26" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;task_type&quot;: &quot;data visualization&quot;, &quot;language&quot;: &quot;Python&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.27" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;question&quot;: &quot;Given the breast cancer survival dataset... what is the distribution...?&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.28" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;reasoning&quot;: &quot;First, the dataset must be loaded... Then... Lastly, use matplotlib...&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.29" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;answer&quot;: &quot;...The Tumor Stage distribution shows... &lt;image_id:1&gt;&quot;, </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.30" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;confidence&quot;: &quot;3&quot; </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.31" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> }, ... </span>
+<br class="ltx_break"><span id="A3.p1.pic1.p3.1.32" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">] </span>
+<br class="ltx_break"></span>
+</span>
+<span id="A3.p1.pic1.p4" class="ltx_para ltx_indent">
+<span id="A3.p1.pic1.p4.1" class="ltx_p"><span id="A3.p1.pic1.p4.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Here is the Jupyter Notebook content, ================== is the separator for each cell or output: </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p4.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[START OF NOTEBOOK CONTENT] </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p4.1.3" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">{notebook_content}</span><span id="A3.p1.pic1.p4.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p4.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[END OF NOTEBOOK CONTENT] </span>
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p1.pic1.p4.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Now, generating </span><span id="A3.p1.pic1.p4.1.7" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">{qra_numbers}</span><span id="A3.p1.pic1.p4.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> long QRA triplets based on this content. </span>
+<br class="ltx_break"></span>
+</span></span></span></span></foreignobject></g></g></svg>

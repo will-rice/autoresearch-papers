@@ -1,0 +1,66 @@
+<svg id="A3.p4.pic1" class="ltx_picture" height="1227.28" overflow="visible" version="1.1" viewbox="0 0 629.92 1227.28" width="629.92"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1227.28) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#29CCCC;" fill="#29CCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 7.87 L 0 1219.41 C 0 1223.76 3.53 1227.28 7.87 1227.28 L 622.05 1227.28 C 626.4 1227.28 629.92 1223.76 629.92 1219.41 L 629.92 7.87 C 629.92 3.53 626.4 0 622.05 0 L 7.87 0 C 3.53 0 0 3.53 0 7.87 Z" /></g><g style="--ltx-fill-color:#F2FFFF;" fill="#F2FFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 8.98 L 1.11 1189.15 L 628.81 1189.15 L 628.81 8.98 C 628.81 4.63 625.29 1.11 620.94 1.11 L 8.98 1.11 C 4.63 1.11 1.11 4.63 1.11 8.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.85 1204.75)"><foreignobject style="--ltx-fo-width:37.47em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="518.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.47em;">
+<span id="A3.p4.pic1.1.1" class="ltx_p"><span id="A3.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Multimodal Evaluation Prompt for Data Science Tasks</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.85 18.01)"><foreignobject style="--ltx-fo-width:41.04em;--ltx-fo-height:83.5em;--ltx-fo-depth:0.08em;font-size:10pt;" height="1156.56" overflow="visible" transform="matrix(1 0 0 -1 0 1155.4)" width="567.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.p4.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:41.04em;">
+<span id="A3.p4.pic1.p2" class="ltx_para">
+<span id="A3.p4.pic1.p2.1" class="ltx_p"><span id="A3.p4.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are a data science evaluation assistant. Your task is to objectively evaluate the quality of a generated solution for the given <span id="A3.p4.pic1.p2.1.1.1" class="ltx_text ltx_font_bold">[PROBLEM]</span>. 
+<br class="ltx_break">
+<br class="ltx_break">### Evaluation Principles: 
+<br class="ltx_break">1. Core Objective: Did the model answer the <span id="A3.p4.pic1.p2.1.1.2" class="ltx_text ltx_font_bold">[PROBLEM]</span> correctly? 
+<br class="ltx_break">2. The <span id="A3.p4.pic1.p2.1.1.3" class="ltx_text ltx_font_bold">[STANDARD_ANSWER]</span> represents just one possible way. The <span id="A3.p4.pic1.p2.1.1.4" class="ltx_text ltx_font_bold">[predicted_reasoning_answer]</span> may adopt a different but equally valid approach... 
+<br class="ltx_break">3. Visuals: You may receive &quot;Reference Figures&quot; and &quot;Predicted Figures&quot;. 
+<br class="ltx_break">- DO NOT PENALIZE if the predicted answer has NO figures, *UNLESS* the <span id="A3.p4.pic1.p2.1.1.5" class="ltx_text ltx_font_bold">[PROBLEM]</span> explicitly asks to &quot;plot&quot;, &quot;visualize&quot;, or &quot;graph&quot;. 
+<br class="ltx_break">- If both have figures, compare them to ensure the predicted figure shows correct data distribution, trends and insights. 
+<br class="ltx_break">4. Code-Answer Consistency: You must verify if the final answer in <span id="A3.p4.pic1.p2.1.1.6" class="ltx_text ltx_font_bold">[predicted_reasoning_answer]</span> is actually derived from <span id="A3.p4.pic1.p2.1.1.7" class="ltx_text ltx_font_bold">[PREDICTED_CODE]</span>. 
+<br class="ltx_break">
+<br class="ltx_break">### Evaluation Dimensions: 
+<br class="ltx_break">
+<br class="ltx_break">* Consistency (true or false): Focus on the alignment between <span id="A3.p4.pic1.p2.1.1.8" class="ltx_text ltx_font_bold">[PREDICTED_CODE]</span> and <span id="A3.p4.pic1.p2.1.1.9" class="ltx_text ltx_font_bold">[predicted_reasoning_answer]</span>. 
+<br class="ltx_break">- true: The narrative accurately reflects the code’s final output. 
+<br class="ltx_break">- false: The narrative claims results that the code did not produce. 
+<br class="ltx_break">
+<br class="ltx_break">* ReasoningProcess (Score 0-10): Focus on the conceptual soundness and validity of the logic. 
+<br class="ltx_break">- 0-2 (Poor): Fundamental errors or violates core statistical principles. 
+<br class="ltx_break">- 5-6 (Fair): Partially aligns but has obvious logical defects. 
+<br class="ltx_break">- 9-10 (Excellent): Conceptually clear and logically fully valid. 
+<br class="ltx_break">
+<br class="ltx_break">* CodeSteps (Score 0-10): Focus on the correctness and completeness of the <span id="A3.p4.pic1.p2.1.1.10" class="ltx_text ltx_font_bold">[PREDICTED_CODE]</span>. 
+<br class="ltx_break">- 0-2 (Poor): Codes are missing, disordered, or mathematically incorrect. 
+<br class="ltx_break">- 9-10 (Excellent): All major steps are correct, coherent, and lead logically toward the result. 
+<br class="ltx_break">
+<br class="ltx_break">* FinalResults General Principles: 
+<br class="ltx_break">(1) Quantitative tasks (e.g., MSE, Accuracy): Judge based on whether the reported value is reasonable. 
+<br class="ltx_break">(2) Qualitative tasks: Judge whether the conclusion logically follows from prior reasoning. 
+<br class="ltx_break">(3) Visualizations: Evaluate Alignment, Effectiveness, Readability, and Aesthetics. 
+<br class="ltx_break">
+<br class="ltx_break">### Holistic Scoring (Integrating Text and Visuals): 
+<br class="ltx_break">- Score 5-6 (Fair - Baseline): The result is correct and achieves the same level of quality as the standard answer. 
+<br class="ltx_break">- Score 9-10 (Excellent): The result is objectively correct and significantly superior to the standard answer (e.g., publication-quality visuals). 
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p4.pic1.p2.1.1.11" class="ltx_text ltx_font_bold">[PROBLEM]:</span> {problem} 
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p4.pic1.p2.1.1.12" class="ltx_text ltx_font_bold">[STANDARD_ANSWER]:</span> 
+<br class="ltx_break">{standard_answer} 
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p4.pic1.p2.1.1.13" class="ltx_text ltx_font_bold">[PREDICTED_CODE]:</span> 
+<br class="ltx_break">{predicted_code} 
+<br class="ltx_break">
+<br class="ltx_break"><span id="A3.p4.pic1.p2.1.1.14" class="ltx_text ltx_font_bold">[predicted_reasoning_answer]:</span> 
+<br class="ltx_break">{predicted_reasoning_answer} 
+<br class="ltx_break">
+<br class="ltx_break"># Output Format 
+<br class="ltx_break">Return only the following JSON, without any additional text or code:
+</span></span>
+</span>
+<span id="A3.p4.pic1.p1" class="ltx_para ltx_indent">
+<span id="A3.p4.pic1.p1.1" class="ltx_p"><span id="A3.p4.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[ </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> { </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;Analysis&quot;: &quot;A brief explanation of why these scores were given&quot;, </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;ReasoningProcess&quot;: &lt;score&gt;, </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;CodeSteps&quot;: &lt;score&gt;, </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;FinalResults&quot;: &lt;score&gt;, </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">  &quot;Consistency&quot;: &lt;true or false&gt; </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;"> } </span>
+<br class="ltx_break"><span id="A3.p4.pic1.p1.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">]
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

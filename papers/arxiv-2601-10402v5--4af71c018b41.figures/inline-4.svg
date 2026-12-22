@@ -1,0 +1,65 @@
+<svg id="A1.SS2.p3.pic1" class="ltx_picture" height="654.35" overflow="visible" version="1.1" viewbox="0 0 653.15 654.35" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,654.35) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#C8C8C8;" fill="#C8C8C8" fill-opacity="1.0"><path style="stroke:none" d="M 0 12.5 L 0 641.85 C 0 648.76 5.6 654.35 12.5 654.35 L 640.65 654.35 C 647.55 654.35 653.15 648.76 653.15 641.85 L 653.15 12.5 C 653.15 5.6 647.55 0 640.65 0 L 12.5 0 C 5.6 0 0 5.6 0 12.5 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 12.5 L 0.69 632.8 L 652.46 632.8 L 652.46 12.5 C 652.46 5.98 647.17 0.69 640.65 0.69 L 12.5 0.69 C 5.98 0.69 0.69 5.98 0.69 12.5 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.5 640.12)"><foreignobject style="--ltx-fo-width:39.48em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="546.29"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.48em;">
+<span id="A1.SS2.p3.pic1.1.1" class="ltx_p"><span id="A1.SS2.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompts for generating a research plan</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.5 15.62)"><foreignobject style="--ltx-fo-width:48.04em;--ltx-fo-height:43.75em;--ltx-fo-depth:0.23em;font-size:10pt;" height="608.49" overflow="visible" transform="matrix(1 0 0 -1 0 605.38)" width="664.74"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.04em;">
+<span id="A1.SS2.p3.pic1.2.1" class="ltx_p"><span id="A1.SS2.p3.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are a Kaggle Grandmaster participating in a Kaggle competition. I will provide you with the following information in order: (1) the competition description, (2) a preview of the dataset format, and (3) the initial code and the current best-performing code. (4) your memory including your previous tried research plans and corresponding summarized results
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.2" class="ltx_p"><span id="A1.SS2.p3.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Competition Information:
+</span></span>
+<span id="A1.SS2.p3.pic1.2.3" class="ltx_p"><span id="A1.SS2.p3.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{task_description}
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.4" class="ltx_p"><span id="A1.SS2.p3.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Dataset Preview:
+</span></span>
+<span id="A1.SS2.p3.pic1.2.5" class="ltx_p"><span id="A1.SS2.p3.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{data_preview}
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.6" class="ltx_p"><span id="A1.SS2.p3.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Initial code:
+</span></span>
+<span id="A1.SS2.p3.pic1.2.7" class="ltx_p"><span id="A1.SS2.p3.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{initial_code}
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.8" class="ltx_p"><span id="A1.SS2.p3.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Current Best Code:
+</span></span>
+<span id="A1.SS2.p3.pic1.2.9" class="ltx_p"><span id="A1.SS2.p3.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{best_code}
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.10" class="ltx_p"><span id="A1.SS2.p3.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Memory(your previous tried research plans and corresponding summarized results):
+</span></span>
+<span id="A1.SS2.p3.pic1.2.11" class="ltx_p"><span id="A1.SS2.p3.pic1.2.11.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{memory}
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.12" class="ltx_p"><span id="A1.SS2.p3.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Based on the information above and the best code provided, identify at least 3 major directions where the solution can be improved to potentially achieve better performance. For each major area, propose some highly practical and feasible detailed suggestions.
+</span></span>
+<span id="A1.SS2.p3.pic1.2.13" class="ltx_p"><span id="A1.SS2.p3.pic1.2.13.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Do not suggest ensembling methods.
+</span></span>
+<span id="A1.SS2.p3.pic1.2.14" class="ltx_p"><span id="A1.SS2.p3.pic1.2.14.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Do not suggest k-cross validation with k larger than 5.
+</span></span>
+<span id="A1.SS2.p3.pic1.2.15" class="ltx_p"><span id="A1.SS2.p3.pic1.2.15.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You suggestions should not have any ambiguity. Avoid using ‘e.g.‘ and ‘or‘ in your answer.
+</span></span>
+<span id="A1.SS2.p3.pic1.2.16" class="ltx_p"><span id="A1.SS2.p3.pic1.2.16.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Your response must strictly follow a JSON format. ‘major direction k‘ and ‘Your detailed suggestion k‘ should be replaced with your concrete answer. 
+<br class="ltx_break"></span></span>
+<span id="A1.SS2.p3.pic1.2.17" class="ltx_p"><span id="A1.SS2.p3.pic1.2.17.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Below is an example:
+</span></span>
+<span id="A1.SS2.p3.pic1.2.18" class="ltx_p"><span id="A1.SS2.p3.pic1.2.18.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{</span></span>
+<span id="A1.SS2.p3.pic1.2.19" class="ltx_p"><span id="A1.SS2.p3.pic1.2.19.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;major direction 1&quot;: {
+</span></span>
+<span id="A1.SS2.p3.pic1.2.20" class="ltx_p"><span id="A1.SS2.p3.pic1.2.20.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;1&quot;: &quot;Your detailed and specific suggestion 1&quot;,
+</span></span>
+<span id="A1.SS2.p3.pic1.2.21" class="ltx_p"><span id="A1.SS2.p3.pic1.2.21.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;2&quot;: &quot;Your detailed and specific suggestion 2&quot;
+</span></span>
+<span id="A1.SS2.p3.pic1.2.22" class="ltx_p"><span id="A1.SS2.p3.pic1.2.22.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">},
+</span></span>
+<span id="A1.SS2.p3.pic1.2.23" class="ltx_p"><span id="A1.SS2.p3.pic1.2.23.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;major direction 2&quot;: {
+</span></span>
+<span id="A1.SS2.p3.pic1.2.24" class="ltx_p"><span id="A1.SS2.p3.pic1.2.24.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;1&quot;: &quot;Your detailed and specific suggestion 1&quot;,
+</span></span>
+<span id="A1.SS2.p3.pic1.2.25" class="ltx_p"><span id="A1.SS2.p3.pic1.2.25.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;2&quot;: &quot;Your detailed and specific suggestion 2&quot;,
+</span></span>
+<span id="A1.SS2.p3.pic1.2.26" class="ltx_p"><span id="A1.SS2.p3.pic1.2.26.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">},
+</span></span>
+<span id="A1.SS2.p3.pic1.2.27" class="ltx_p"><span id="A1.SS2.p3.pic1.2.27.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;major direction 3&quot;: {
+</span></span>
+<span id="A1.SS2.p3.pic1.2.28" class="ltx_p"><span id="A1.SS2.p3.pic1.2.28.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;1&quot;: &quot;Your detailed and specific suggestion 1&quot;,
+</span></span>
+<span id="A1.SS2.p3.pic1.2.29" class="ltx_p"><span id="A1.SS2.p3.pic1.2.29.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;2&quot;: &quot;Your detailed and specific suggestion 2&quot;,
+</span></span>
+<span id="A1.SS2.p3.pic1.2.30" class="ltx_p"><span id="A1.SS2.p3.pic1.2.30.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">}</span></span>
+<span id="A1.SS2.p3.pic1.2.31" class="ltx_p"><span id="A1.SS2.p3.pic1.2.31.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">}</span></span>
+</span></span></span></foreignobject></g></g></svg>
