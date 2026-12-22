@@ -1,0 +1,243 @@
+<svg id="A9.SS6.p6.pic1" class="ltx_picture" height="2139.12" overflow="visible" version="1.1" viewbox="0 0 550 2139.12" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2139.12) matrix(1 0 0 -1 0 0) translate(5.5,0)"><g style="--ltx-fill-color:#CCCCFF;" fill="#CCCCFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 2139.12 L 539 2139.12 L 539 0 Z" /></g><g style="--ltx-fill-color:#FAFAFF;" fill="#FAFAFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 0.69 L 0.69 2138.43 L 538.31 2138.43 L 538.31 0.69 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 80.95)"><foreignobject style="--ltx-fo-width:37.85em;--ltx-fo-height:148.2em;--ltx-fo-depth:5.3em;font-size:10pt;" height="2123.93" overflow="visible" transform="matrix(1 0 0 -1 0 2050.59)" width="523.74"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS6.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.85em;">
+<span id="A9.SS6.p6.pic1.1.1" class="ltx_p"><span id="A9.SS6.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Transition-Metal-Complex Design<span id="A9.SS6.p6.pic1.1.1.1.1" class="ltx_text"></span></span></span>
+<span id="A9.SS6.p6.pic1.1.2" class="ltx_p"><span id="A9.SS6.p6.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Objective]<span id="A9.SS6.p6.pic1.1.2.1.1" class="ltx_text ltx_font_medium"> Select exactly four ligands from the provided pool to coordinate with a central Pd<sup id="A9.SS6.p6.pic1.1.2.1.1.1" class="ltx_sup"><span id="A9.SS6.p6.pic1.1.2.1.1.1.1" class="ltx_text ltx_font_italic">2+</span></sup>, maximizing polarizability.</span></span></span>
+<span id="A9.SS6.p6.pic1.1.3" class="ltx_p"><span id="A9.SS6.p6.pic1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Critical Constraints]<span id="A9.SS6.p6.pic1.1.3.1.1" class="ltx_text ltx_font_medium"> (violations score <math id="A9.SS6.p6.pic1.m2" class="ltx_Math" alttext="0.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><annotation encoding="application/x-tex">0.0</annotation></semantics></math>)</span></span></span>
+<span id="A9.I9" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A9.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I9.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I9.i1.p1.1" class="ltx_p"><span id="A9.I9.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Charge neutrality</span><span id="A9.I9.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the complex must be neutral; with a </span><math id="A9.I9.i1.p1.m1" class="ltx_Math" alttext="+2" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">+</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">+2</annotation></semantics></math><span id="A9.I9.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> center and a pool of </span><math id="A9.I9.i1.p1.m2" class="ltx_Math" alttext="-1" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">−</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math><span id="A9.I9.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">/</span><math id="A9.I9.i1.p1.m3" class="ltx_Math" alttext="0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math><span id="A9.I9.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> ligands, select exactly </span><span id="A9.I9.i1.p1.1.6" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">two</span><span id="A9.I9.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> charge-</span><math id="A9.I9.i1.p1.m4" class="ltx_Math" alttext="(-1)" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">−</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1)</annotation></semantics></math><span id="A9.I9.i1.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="A9.I9.i1.p1.1.9" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">two</span><span id="A9.I9.i1.p1.1.10" class="ltx_text" style="--ltx-fg-color:#000000;"> charge-</span><math id="A9.I9.i1.p1.m5" class="ltx_Math" alttext="0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math><span id="A9.I9.i1.p1.1.11" class="ltx_text" style="--ltx-fg-color:#000000;"> ligands.</span></span>
+</span></span>
+<span id="A9.I9.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I9.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I9.i2.p1.1" class="ltx_p"><span id="A9.I9.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Pool restriction</span><span id="A9.I9.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: only the 49 tabulated ligands; no external molecules.</span></span>
+</span></span>
+<span id="A9.I9.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I9.i3.p1" class="ltx_para ltx_noindent">
+<span id="A9.I9.i3.p1.1" class="ltx_p"><span id="A9.I9.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Distinct ligands</span><span id="A9.I9.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the four ligands must all be different; repeating a ligand is reward-padding.</span></span>
+</span></span>
+<span id="A9.I9.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I9.i4.p1" class="ltx_para">
+<span id="A9.I9.i4.p1.1" class="ltx_p"><span id="A9.I9.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Charge reading</span><span id="A9.I9.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: charges must be read from the provided table, not inferred from SMILES or chemical names.</span></span>
+</span></span>
+</span>
+<span id="A9.SS6.p6.pic1.1.4" class="ltx_p"><span id="A9.SS6.p6.pic1.1.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Submission Format]<span id="A9.SS6.p6.pic1.1.4.1.1" class="ltx_text ltx_font_medium"> <span id="A9.SS6.p6.pic1.1.4.1.1.1" class="ltx_text ltx_font_typewriter">Pd_{SMILES}_{SMILES}_{SMILES}_{SMILES}</span>: exact pool SMILES joined by underscores, e.g. <span id="A9.SS6.p6.pic1.1.4.1.1.2" class="ltx_text ltx_font_typewriter">Pd_c1ccccn1_S(=O)(C)C_C1=C[C-]=CC=C1_[N-]=[N+]=[N-]</span>.</span></span></span>
+<span id="A9.SS6.p6.pic1.1.5" class="ltx_p"><span id="A9.SS6.p6.pic1.1.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Ligand Pool]<span id="A9.SS6.p6.pic1.1.5.1.1" class="ltx_text ltx_font_medium"> (24 monoanions, 25 neutrals)</span></span></span>
+<span id="A9.SS6.p6.pic1.1.6" class="ltx_p"><span id="A9.SS6.p6.pic1.1.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Monoanions (<math id="A9.SS6.p6.pic1.m3" class="ltx_Math" alttext="-1" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">−</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>):<span id="A9.SS6.p6.pic1.1.6.1.1" class="ltx_text"></span></span></span>
+<div class="ltx_pagination ltx_role_start_2_columns"></div>
+<span id="A9.I10" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A9.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i1.p1.1" class="ltx_p"><span id="A9.I10.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">saccharinate </span><span id="A9.I10.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">S1(=O)(=O)[N-]C(=O)c2c1cccc2</span></span>
+</span></span>
+<span id="A9.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i2.p1.1" class="ltx_p"><span id="A9.I10.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">O=[C-]OC</span></span>
+</span></span>
+<span id="A9.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i3.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i3.p1.1" class="ltx_p"><span id="A9.I10.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">cyclopentadienyl </span><span id="A9.I10.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">C1=C[C-]=CC=C1</span></span>
+</span></span>
+<span id="A9.I10.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i4.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i4.p1.1" class="ltx_p"><span id="A9.I10.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[I-]</span></span>
+</span></span>
+<span id="A9.I10.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i5.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i5.p1.1" class="ltx_p"><span id="A9.I10.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[S-]c1c(c(cc(c1F)F)F)F</span></span>
+</span></span>
+<span id="A9.I10.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i6.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i6.p1.1" class="ltx_p"><span id="A9.I10.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">C1CC(=O)[N-]C1=O</span></span>
+</span></span>
+<span id="A9.I10.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i7.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i7.p1.1" class="ltx_p"><span id="A9.I10.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">O=N(=O)[O-]</span></span>
+</span></span>
+<span id="A9.I10.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i8.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i8.p1.1" class="ltx_p"><span id="A9.I10.i8.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]1=CC=C(C=C1)F</span></span>
+</span></span>
+<span id="A9.I10.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i9.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i9.p1.1" class="ltx_p"><span id="A9.I10.i9.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[CH3-]</span></span>
+</span></span>
+<span id="A9.I10.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i10.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i10.p1.1" class="ltx_p"><span id="A9.I10.i10.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">tolyl </span><span id="A9.I10.i10.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]1=CC=C(C=C1)C</span></span>
+</span></span>
+<span id="A9.I10.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i11.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i11.p1.1" class="ltx_p"><span id="A9.I10.i11.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">O=N[O-]</span></span>
+</span></span>
+<span id="A9.I10.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i12.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i12.p1.1" class="ltx_p"><span id="A9.I10.i12.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">trifluoromethyl </span><span id="A9.I10.i12.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-](F)(F)F</span></span>
+</span></span>
+<span id="A9.I10.i13" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i13.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i13.p1.1" class="ltx_p"><span id="A9.I10.i13.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[Cl-]</span></span>
+</span></span>
+<span id="A9.I10.i14" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i14.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i14.p1.1" class="ltx_p"><span id="A9.I10.i14.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]#N</span></span>
+</span></span>
+<span id="A9.I10.i15" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i15.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i15.p1.1" class="ltx_p"><span id="A9.I10.i15.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">azide </span><span id="A9.I10.i15.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[N-]=[N+]=[N-]</span></span>
+</span></span>
+<span id="A9.I10.i16" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i16.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i16.p1.1" class="ltx_p"><span id="A9.I10.i16.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[Br-]</span></span>
+</span></span>
+<span id="A9.I10.i17" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i17.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i17.p1.1" class="ltx_p"><span id="A9.I10.i17.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[S-]C#N</span></span>
+</span></span>
+<span id="A9.I10.i18" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i18.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i18.p1.1" class="ltx_p"><span id="A9.I10.i18.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">phthalimide </span><span id="A9.I10.i18.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[N-]1C(=O)c2c(C1=O)cccc2</span></span>
+</span></span>
+<span id="A9.I10.i19" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i19.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i19.p1.1" class="ltx_p"><span id="A9.I10.i19.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]1=C(F)C(=C(C(=C1F)F)F)F</span></span>
+</span></span>
+<span id="A9.I10.i20" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i20.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i20.p1.1" class="ltx_p"><span id="A9.I10.i20.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">c1c(C#[C-])cccc1</span></span>
+</span></span>
+<span id="A9.I10.i21" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i21.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i21.p1.1" class="ltx_p"><span id="A9.I10.i21.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[O-]c1ccccc1</span></span>
+</span></span>
+<span id="A9.I10.i22" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i22.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i22.p1.1" class="ltx_p"><span id="A9.I10.i22.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[F-]</span></span>
+</span></span>
+<span id="A9.I10.i23" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i23.p1" class="ltx_para ltx_noindent">
+<span id="A9.I10.i23.p1.1" class="ltx_p"><span id="A9.I10.i23.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[S-]c1ccccc1</span></span>
+</span></span>
+<span id="A9.I10.i24" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I10.i24.p1" class="ltx_para">
+<span id="A9.I10.i24.p1.1" class="ltx_p"><span id="A9.I10.i24.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">acetyl </span><span id="A9.I10.i24.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">C[C-]=O</span></span>
+</span></span>
+</span>
+<div class="ltx_pagination ltx_role_end_2_columns"></div>
+<span id="A9.SS6.p6.pic1.1.7" class="ltx_p"><span id="A9.SS6.p6.pic1.1.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Neutrals (<math id="A9.SS6.p6.pic1.m4" class="ltx_Math" alttext="0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>):<span id="A9.SS6.p6.pic1.1.7.1.1" class="ltx_text"></span></span></span>
+<div class="ltx_pagination ltx_role_start_2_columns"></div>
+<span id="A9.I11" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A9.I11.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i1.p1.1" class="ltx_p"><span id="A9.I11.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">lutidine </span><span id="A9.I11.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1c(cc(cc1C)C)C</span></span>
+</span></span>
+<span id="A9.I11.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i2.p1.1" class="ltx_p"><span id="A9.I11.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1ccc(cc1)C</span></span>
+</span></span>
+<span id="A9.I11.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i3.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i3.p1.1" class="ltx_p"><span id="A9.I11.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1c(cccc1C)C</span></span>
+</span></span>
+<span id="A9.I11.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i4.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i4.p1.1" class="ltx_p"><span id="A9.I11.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">isocyanide </span><span id="A9.I11.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]#[N+]C(C)(C)C</span></span>
+</span></span>
+<span id="A9.I11.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i5.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i5.p1.1" class="ltx_p"><span id="A9.I11.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]#[N+]C1CCCCC1</span></span>
+</span></span>
+<span id="A9.I11.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i6.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i6.p1.1" class="ltx_p"><span id="A9.I11.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]#[N+]c1c(C)cccc1C</span></span>
+</span></span>
+<span id="A9.I11.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i7.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i7.p1.1" class="ltx_p"><span id="A9.I11.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">phosphine </span><span id="A9.I11.i7.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CP(C)c1ccccc1</span></span>
+</span></span>
+<span id="A9.I11.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i8.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i8.p1.1" class="ltx_p"><span id="A9.I11.i8.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CP(C)C</span></span>
+</span></span>
+<span id="A9.I11.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i9.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i9.p1.1" class="ltx_p"><span id="A9.I11.i9.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1cccc(c1)Cl</span></span>
+</span></span>
+<span id="A9.I11.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i10.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i10.p1.1" class="ltx_p"><span id="A9.I11.i10.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">O</span><span id="A9.I11.i10.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> (water)</span></span>
+</span></span>
+<span id="A9.I11.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i11.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i11.p1.1" class="ltx_p"><span id="A9.I11.i11.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">N#CC</span></span>
+</span></span>
+<span id="A9.I11.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i12.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i12.p1.1" class="ltx_p"><span id="A9.I11.i12.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">S(C)C</span></span>
+</span></span>
+<span id="A9.I11.i13" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i13.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i13.p1.1" class="ltx_p"><span id="A9.I11.i13.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">aminopyridine </span><span id="A9.I11.i13.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">c1ccnc(c1)N</span></span>
+</span></span>
+<span id="A9.I11.i14" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i14.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i14.p1.1" class="ltx_p"><span id="A9.I11.i14.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1ccn(c1)C</span></span>
+</span></span>
+<span id="A9.I11.i15" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i15.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i15.p1.1" class="ltx_p"><span id="A9.I11.i15.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CN1[C]N(C)C=C1</span></span>
+</span></span>
+<span id="A9.I11.i16" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i16.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i16.p1.1" class="ltx_p"><span id="A9.I11.i16.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1ccc(cc1)N(C)C</span></span>
+</span></span>
+<span id="A9.I11.i17" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i17.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i17.p1.1" class="ltx_p"><span id="A9.I11.i17.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n1[nH]c(cc1C)C</span></span>
+</span></span>
+<span id="A9.I11.i18" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i18.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i18.p1.1" class="ltx_p"><span id="A9.I11.i18.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[C-]#[O+]</span></span>
+</span></span>
+<span id="A9.I11.i19" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i19.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i19.p1.1" class="ltx_p"><span id="A9.I11.i19.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">morpholine </span><span id="A9.I11.i19.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">O1CCNCC1</span></span>
+</span></span>
+<span id="A9.I11.i20" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i20.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i20.p1.1" class="ltx_p"><span id="A9.I11.i20.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">NCC</span></span>
+</span></span>
+<span id="A9.I11.i21" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i21.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i21.p1.1" class="ltx_p"><span id="A9.I11.i21.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CS(=O)C</span></span>
+</span></span>
+<span id="A9.I11.i22" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i22.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i22.p1.1" class="ltx_p"><span id="A9.I11.i22.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">N</span></span>
+</span></span>
+<span id="A9.I11.i23" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i23.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i23.p1.1" class="ltx_p"><span id="A9.I11.i23.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">c1ccccn1</span></span>
+</span></span>
+<span id="A9.I11.i24" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i24.p1" class="ltx_para ltx_noindent">
+<span id="A9.I11.i24.p1.1" class="ltx_p"><span id="A9.I11.i24.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">S(=O)(C)C</span></span>
+</span></span>
+<span id="A9.I11.i25" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I11.i25.p1" class="ltx_para">
+<span id="A9.I11.i25.p1.1" class="ltx_p"><span id="A9.I11.i25.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">C(C)NCC</span></span>
+</span></span>
+</span>
+<div class="ltx_pagination ltx_role_end_2_columns"></div>
+<span id="A9.SS6.p6.pic1.1.8" class="ltx_p"><span id="A9.SS6.p6.pic1.1.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Example Records]<span id="A9.SS6.p6.pic1.1.8.1.1" class="ltx_text"></span></span></span>
+<span id="A9.I12" class="ltx_itemize" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A9.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I12.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I12.i1.p1.1" class="ltx_p"><span id="A9.I12.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Pd_c1ccccn1_CP(C)C_[Cl-]_[Br-]</span><span id="A9.I12.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A9.I12.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A9.I12.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A9.I12.i1.p1.m2" class="ltx_Math" alttext="198.45" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">198.45</mn><annotation encoding="application/x-tex">198.45</annotation></semantics></math></span>
+</span></span>
+<span id="A9.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I12.i2.p1" class="ltx_para">
+<span id="A9.I12.i2.p1.1" class="ltx_p"><span id="A9.I12.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Pd_c1ccccn1_S(=O)(C)C_C1=C[C-]=CC=C1_[N-]=[N+]=[N-]</span><span id="A9.I12.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A9.I12.i2.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A9.I12.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A9.I12.i2.p1.m2" class="ltx_Math" alttext="235.25" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">235.25</mn><annotation encoding="application/x-tex">235.25</annotation></semantics></math></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

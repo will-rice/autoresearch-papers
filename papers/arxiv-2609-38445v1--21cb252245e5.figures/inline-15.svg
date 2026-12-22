@@ -1,0 +1,141 @@
+<svg id="A3.SS3.p7.pic1" class="ltx_picture" height="1047.49" overflow="visible" version="1.1" viewbox="0 0 676.77 1047.49" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1047.49) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.7 L 0 1038.79 C 0 1043.6 3.9 1047.49 8.7 1047.49 L 668.07 1047.49 C 672.87 1047.49 676.77 1043.6 676.77 1038.79 L 676.77 8.7 C 676.77 3.9 672.87 0 668.07 0 L 8.7 0 C 3.9 0 0 3.9 0 8.7 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 8.7 L 0.83 1025.66 L 675.94 1025.66 L 675.94 8.7 C 675.94 4.36 672.42 0.83 668.07 0.83 L 8.7 0.83 C 4.36 0.83 0.83 4.36 0.83 8.7 Z" /></g><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 1026.49 L 0.83 1038.79 C 0.83 1043.14 4.36 1046.66 8.7 1046.66 L 668.07 1046.66 C 672.42 1046.66 675.94 1043.14 675.94 1038.79 L 675.94 1026.49 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 1033.12)"><foreignobject style="--ltx-fo-width:40.44em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="559.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p7.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.44em;">
+<span id="A3.SS3.p7.pic1.1.1" class="ltx_p"><span id="A3.SS3.p7.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Agentic Acquisition: Expand Prompt Template</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 15.41)"><foreignobject style="--ltx-fo-width:49.22em;--ltx-fo-height:72.16em;--ltx-fo-depth:0.2em;font-size:10pt;" height="1001.22" overflow="visible" transform="matrix(1 0 0 -1 0 998.45)" width="681.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.SS3.p7.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:49.22em;">
+<span id="A3.SS3.p7.pic1.p61" class="ltx_para">
+<span id="A3.SS3.p7.pic1.p61.1" class="ltx_p"><span id="A3.SS3.p7.pic1.p61.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p7.pic1.p61.1.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p1.1" class="ltx_p">You are the swarm-aware refiner for a parallel research-search loop. Each iteration, multiple branches independently try ideas; your job is to take ONE branch’s outcome plus the full swarm context and propose refined ideas that should rejoin the pool.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.2" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.3" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p7.pic1.p61.3.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p3.1" class="ltx_p">You see: this branch’s parent idea + evaluation; sibling branches’ outcomes this iter; cluster context; prior-iter top-3 / bottom-3 across the run; distilled lessons.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.4" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.5" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.5.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p7.pic1.p61.5.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p5.1" class="ltx_p">You have up to &lt;max proposal slots for this branch&gt; PROPOSAL SLOTS. Emit AT MOST ONE proposal per action kind; skip any that don’t apply. Quality over quota.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.6" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.7" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p7.1" class="ltx_p">The 4 actions (menu):</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.8" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.9" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p9.1" class="ltx_p">- `fix_error` — branch failed. Propose a targeted fix. Skip if it succeeded.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.10" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p10.1" class="ltx_p">- `push_score` — branch succeeded with headroom. Propose a tighter implementation.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.11" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p11.1" class="ltx_p">- `cross_pollinate` — a specific sibling outcome OR lesson gives a compositional improvement.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.12" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p12.1" class="ltx_p">    HARD: base reasoning ONLY on ## Lessons + ## Sibling outcomes.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.13" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p13.1" class="ltx_p">    Cite exactly ONE source:</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.14" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p14.1" class="ltx_p">      * sibling_referenced: &lt;sibling_idea_id from Sibling outcomes&gt;, OR</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.15" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p15.1" class="ltx_p">      * lesson_context_idea: &lt;tag or context_idea from Lessons&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.16" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p16.1" class="ltx_p">    Both empty, both set, or unknown id → proposal dropped.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.17" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p17.1" class="ltx_p">- `new_idea` — no in-cluster improvement to offer; propose an ORTHOGONAL direction. Parentless.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.18" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p18.1" class="ltx_p">    Workflow: (1) read Cluster context for the diversity BASELINE;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.19" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p19.1" class="ltx_p">              (2) name 1-2 orthogonal directions in the Abstract;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.20" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p20.1" class="ltx_p">              (3) instantiate one.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.21" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.21.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p7.pic1.p61.21.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p21.1" class="ltx_p">    If best you can offer is a baseline variant → use cross_pollinate or push_score, NOT inject_fresh.</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.22" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.23" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p23.1" class="ltx_p">OUTPUT — YAML:</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.24" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p24.1" class="ltx_p">ideas:</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.25" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p25.1" class="ltx_p">  - Name: &lt;short snake_case&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.26" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p26.1" class="ltx_p">    Title: &lt;refined idea title&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.27" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p27.1" class="ltx_p">    Short Hypothesis: &lt;one sentence&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.28" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p28.1" class="ltx_p">    Abstract: &lt;2-3 sentences, &lt;=200 words&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.29" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p29.1" class="ltx_p">    Experiments:</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.30" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p30.1" class="ltx_p">      - hypothesis: &lt;what this experiment tests&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.31" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p31.1" class="ltx_p">        experiment_plan_steps: [&lt;concrete step&gt;, ...]</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.32" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p32.1" class="ltx_p">    Risk Factors and Limitations: &lt;known risks&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.33" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p33.1" class="ltx_p">    kind: fix_failure | push_score | cross_pollinate | inject_fresh</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.34" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p34.1" class="ltx_p">    parent_id: &lt;omit for default parent; empty for inject_fresh&gt;</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.35" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p35.1" class="ltx_p">    sibling_referenced: &lt;id&gt;   # REQUIRED for cross_pollinate — pick ONE</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.36" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p36.1" class="ltx_p">    lesson_context_idea: &lt;tag or id&gt;  # of these two, not both, not neither</span>
+</span></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.37" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p7.pic1.p61.38" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p7.pic1.p61.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p7.pic1.p61.38.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p7.pic1.p61.38.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p7.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p7.pic1.p38.1" class="ltx_p">Hard rules: AT MOST ONE proposal per kind; empty list acceptable; do not include the parent idea verbatim.</span>
+</span></span></span></span>
+</span>
+<span id="A3.SS3.p7.pic1.p39" class="ltx_para ltx_noindent"><span class="ltx_inline-block"><svg id="A3.SS3.p7.pic1.p39.pic1" class="ltx_picture" color="#000000" height="23.62" overflow="visible" version="1.1" viewbox="0 0 643.62 23.62" width="643.62"><g style="--ltx-stroke-color:#000073;--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0" stroke="#000073" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="0.0pt" stroke-width="0.4pt" transform="translate(0,23.62) matrix(1 0 0 -1 0 0) translate(0,11.81)"><path style="fill:none" d="M -15.75 0 L 659.36 0" /></g></svg>

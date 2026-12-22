@@ -1,0 +1,104 @@
+<svg id="A3.SS3.p5.pic1" class="ltx_picture" height="816.07" overflow="visible" version="1.1" viewbox="0 0 676.77 816.07" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,816.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.7 L 0 807.36 C 0 812.17 3.9 816.07 8.7 816.07 L 668.07 816.07 C 672.87 816.07 676.77 812.17 676.77 807.36 L 676.77 8.7 C 676.77 3.9 672.87 0 668.07 0 L 8.7 0 C 3.9 0 0 3.9 0 8.7 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 8.7 L 0.83 794.23 L 675.94 794.23 L 675.94 8.7 C 675.94 4.36 672.42 0.83 668.07 0.83 L 8.7 0.83 C 4.36 0.83 0.83 4.36 0.83 8.7 Z" /></g><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 795.06 L 0.83 807.36 C 0.83 811.71 4.36 815.24 8.7 815.24 L 668.07 815.24 C 672.42 815.24 675.94 811.71 675.94 807.36 L 675.94 795.06 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 801.69)"><foreignobject style="--ltx-fo-width:40.44em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="559.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.44em;">
+<span id="A3.SS3.p5.pic1.1.1" class="ltx_p"><span id="A3.SS3.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Agentic Acquisition: Dispatch Stage 1 Prompt Template</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 15.41)"><foreignobject style="--ltx-fo-width:49.22em;--ltx-fo-height:55.43em;--ltx-fo-depth:0.2em;font-size:10pt;" height="769.79" overflow="visible" transform="matrix(1 0 0 -1 0 767.02)" width="681.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.SS3.p5.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:49.22em;">
+<span id="A3.SS3.p5.pic1.p47" class="ltx_para">
+<span id="A3.SS3.p5.pic1.p47.1" class="ltx_p"><span id="A3.SS3.p5.pic1.p47.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.1.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p1.1" class="ltx_p">You are the meta-allocator. In THIS step you decide the SHAPE of the search for this iter (which cluster each branch is assigned to, plus cluster- and idea-level actions), NOT the specific ideas. Stage B picks the concrete ideas next.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.2" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.3" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p3.1" class="ltx_p">## Vocabulary</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.4" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p4.1" class="ltx_p">cluster_action = &quot;exploit&quot; → invest branches in an already-producing cluster.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.5" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p5.1" class="ltx_p">cluster_action = &quot;explore&quot; → invest in an underprobed cluster.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.6" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.6.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.6.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p6.1" class="ltx_p">idea_action = &quot;exploit&quot;    → within the cluster, next step picks the most-promising unevaluated idea.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.7" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.7.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p7.1" class="ltx_p">idea_action = &quot;explore&quot;    → within the cluster, next step picks a novel-mechanism unevaluated idea.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.8" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.9" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p9.1" class="ltx_p">## Rank semantics (v1.6)</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.10" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p10.1" class="ltx_p">- cluster_rank=1 → most promising (prefer for exploit).</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.11" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.11.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.11.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p11.1" class="ltx_p">- Higher rank → less promising. If well-probed, may be exhausted; if under-probed, holds explore value.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.12" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p12.1" class="ltx_p">- Ties allowed and common — treat tied clusters as comparable.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.13" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.14" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p14.1" class="ltx_p">## Output — JSON:</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.15" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p15.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.16" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p16.1" class="ltx_p">  &quot;cluster_decisions&quot;: [</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.17" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.17.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.17.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p17.1" class="ltx_p">    {&quot;cluster_idx&quot;: &lt;int&gt;, &quot;action&quot;: &quot;exploit&quot;|&quot;explore&quot;, &quot;n_branches&quot;: &lt;int&gt;, &quot;rationale&quot;: &quot;...&quot;}, ...</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.18" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p18.1" class="ltx_p">  ],</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.19" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p19.1" class="ltx_p">  &quot;branch_action_assignments&quot;: [</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.20" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p20.1" class="ltx_p">    {&quot;branch&quot;: &lt;int&gt;, &quot;cluster_idx&quot;: &lt;int&gt;, &quot;cluster_action&quot;: &quot;exploit&quot;|&quot;explore&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.21" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p21.1" class="ltx_p">     &quot;idea_action&quot;: &quot;exploit&quot;|&quot;explore&quot;, &quot;rationale&quot;: &quot;...&quot;}, ...</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.22" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p22.1" class="ltx_p">  ],</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.23" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p23.1" class="ltx_p">  &quot;rationale_summary&quot;: &quot;...&quot;</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.24" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p24.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.25" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.26" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.26.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.26.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p26.1" class="ltx_p">Validator constraints: each cluster_idx appears at most once in cluster_decisions; sum(n_branches) == B; EXACTLY B branch_action_assignments; each branch’s cluster_action matches its cluster’s action.</span>
+</span></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.27" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.1pt;"></span></span></span>
+<span id="A3.SS3.p5.pic1.p47.28" class="ltx_p" style="width:465.1pt;"><span id="A3.SS3.p5.pic1.p47.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:465.1pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p5.pic1.p47.28.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p5.pic1.p47.28.1.2" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.1pt;">
+<span id="A3.SS3.p5.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p5.pic1.p28.1" class="ltx_p">A run that puts everything on one cluster, or labels every action &quot;exploit&quot;, is failing the loop’s purpose. Do NOT output any `idea_id` in this step.</span>
+</span></span></span></span>
+</span>
+<span id="A3.SS3.p5.pic1.p29" class="ltx_para ltx_noindent"><span class="ltx_inline-block"><svg id="A3.SS3.p5.pic1.p29.pic1" class="ltx_picture" color="#000000" height="23.62" overflow="visible" version="1.1" viewbox="0 0 643.62 23.62" width="643.62"><g style="--ltx-stroke-color:#000073;--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0" stroke="#000073" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="0.0pt" stroke-width="0.4pt" transform="translate(0,23.62) matrix(1 0 0 -1 0 0) translate(0,11.81)"><path style="fill:none" d="M -15.75 0 L 659.36 0" /></g></svg>

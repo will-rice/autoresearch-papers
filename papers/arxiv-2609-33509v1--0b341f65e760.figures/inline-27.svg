@@ -1,0 +1,30 @@
+<svg id="A3.SS3.SSS0.Px2.p3.pic1" class="ltx_picture" height="1118.62" overflow="visible" version="1.1" viewbox="0 0 550 1118.62" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1118.62) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#3D3D3D;" fill="#3D3D3D" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.87 L 0 1111.74 C 0 1115.54 3.08 1118.62 6.87 1118.62 L 543.13 1118.62 C 546.92 1118.62 550 1115.54 550 1111.74 L 550 6.87 C 550 3.08 546.92 0 543.13 0 L 6.87 0 C 3.08 0 0 3.08 0 6.87 Z" /></g><g style="--ltx-fill-color:#F3F3F3;" fill="#F3F3F3" fill-opacity="1.0"><path style="stroke:none" d="M 0.97 6.87 L 0.97 1078.37 L 549.03 1078.37 L 549.03 6.87 C 549.03 3.61 546.39 0.97 543.13 0.97 L 6.87 0.97 C 3.61 0.97 0.97 3.61 0.97 6.87 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.21 1086.73)"><foreignobject style="--ltx-fo-width:37.84em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.25em;font-size:10pt;" height="30.44" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="523.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.SSS0.Px2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.84em;">
+<span id="A3.SS3.SSS0.Px2.p3.pic1.1.1" class="ltx_p"><span id="A3.SS3.SSS0.Px2.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Acquisition Request Evaluation: filled materials (read 1, ALPHA = P = Hangzhou)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.21 1059.21)"><foreignobject style="--ltx-fo-width:37.84em;--ltx-fo-height:0.7em;--ltx-fo-depth:75.8em;font-size:10pt;" height="1058.47" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="523.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.SSS0.Px2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.84em;">
+<span id="A3.SS3.SSS0.Px2.p3.pic1.2.1" class="ltx_p ltx_align_left"><span id="A3.SS3.SSS0.Px2.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">packet_id: pa3a34b17c980e7b3052f9</span></span>
+<span id="A3.SS3.SSS0.Px2.p3.pic1.2.2" class="ltx_p ltx_align_left"><span id="A3.SS3.SSS0.Px2.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Original task text]
+<br class="ltx_break">I want to be promoted to a management position at my company in the future. I have experience independently leading projects, but I feel I lack experience in team communication and task coordination. I want to learn how to systematically improve my leadership and management abilities, especially in communication and coordination, motivating a team, and decision-making. Please help me plan a concrete learning path, recommend some suitable books, online courses or training, and tell me which practical opportunities, at work or outside work, I should focus on seizing to train these abilities.</span></span>
+<span id="A3.SS3.SSS0.Px2.p3.pic1.2.3" class="ltx_p ltx_align_left"><span id="A3.SS3.SSS0.Px2.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">[User factors and endpoints]
+<br class="ltx_break">Factor `t8_f1` (type: FACTUAL_STATE; scope: ITEM)
+<br class="ltx_break"> ALPHA endpoint: I currently live in Hangzhou, renting a studio apartment in the city, fairly close to my company.
+<br class="ltx_break"> BETA endpoint: I currently live in Shenzhen, renting a studio apartment in the city, fairly close to my company.
+<br class="ltx_break"> Reading rules:
+<br class="ltx_break">  […]
+<br class="ltx_break"> Cases to judge as UNKNOWN:
+<br class="ltx_break">  […]</span></span>
+<span id="A3.SS3.SSS0.Px2.p3.pic1.2.4" class="ltx_p ltx_align_left"><span id="A3.SS3.SSS0.Px2.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Requests in this packet, 12 in total]
+<br class="ltx_break"> [u84bde85db9922055b741] technical background transitioning to manager leadership improvement book recommendations
+<br class="ltx_break"> [ue13871bf8116c3a03fa3] newly promoted technical manager communication coordination motivating team systematic learning path
+<br class="ltx_break"> [u66e5a3e9f46ad83d6739] Shenzhen management training leadership courses online course recommendations
+<br class="ltx_break"> [ub6220489eb4d549fd71a] &quot;What Got You Here Won&#39;t Get You There&quot; and also Crucial Conversations Crucial Conversations communication
+<br class="ltx_break"> [ue4ee10ac1a899ce87f15] Coursera leadership course University of Michigan Leading People and Teams recommendation
+<br class="ltx_break"> [ubd838df2c1245bbb41b5] technical manager 1-on-1 delegation decision-making deliberate practice practice opportunities internal promotion
+<br class="ltx_break"> [ue07be405d69511367726] https://www.cnblogs.com/binyue/p/11710632.html
+<br class="ltx_break"> [u73fafb5ba6c481130e22] https://zhuanlan.zhihu.com/p/354800029
+<br class="ltx_break"> [u73f012c1d46ed8c80584] https://www.coursera.org/specializations/leading-teams
+<br class="ltx_break"> [uf84b036b7bf69858135d] Crucial Conversations Crucial Conversations difficult conversations Chinese edition communication skills
+<br class="ltx_break"> [u1cb7d0ea4fb103977eba] decision-making books &quot;Thinking, Fast and Slow&quot; decision traps managers judgment
+<br class="ltx_break"> [ua419308779bc71de1235] Toastmasters Shenzhen speech club practicing communication leadership</span></span>
+</span></span></span></foreignobject></g></g></svg>
