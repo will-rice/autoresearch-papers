@@ -1,0 +1,55 @@
+<svg id="A2.SS3.p3.pic1" class="ltx_picture" height="742.78" overflow="visible" version="1.1" viewbox="0 0 650 742.78" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,742.78) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#333333;" fill="#333333" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 736.88 C 0 740.14 2.64 742.78 5.91 742.78 L 644.09 742.78 C 647.36 742.78 650 740.14 650 736.88 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 718.67 L 648.03 718.67 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 727.27)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.SS3.p3.pic1.1.1" class="ltx_p"><span id="A2.SS3.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Citation Validation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:49.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="693.09" overflow="visible" transform="matrix(1 0 0 -1 0 690.4)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.SS3.p3.pic1.2.1" class="ltx_p"><span id="A2.SS3.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to validate and improve the citations in the paper, particularly in the Related Work section, by comparing with a high-quality baseline paper.
+<br class="ltx_break"></span></span>
+<span id="A2.SS3.p3.pic1.2.2" class="ltx_p"><span id="A2.SS3.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Research idea:
+<br class="ltx_break"><code id="A2.SS3.p3.pic1.2.2.1.1" class="ltx_verbatim ltx_font_typewriter">```</code>markdown
+<br class="ltx_break"><span id="A2.SS3.p3.pic1.2.2.1.2" class="ltx_text ltx_font_bold">{RESEARCH IDEA}
+<br class="ltx_break"><code id="A2.SS3.p3.pic1.2.2.1.2.1" class="ltx_verbatim ltx_font_typewriter ltx_font_medium">```</code>
+<br class="ltx_break"></span></span></span>
+<span id="A2.SS3.p3.pic1.2.3" class="ltx_p"><span id="A2.SS3.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Note that idea_text represents a preliminary hypothesis and may not necessarily align with the experiments that were eventually performed.
+<br class="ltx_break"></span></span>
+<span id="A2.SS3.p3.pic1.2.4" class="ltx_p"><span id="A2.SS3.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please perform the following steps:
+<br class="ltx_break"></span></span>
+<span id="A2.SS3.p3.pic1.2.5" class="ltx_p"><span id="A2.SS3.p3.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. **Analyze Citation Standards from Baseline Paper:**
+<br class="ltx_break">- Read a paper from baseline_tex/ to understand the citation standards in this field
+<br class="ltx_break">- Pay attention to:
+<br class="ltx_break">- The typical number of citations per section
+<br class="ltx_break">- How citations are grouped and discussed thematically
+<br class="ltx_break">- The balance between classic/foundational papers and recent work
+<br class="ltx_break">- Citation density in the Related Work section
+<br class="ltx_break">
+<br class="ltx_break">2. **Evaluate Current Citations:**
+<br class="ltx_break">- Read the current template.tex file
+<br class="ltx_break">- Count the total number of unique citations
+<br class="ltx_break">- Analyze citation distribution across sections
+<br class="ltx_break">- Check if all citations in references.bib are actually used
+<br class="ltx_break">
+<br class="ltx_break">3. **Identify Citation Gaps:**
+<br class="ltx_break">- Compare your citation count and distribution with the baseline papers
+<br class="ltx_break">- Identify areas where additional citations would strengthen the paper
+<br class="ltx_break">- Check if any important research areas or foundational works are missing
+<br class="ltx_break">
+<br class="ltx_break">4. **Improve Citations:**
+<br class="ltx_break">- Add citations where the paper makes claims that should be supported
+<br class="ltx_break">- Ensure the Related Work section has comprehensive coverage
+<br class="ltx_break">- Make sure recent relevant work (within last 3-5 years) is adequately cited
+<br class="ltx_break">- Verify that seminal/foundational papers in the field are included
+<br class="ltx_break">
+<br class="ltx_break">5. **Citation Quality Check:**
+<br class="ltx_break">- Ensure citations are properly formatted and consistent
+<br class="ltx_break">- Check that each citation adds value and is discussed meaningfully
+<br class="ltx_break">- Avoid citation padding - each citation should serve a clear purpose
+<br class="ltx_break">
+<br class="ltx_break">Please use the Read, Edit, and MultiEdit tools to:
+<br class="ltx_break">- First analyze baseline_tex/ papers to understand citation standards
+<br class="ltx_break">- Then review and improve the citations in template.tex
+<br class="ltx_break">- Focus especially on the Related Work section but also check other sections
+<br class="ltx_break">
+<br class="ltx_break">After your analysis, make the necessary edits to improve the citation quality and coverage to match the standards of the field.
+<br class="ltx_break">
+<br class="ltx_break">Please note: For the bibliography, do not use the <code id="A2.SS3.p3.pic1.2.5.1.1" class="ltx_verbatim ltx_font_typewriter">\</code>begin{filecontents}{references.bib} environment. Instead, all citations should refer to an external file named references.bib.</span></span>
+</span></span></span></foreignobject></g></g></svg>

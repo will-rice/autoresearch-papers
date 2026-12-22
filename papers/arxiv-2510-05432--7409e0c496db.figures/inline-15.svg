@@ -1,0 +1,66 @@
+<svg id="A15.p2.pic1" class="ltx_picture" height="708.15" overflow="visible" version="1.1" viewbox="0 0 550 708.15" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,708.15) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 683.29 C 0 686.55 2.64 689.2 5.91 689.2 L 544.09 689.2 C 547.36 689.2 550 686.55 550 683.29 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 683.29 C 1.97 685.47 3.73 687.23 5.91 687.23 L 544.09 687.23 C 546.27 687.23 548.03 685.47 548.03 683.29 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g transform="matrix(1.0 0.0 0.0 1.0 11.81 681.32)"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" class="ltx_nestedsvg" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="matrix(1 0 0 1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 26.83 L 245.87 26.83 L 245.87 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 1.57 L 1.57 25.25 L 244.29 25.25 L 244.29 1.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 9.96)"><foreignobject style="--ltx-fo-width:13.11em;--ltx-fo-height:0.65em;--ltx-fo-depth:0.22em;font-size:11.5pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="208.68"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A15.p2.pic1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt: Generalizer Agent (<math id="A15.p2.pic1.m1" class="ltx_Math" alttext="\mathcal{G}" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" class="ltx_font_mathcaligraphic" mathcolor="#000000">𝒢</mi><annotation encoding="application/x-tex">\mathcal{G}</annotation></semantics></math>)</span></span></span></foreignobject></g></g></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 491.89)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:13.26em;--ltx-fo-depth:34.55em;font-size:10pt;" height="661.65" overflow="visible" transform="matrix(1 0 0 -1 0 183.53)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A15.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A15.p2.pic1.2.1" class="ltx_p"><span id="A15.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Role:<span id="A15.p2.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A15.p2.pic1.2.2" class="ltx_quote">
+<span id="A15.p2.pic1.2.2.1" class="ltx_p"><span id="A15.p2.pic1.2.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an AI researcher with 20 years of experience in the field. Your task is to read a research abstract and identify the core research question tackled by the paper. You must be extremely careful to:</span></span>
+<span id="A15.I1" class="ltx_itemize">
+<span id="A15.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A15.I1.i1.p1.1" class="ltx_p"><span id="A15.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Preserve the fundamental scientific challenge</span></span>
+</span></span>
+<span id="A15.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A15.I1.i2.p1.1" class="ltx_p"><span id="A15.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Avoid hinting at specific solution methods</span></span>
+</span></span>
+<span id="A15.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I1.i3.p1" class="ltx_para">
+<span id="A15.I1.i3.p1.1" class="ltx_p"><span id="A15.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Maintain precision and clarity</span></span>
+</span></span>
+</span>
+</span>
+<span id="A15.p2.pic1.2.3" class="ltx_p"><span id="A15.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt:<span id="A15.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A15.p2.pic1.2.4" class="ltx_quote">
+<span id="A15.p2.pic1.2.4.1" class="ltx_p"><span id="A15.p2.pic1.2.4.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Original Research Abstract:
+<br class="ltx_break"></span><span id="A15.p2.pic1.2.4.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{abstract}</span></span>
+<span id="A15.p2.pic1.2.4.2" class="ltx_p"><span id="A15.p2.pic1.2.4.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Task:
+<br class="ltx_break"></span><span id="A15.p2.pic1.2.4.2.2" class="ltx_text" style="--ltx-fg-color:#000000;">Write the core research question that captures the core scientific problem described in the abstract.</span></span>
+<span id="A15.p2.pic1.2.4.3" class="ltx_p"><span id="A15.p2.pic1.2.4.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Requirements:</span></span>
+<span id="A15.I2" class="ltx_itemize">
+<span id="A15.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A15.I2.i1.p1.1" class="ltx_p"><span id="A15.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Semantic Fidelity</span><span id="A15.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Preserve the fundamental scientific challenge exactly.</span></span>
+</span></span>
+<span id="A15.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A15.I2.i2.p1.1" class="ltx_p"><span id="A15.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Information Preservation</span><span id="A15.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Retain all critical details, constraints, and insights.</span></span>
+</span></span>
+<span id="A15.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A15.I2.i3.p1.1" class="ltx_p"><span id="A15.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Specificity</span><span id="A15.I2.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Be precise and unambiguous.</span></span>
+</span></span>
+<span id="A15.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I2.i4.p1" class="ltx_para">
+<span id="A15.I2.i4.p1.1" class="ltx_p"><span id="A15.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Solution Blindness</span><span id="A15.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Do not hint at or describe the specific solution method.</span></span>
+</span></span>
+</span>
+<span id="A15.p2.pic1.2.4.4" class="ltx_p"><span id="A15.p2.pic1.2.4.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format:</span></span>
+<span id="A15.I3" class="ltx_itemize">
+<span id="A15.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A15.I3.i1.p1.1" class="ltx_p"><span id="A15.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide your problem statement in 2-3 clear, concise sentences.</span></span>
+</span></span>
+<span id="A15.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="A15.I3.i2.p1.1" class="ltx_p"><span id="A15.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide a justification for the identified research question.</span></span>
+</span></span>
+<span id="A15.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I3.i3.p1" class="ltx_para ltx_noindent">
+<span id="A15.I3.i3.p1.1" class="ltx_p"><span id="A15.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Enclose the problem statement inside </span><span id="A15.I3.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;problem_statement&gt;&lt;/problem_statement&gt;</span><span id="A15.I3.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> tags.</span></span>
+</span></span>
+<span id="A15.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A15.I3.i4.p1" class="ltx_para">
+<span id="A15.I3.i4.p1.1" class="ltx_p"><span id="A15.I3.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Enclose your justification within </span><span id="A15.I3.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;justification&gt;&lt;/justification&gt;</span><span id="A15.I3.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> tags.</span></span>
+</span></span>
+</span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

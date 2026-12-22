@@ -1,0 +1,52 @@
+<svg id="A1.p2.pic1" class="ltx_picture" height="1191.13" overflow="visible" version="1.1" viewbox="0 0 650 1191.13" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1191.13) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8DA4B3;" fill="#8DA4B3" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1185.22 C 0 1188.49 2.64 1191.13 5.91 1191.13 L 644.09 1191.13 C 647.36 1191.13 650 1188.49 650 1185.22 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F4F6F7;" fill="#F4F6F7" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1132.97 L 648.03 1132.97 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1142.33)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:3.1em;--ltx-fo-depth:0.25em;font-size:10pt;" height="46.35" overflow="visible" transform="matrix(1 0 0 -1 0 42.9)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A1.p2.pic1.1.1" class="ltx_p"><span id="A1.p2.pic1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#FFFFFF;">&lt;LIST_OF_TOOLS&gt;<span id="A1.p2.pic1.1.1.1.1" class="ltx_text ltx_font_serif"> Example (</span>IdeationAgent<span id="A1.p2.pic1.1.1.1.2" class="ltx_text ltx_font_serif">)</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1112.44)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.63em;--ltx-fo-depth:79.4em;font-size:10pt;" height="1107.39" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A1.p2.pic1.2.1" class="ltx_quote">
+<span id="A1.p2.pic1.2.1.1" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- see_file: Read workspace files quickly. Use for code files, configs, logs, and simple text files in your workspace. Returns clean file content without line numbers. For PDFs or complex documents, use inspect_file_as_text instead.
+<br class="ltx_break"> Takes inputs: {’filename’: {’type’: ’string’, ’description’: ’Name of the file to check.’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.2" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- create_file_with_content: Create a new plain text file (e.g., .txt, .py, .md) and write content into it. This tool does not support creating binary files such as .pdf, .docx, or images.
+<br class="ltx_break"> Takes inputs: {’filename’: {’type’: ’string’, ’description’: ’Name of the file to create.’}, ’content’: {’type’: ’string’, ’description’: ’Content to write into the file.’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.3" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.3.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- modify_file: Modify a plain text file by replacing specific lines with new content. Only works with plain text files (e.g., .txt, .py, .md). Ensure correct indentation. Not applicable for binary files such as .pdf, .docx, or spreadsheets.
+<br class="ltx_break"> Takes inputs: {’filename’: {’type’: ’string’, ’description’: ’Name of the file to modify.’}, ’start_line’: {’type’: ’integer’, ’description’: ’Start line number to replace.’}, ’end_line’: {’type’: ’integer’, ’description’: ’End line number to replace.’}, ’new_content’: {’type’: ’string’, ’description’: ’New content to insert (with proper indentation).’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.4" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.4.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- list_dir: List files in the chosen directory. Use this to explore the directory structure. Note: only files under the allowed working directory are accessible.
+<br class="ltx_break"> Takes inputs: {’directory’: {’type’: ’string’, ’description’: ’The directory to check.’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.5" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.5.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- search_keyword: Search for a keyword in a plain text file or recursively in all plain text files within a folder. Returns matching lines with file names, line numbers and context lines before and after each match. Only supports plain text files (e.g., .txt, .py, .md). Not suitable for binary formats like .pdf, .docx, .xlsx.
+<br class="ltx_break"> Takes inputs: {’path’: {’type’: ’string’, ’description’: ’Path to the file or folder to search in.’}, ’keyword’: {’type’: ’string’, ’description’: ’Keyword to search for.’}, ’context_lines’: {’type’: ’integer’, ’description’: ’Number of lines to include before and after each match.’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.6" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.6.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- delete_file_or_folder: Delete a specified file or folder. This action is irreversible. If no filename is provided, the tool will delete everything in the working directory. Only files under the allowed working directory are accessible.
+<br class="ltx_break"> Takes inputs: {’filename’: {’type’: ’string’, ’description’: ’Name of the file or folder to delete.’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.7" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.7.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- OpenDeepSearchTool: Multi-provider web search system that discovers cutting-edge developments through LM-powered synthesis with intelligent reranking.
+<br class="ltx_break"> Takes inputs: {’query’: {’type’: ’string’, ’description’: ’Search query’}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.8" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- FetchArxivPapersTool: Queries arXiv API to retrieve academic papers based on search terms, downloading PDFs with metadata to the workspace.
+<br class="ltx_break"> Takes inputs: {’search_query’: {’type’: ’string’, ’description’: ’arXiv search query’}, ’max_results’: {’type’: ’integer’, ’description’: ’Maximum number of papers to retrieve’, ’nullable’: True}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.9" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.9.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- GenerateIdeaTool: Generates research ideas by prompting a LM. Takes task description and optional seed ideas for context.
+<br class="ltx_break"> Takes inputs: {’task_description’: {’type’: ’string’, ’description’: ’Description of the research task...’, ’nullable’: True}, ’seed_ideas_json’: {’type’: ’string’, ’description’: ’JSON string containing seed ideas for context (optional)’, ’nullable’: True}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.10" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.10.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- RefineIdeaTool: Iteratively improves ideas through critical evaluation of logical soundness and feasibility.
+<br class="ltx_break"> Takes inputs: {’idea_json’: {’type’: ’string’, ’description’: ’JSON string containing the research idea to refine’}, ’feedback’: {’type’: ’string’, ’description’: ’Optional feedback for refinement’, ’nullable’: True}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+<span id="A1.p2.pic1.2.1.11" class="ltx_p ltx_align_left"><span id="A1.p2.pic1.2.1.11.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- VLMDocumentAnalysisTool: Vision-language model-powered document inspector that performs deep analysis of images and PDFs.
+<br class="ltx_break"> Takes inputs: {’file_path’: {’type’: ’string’, ’description’: ’Path to document or image file’}, ’analysis_focus’: {’type’: ’string’, ’description’: ’Analysis type: pdf_reading, pdf_validation, or image_analysis’, ’nullable’: True}}
+<br class="ltx_break"> Returns an output of type: string
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

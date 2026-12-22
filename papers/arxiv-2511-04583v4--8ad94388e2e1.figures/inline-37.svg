@@ -1,0 +1,27 @@
+<svg id="A3.SS3.p3.pic1" class="ltx_picture" height="391.4" overflow="visible" version="1.1" viewbox="0 0 650 391.4" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,391.4) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 385.49 C 0 388.75 2.64 391.4 5.91 391.4 L 644.09 391.4 C 647.36 391.4 650 388.75 650 385.49 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 369.98 L 648.03 369.98 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 375.88)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A3.SS3.p3.pic1.1.1" class="ltx_p"><span id="A3.SS3.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Reviewer Comments</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:24.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="344.39" overflow="visible" transform="matrix(1 0 0 -1 0 341.7)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A3.SS3.p3.pic1.2.1" class="ltx_p"><span id="A3.SS3.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Strengths:</span></span>
+<span id="A3.SS3.p3.pic1.2.2" class="ltx_p"><span id="A3.SS3.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">The method is simple, clear, and training-free, with minimal overhead.
+Uses a principled uncertainty signal to address max-pooling weaknesses.
+Qualitative evidence is provided via score distributions.
+Weaknesses:</span></span>
+<span id="A3.SS3.p3.pic1.2.3" class="ltx_p"><span id="A3.SS3.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluation is on very small subsets (100–500 images), lacking error bars and statistical testing, which limits reliability and invites sampling variance.
+Baselines are limited to GL-MCM; no comparisons to other zero-shot OOD methods (e.g., CLIPN, ZOC, MCM).
+The method is sensitive to the <math id="A3.SS3.p3.pic1.m1" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> parameter, with no automatic selection mechanism, raising deployment risk.
+Inconsistency in claims: Table 1 claims “consistent improvements,” but SUN AUROC decreases while FPR95 improves.
+Subset selection details (randomization, seeds) are unspecified, limiting interpretability and reproducibility.
+The “first” claim of an information-theoretic framework is overstated, as related ideas exist.
+Recommendations:</span></span>
+<span id="A3.SS3.p3.pic1.2.4" class="ltx_p"><span id="A3.SS3.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Expand evaluation to full ImageNet-OOD benchmarks, use multiple random seeds, and report confidence intervals.
+Compare against more zero-shot OOD methods under a standardized protocol.
+Provide sensitivity analyses and investigate automatic <math id="A3.SS3.p3.pic1.m2" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> selection.
+Clarify subset selection and compute details; include runtime benchmarks.
+Add qualitative visualizations of entropy weights on images.
+Correct or qualify the “consistent improvements” claim and discuss the SUN AUROC trade-off.
+Consider alternative uncertainty signals and report ablations.
+If claiming theoretical grounding, provide supporting analysis.
+Overall, the idea is neat and potentially useful, but the current empirical evidence is too limited for acceptance at a high-standard venue. Strengthening evaluation and comparisons would improve the paper’s credibility and impact.</span></span>
+</span></span></span></foreignobject></g></g></svg>

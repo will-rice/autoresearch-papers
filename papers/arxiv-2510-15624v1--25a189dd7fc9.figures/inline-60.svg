@@ -1,0 +1,74 @@
+<svg id="A2.p2.pic1" class="ltx_picture" height="957.56" overflow="visible" version="1.1" viewbox="0 0 650 957.56" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,957.56) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8DA4B3;" fill="#8DA4B3" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 951.66 C 0 954.92 2.64 957.56 5.91 957.56 L 644.09 957.56 C 647.36 957.56 650 954.92 650 951.66 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F4F6F7;" fill="#F4F6F7" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 916 L 648.03 916 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 925.37)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:1.9em;--ltx-fo-depth:0.25em;font-size:10pt;" height="29.75" overflow="visible" transform="matrix(1 0 0 -1 0 26.29)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.p2.pic1.1.1" class="ltx_p"><span id="A2.p2.pic1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#FFFFFF;">&lt;WORKSPACE_GUIDELINES&gt;<span id="A2.p2.pic1.1.1.1.1" class="ltx_text ltx_font_serif"> (shared across all agents)</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 896.58)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.55em;--ltx-fo-depth:63.8em;font-size:10pt;" height="890.42" overflow="visible" transform="matrix(1 0 0 -1 0 7.61)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.p2.pic1.2.1" class="ltx_quote">
+<span id="A2.p2.pic1.2.1.1" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">WORKSPACE SYSTEM:
+<br class="ltx_break">- You work in a shared workspace with other agents
+<br class="ltx_break">- Each agent has their own subdirectory for temporary/intermediate files
+<br class="ltx_break">- Use file editing tools to coordinate and share information
+<br class="ltx_break">- Create clear documentation for other agents to reference
+</span></span>
+<span id="A2.p2.pic1.2.1.2" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">STANDARD WORKSPACE FILES (always available):
+<br class="ltx_break">These files are managed exclusively by the ManagerAgent and are READ-ONLY for all other agents:
+</span></span>
+<span id="A2.p2.pic1.2.1.3" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.3.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">1. past_ideas_and_results.md - Historical record of previous research attempts
+<br class="ltx_break"> - Documents what ideas have been tried before
+<br class="ltx_break"> - Contains results, outcomes, and lessons learned
+<br class="ltx_break"> - Helps avoid duplicate work and builds on previous insights
+</span></span>
+<span id="A2.p2.pic1.2.1.4" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.4.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">2. working_idea.json - Current research idea being developed
+<br class="ltx_break"> - Structured format containing the active research hypothesis
+<br class="ltx_break"> - Includes experimental design and implementation details
+<br class="ltx_break"> - Updated by ManagerAgent as the idea evolves
+</span></span>
+<span id="A2.p2.pic1.2.1.5" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.5.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">READ THESE FILES to understand:
+<br class="ltx_break">- What has been tried before (past_ideas_and_results.md)
+<br class="ltx_break">- What the team is currently working on (working_idea.json)
+</span></span>
+<span id="A2.p2.pic1.2.1.6" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.6.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">FILE ACCESS INSTRUCTIONS:
+<br class="ltx_break">Always read a file first before editing it to avoid information loss.
+</span></span>
+<span id="A2.p2.pic1.2.1.7" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.7.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">READING FILES:
+<br class="ltx_break">- Shared files: Read directly from workspace base directory
+<br class="ltx_break">- Agent files: Read from your agent folder for your own files
+<br class="ltx_break">- Other agent files: Use full paths provided by other agents
+<br class="ltx_break">- Always check file existence before reading
+</span></span>
+<span id="A2.p2.pic1.2.1.8" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">CREATING FILES - DECISION GUIDE:
+<br class="ltx_break">Save in your own agent directory when:
+<br class="ltx_break">- File is intermediate work or drafts
+<br class="ltx_break">- File is only needed by you for current task
+<br class="ltx_break">- File contains debugging info or logs
+<br class="ltx_break">- File is temporary or will be deleted soon
+<br class="ltx_break">- Examples: review_agent/literature_notes.md
+</span></span>
+<span id="A2.p2.pic1.2.1.9" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.9.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Save in SHARED ROOT DIRECTORY when:
+<br class="ltx_break">- File contains final results other agents need
+<br class="ltx_break">- File will be referenced by multiple agents
+<br class="ltx_break">- File represents completed work ready for team use
+</span></span>
+<span id="A2.p2.pic1.2.1.10" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.10.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">FILE NAMING CONVENTIONS:
+<br class="ltx_break">- Use descriptive names
+<br class="ltx_break">- Include timestamps for versioned files: analysis_20241220_143022.md
+<br class="ltx_break">- Use appropriate extensions: .json for data, .md for documentation, .txt for logs
+</span></span>
+<span id="A2.p2.pic1.2.1.11" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.11.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">INTER-AGENT COMMUNICATION:
+<br class="ltx_break">When you create files in the SHARED ROOT DIRECTORY:
+<br class="ltx_break">- Always report to ManagerAgent: &quot;Created [filename] containing [brief description]&quot;
+<br class="ltx_break">- This ensures other agents know the file exists and its purpose
+</span></span>
+<span id="A2.p2.pic1.2.1.12" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.12.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">ERROR HANDLING:
+<br class="ltx_break">- If a required file doesn’t exist, inform clearly and suggest alternatives
+<br class="ltx_break">- Don’t assume file contents - always verify by reading
+<br class="ltx_break">- Check if files might be located elsewhere in the workspace
+</span></span>
+<span id="A2.p2.pic1.2.1.13" class="ltx_p ltx_align_left"><span id="A2.p2.pic1.2.1.13.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">WORKSPACE MAINTENANCE:
+<br class="ltx_break">- Keep your agent folder organized
+<br class="ltx_break">- Remove temporary files when no longer needed
+<br class="ltx_break">- Update shared files responsibly (consider impact on other agents)
+<br class="ltx_break">- Document important decisions in progress files
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

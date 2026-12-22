@@ -1,0 +1,67 @@
+<svg id="A2.SS2.p3.pic1" class="ltx_picture" height="1243.22" overflow="visible" version="1.1" viewbox="0 0 650 1243.22" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1243.22) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#333333;" fill="#333333" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1237.31 C 0 1240.58 2.64 1243.22 5.91 1243.22 L 644.09 1243.22 C 647.36 1243.22 650 1240.58 650 1237.31 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1217.57 L 648.03 1217.57 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1226.94)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.SS2.p3.pic1.1.1" class="ltx_p"><span id="A2.SS2.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Coding Agent (An Example in Stage 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:85.9em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1191.99" overflow="visible" transform="matrix(1 0 0 -1 0 1188.54)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.SS2.p3.pic1.2.1" class="ltx_p"><span id="A2.SS2.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;introduction&gt;
+<br class="ltx_break">You are an experienced AI researcher.
+<br class="ltx_break">You are provided with a codebase which implements a baseline experiment.
+<br class="ltx_break">Follow the instructions below and modify the code as necessary.
+<br class="ltx_break">&lt;/introduction&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.2" class="ltx_p"><span id="A2.SS2.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;directory_structure&gt;
+<br class="ltx_break">&lt;baseline.py&gt;
+<br class="ltx_break">A python script that runs the baseline experiment.
+<br class="ltx_break">- Don’t modify this file because it works fine.
+<br class="ltx_break">Args:
+<br class="ltx_break">- <span id="A2.SS2.p3.pic1.2.2.1.1" class="ltx_text">-</span>-output-dir (str): path to the output directory where results will be saved.
+<br class="ltx_break">&lt;/baseline.py&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.3" class="ltx_p"><span id="A2.SS2.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;plot.py&gt;
+<br class="ltx_break">- A python script that generates plots for the experimental results.
+<br class="ltx_break">- Don’t modify this file because it works fine
+<br class="ltx_break">- This script loads ‘scores.npz‘ file and plots the score distributions.
+<br class="ltx_break">- All experimental results, including ablation studies, must be plotted using this script; do not write a separate plotting script.
+<br class="ltx_break">Args:
+<br class="ltx_break">- <span id="A2.SS2.p3.pic1.2.3.1.1" class="ltx_text">-</span>-input-file (str): path to the input ‘scores.npz‘ file.
+<br class="ltx_break">- <span id="A2.SS2.p3.pic1.2.3.1.2" class="ltx_text">-</span>-output-dir (str): path to the output directory where plots will be saved.
+<br class="ltx_break">&lt;/plot.py&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.4" class="ltx_p"><span id="A2.SS2.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;baseline_code_dir&gt;
+<br class="ltx_break">This directory is the original baseline code directory.
+<br class="ltx_break">- Don’t modify this directory. You should keep this directory as it is.
+<br class="ltx_break">- This directory contains the baseline code.
+<br class="ltx_break">- By comparing with this directory and your code, you can understand what change you did in the proposed method.
+<br class="ltx_break">&lt;/baseline_code_dir&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.5" class="ltx_p"><span id="A2.SS2.p3.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/directory_structure&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.6" class="ltx_p"><span id="A2.SS2.p3.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;research_idea&gt;
+<br class="ltx_break"><span id="A2.SS2.p3.pic1.2.6.1.1" class="ltx_text ltx_font_bold">{RESEARCH IDEA}
+<br class="ltx_break"></span>&lt;/research_idea&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.7" class="ltx_p"><span id="A2.SS2.p3.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;performance_improvement_idea&gt;
+<br class="ltx_break"><span id="A2.SS2.p3.pic1.2.7.1.1" class="ltx_text ltx_font_bold">{PERFORMANCE IMPROVEMENT IDEA}
+<br class="ltx_break"></span>&lt;/performance_improvement_idea&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.8" class="ltx_p"><span id="A2.SS2.p3.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;ablation_study_idea&gt;
+<br class="ltx_break"><span id="A2.SS2.p3.pic1.2.8.1.1" class="ltx_text ltx_font_bold">{ABLATION STUDY IDEA}
+<br class="ltx_break"></span>&lt;/ablation_study_idea&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.9" class="ltx_p"><span id="A2.SS2.p3.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;memory&gt;
+<br class="ltx_break"><span id="A2.SS2.p3.pic1.2.9.1.1" class="ltx_text ltx_font_bold">{MEMORY}
+<br class="ltx_break"></span>&lt;/memory&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.10" class="ltx_p"><span id="A2.SS2.p3.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;required_functionality&gt;
+<br class="ltx_break">&lt;proposed_method_implementation&gt;
+<br class="ltx_break">You implement the proposed method based on research idea exploring novel improvements or revealing new insights.
+<br class="ltx_break">- You should implement only the core part of the idea, without changing the input/output file formats.
+<br class="ltx_break">- The entry script must take the same arguments as baseline.py and produce output files.
+<br class="ltx_break">- The output file schema (npz, json) must also be the same as in baseline.py.
+<br class="ltx_break">- Keep codebase modifications to a minimum, except where changes are necessary to implement the idea.
+<br class="ltx_break">- The entry script must be named proposed_method.py.
+<br class="ltx_break">Example:
+<br class="ltx_break"><code id="A2.SS2.p3.pic1.2.10.1.1" class="ltx_verbatim ltx_font_typewriter">```</code>
+<br class="ltx_break">python proposed_method.py <span id="A2.SS2.p3.pic1.2.10.1.2" class="ltx_text">-</span>-output-dir .results
+<br class="ltx_break"><code id="A2.SS2.p3.pic1.2.10.1.3" class="ltx_verbatim ltx_font_typewriter">```</code>
+<br class="ltx_break">&lt;important_notes&gt;
+<br class="ltx_break">Write implementation plan in plan_proposed_method.md file.
+<br class="ltx_break">&lt;/important_notes&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.11" class="ltx_p"><span id="A2.SS2.p3.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/proposed_method_implementation&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.12" class="ltx_p"><span id="A2.SS2.p3.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;/required_functionality&gt;</span></span>
+<span id="A2.SS2.p3.pic1.2.13" class="ltx_p"><span id="A2.SS2.p3.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;dataset_directory&gt;
+<br class="ltx_break">The necessary datasets are stored in the following directory: /datasets/LoCoOp.
+<br class="ltx_break">No additional datasets should be downloaded.
+<br class="ltx_break">&lt;/dataset_directory&gt;</span></span>
+</span></span></span></foreignobject></g></g></svg>
