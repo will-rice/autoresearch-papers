@@ -1,0 +1,12 @@
+<svg id="A11.p2.pic1" class="ltx_picture" height="126.21" overflow="visible" version="1.1" viewbox="0 0 550 126.21" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,126.21) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 121.58 C 0 124.14 2.07 126.21 4.63 126.21 L 545.37 126.21 C 547.93 126.21 550 124.14 550 121.58 L 550 4.63 C 550 2.07 547.93 0 545.37 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 104.66 L 549.31 104.66 L 549.31 4.63 C 549.31 2.45 547.55 0.69 545.37 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 111.98)"><foreignobject style="--ltx-fo-width:32.94em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="455.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.94em;">
+<span id="A11.p2.pic1.1.1" class="ltx_p"><span id="A11.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">System Prompt Template: Concept Extraction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 15.62)"><foreignobject style="--ltx-fo-width:37.88em;--ltx-fo-height:5.55em;--ltx-fo-depth:0.19em;font-size:10pt;" height="79.49" overflow="visible" transform="matrix(1 0 0 -1 0 76.8)" width="524.15"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.88em;">
+<span id="A11.p2.pic1.2.1" class="ltx_p"><span id="A11.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">”You are a precise concept extractor. Given an episode (code + brief plan), ”
+<br class="ltx_break">”identify the high-level ideas being implemented. ”
+<br class="ltx_break">”Return ONLY a single line of comma-separated concepts (3-10 items), ”
+<br class="ltx_break">”use concise nouns or gerunds, avoid model names unless essential, ”
+<br class="ltx_break">”no explanations, no extra text.”
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

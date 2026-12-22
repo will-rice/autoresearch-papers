@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="72pt" height="72pt" viewBox="0 0 72 72">
+<defs>
+<clipPath id="clip_0">
+<path transform="matrix(1,0,0,-1,0,72)" d="M0 0H72V72H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_0)">
+<path transform="matrix(1,0,0,-1,0,72)" d="M36.315 66 29.781 57.141H1.959L8.49 66H36.318 36.315ZM69.762 14.856 63.234 6H35.508L42.03 14.856H69.762ZM72 66 27.792 6H0L44.208 66H72Z" fill="#191919"/>
+</g>
+</svg>
