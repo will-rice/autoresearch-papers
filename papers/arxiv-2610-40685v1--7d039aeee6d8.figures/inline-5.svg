@@ -1,0 +1,132 @@
+<svg id="A2.SS4.p2.pic1" class="ltx_picture" height="1695.53" overflow="visible" version="1.1" viewbox="0 0 477.38 1695.53" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1695.53) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#464646;" fill="#464646" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.94 L 0 1693.59 C 0 1694.66 0.87 1695.53 1.94 1695.53 L 475.44 1695.53 C 476.51 1695.53 477.38 1694.66 477.38 1693.59 L 477.38 1.94 C 477.38 0.87 476.51 0 475.44 0 L 1.94 0 C 0.87 0 0 0.87 0 1.94 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 1.94 L 0.55 1675.48 L 476.82 1675.48 L 476.82 1.94 C 476.82 1.17 476.2 0.55 475.44 0.55 L 1.94 0.55 C 1.17 0.55 0.55 1.17 0.55 1.94 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 1682.39)"><foreignobject style="--ltx-fo-width:30.66em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="424.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS4.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:30.66em;">
+<span id="A2.SS4.p2.pic1.1.1" class="ltx_p"><span id="A2.SS4.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Box 5: Launching and monitoring a real HR trial</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 10.03)"><foreignobject style="--ltx-fo-width:34.55em;--ltx-fo-height:119.68em;--ltx-fo-depth:0em;font-size:10pt;" height="1656" overflow="visible" transform="matrix(1 0 0 -1 0 1656)" width="478.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A2.SS4.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:34.55em;">
+<span id="A2.SS4.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p1.1" class="ltx_p"><span id="A2.SS4.p2.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">How to run a real HR trial</span></span>
+</span>
+<span id="A2.SS4.p2.pic1.p26" class="ltx_para">
+<span id="A2.SS4.p2.pic1.p26.1" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Trial submission-and-wait handled by shared script src/run_trial_daemon.py -- don’t write your own subprocess/nohup submission code.
+</span></span>
+<span id="A2.SS4.p2.pic1.p26.2" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.2.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Step 1: check whether a trial is already in flight.<span id="A2.SS4.p2.pic1.p26.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium"> Before anything else, read trial.status in this workspace if it exists:
+</span></span></span>
+<span id="A2.SS4.p2.pic1.p26.3" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p2.1" class="ltx_p">import json</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.4" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p3.1" class="ltx_p">from pathlib import Path</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.5" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.5.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.5.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.5.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.5.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:309.5pt;">
+<span id="A2.SS4.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p4.1" class="ltx_p">status = json.loads(Path(&quot;trial.status&quot;).read_text()) if Path(&quot;trial.status&quot;).exists() else None</span>
+</span></span></span></span>
+<span id="A2.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i1.p1" class="ltx_para">
+<span id="A2.I3.i1.p1.1" class="ltx_p"><span id="A2.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Missing, or state is &quot;done&quot;/&quot;failed&quot; </span><span id="A2.I3.i1.p1.1.2" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">and</span><span id="A2.I3.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> trial_id already recorded in trial_state.yaml’s trials list -- nothing in flight, nothing pending. Go to Step 2 to plan and launch new trial (after any free tool queries wanted first).
+</span></span>
+</span></span>
+<span id="A2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i2.p1" class="ltx_para">
+<span id="A2.I3.i2.p1.1" class="ltx_p"><span id="A2.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">state is &quot;done&quot; or &quot;failed&quot; but trial_id NOT yet in trial_state.yaml -- trial just finished, needs recording. Read trial.result.json (chi2, reduced_chi2, per-bin table, cpu_hours, wall_time_min) and follow &quot;What to do with the result&quot; below before considering new trial.
+</span></span>
+</span></span>
+<span id="A2.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i3.p1" class="ltx_para">
+<span id="A2.I3.i3.p1.1" class="ltx_p"><span id="A2.I3.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">state is &quot;writing_paramfiles&quot;, &quot;submitting&quot;, or &quot;running&quot; -- submission genuinely in flight (may still be retrying sbatch under Slurm QOS contention with a sibling condition -- expected, not a bug). </span><span id="A2.I3.i3.p1.1.2" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Don’t launch another.</span><span id="A2.I3.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> Note this briefly in lab_notebook.md (optionally use any free tools available while you wait), then exit -- driver won’t spawn next instance until this one’s lock clears.
+</span></span>
+</span></span>
+</span>
+<span id="A2.SS4.p2.pic1.p26.6" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.6.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Step 2: launch a new trial.<span id="A2.SS4.p2.pic1.p26.6.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium"> Decide twelve parameters as before, write reasoning to lab_notebook.md’s &quot;Next Planned Trial&quot; section (see step 1 under &quot;What to do with the result&quot; below) BEFORE launching, then:
+</span></span></span>
+<span id="A2.SS4.p2.pic1.p26.7" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p5.1" class="ltx_p">import json</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.8" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p6.1" class="ltx_p">from pathlib import Path</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.9" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p7.1" class="ltx_p">next_trial = {</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.10" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p8.1" class="ltx_p">    &quot;trial_id&quot;: next_id,  # len(trial_state.yaml’s trials) + 1</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.11" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p9.1" class="ltx_p">    &quot;params&quot;: {&quot;Omega0&quot;: ..., &quot;OmegaBaryon&quot;: ..., &quot;Sigma8&quot;: ...,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.12" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p10.1" class="ltx_p">               &quot;PrimordialIndex&quot;: ..., &quot;HubbleParam&quot;: ...,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.13" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p11.1" class="ltx_p">               &quot;WindSigma0&quot;: ..., &quot;WindSpeedFactor&quot;: ...,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.14" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p12.1" class="ltx_p">               &quot;WindFreeTravelLength&quot;: ..., &quot;WindFreeTravelDensFac&quot;: ...,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.15" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.15.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.15.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.15.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.15.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:309.5pt;">
+<span id="A2.SS4.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p13.1" class="ltx_p">               &quot;BlackHoleFeedbackFactor&quot;: ..., &quot;BlackHoleAccretionFactor&quot;: ...,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.16" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p14.1" class="ltx_p">               &quot;SeedBlackHoleMass&quot;: ...},</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.17" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.17.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.17.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.17.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A2.SS4.p2.pic1.p26.17.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:309.5pt;">
+<span id="A2.SS4.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p15.1" class="ltx_p">    &quot;seed&quot;: trial_seed,  # random.randint(1, 2**31 - 1) -- fresh every trial, never reused</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.18" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p16.1" class="ltx_p">    &quot;job_name&quot;: f&quot;calib-h6t1-llmcamb-{next_id}&quot;,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.19" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p17.1" class="ltx_p">    &quot;sigma_mode&quot;: &quot;unpaired&quot;,</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.20" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p18.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.21" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p19.1" class="ltx_p">Path(&quot;next_trial.json&quot;).write_text(json.dumps(next_trial))</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.22" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.22.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Then, from a Bash tool call:
+</span></span>
+<span id="A2.SS4.p2.pic1.p26.23" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p20.1" class="ltx_p">nohup python3 {{PROJECT_ROOT}}/src/run_trial_daemon.py \</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.24" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p21.1" class="ltx_p">    --request next_trial.json \</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.25" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p22.1" class="ltx_p">    --target ../../target/target_powerspectrum.csv \</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.26" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p23.1" class="ltx_p">    --box-config ../../box_config/hr_box_config.py:HR_BOX \</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.27" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p24.1" class="ltx_p">    &gt; trial_daemon.log 2&gt;&amp;1 &amp;</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.28" class="ltx_p" style="width:326.5pt;"><span id="A2.SS4.p2.pic1.p26.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS4.p2.pic1.p26.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS4.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A2.SS4.p2.pic1.p25.1" class="ltx_p">disown</span>
+</span></span></span></span>
+<span id="A2.SS4.p2.pic1.p26.29" class="ltx_p"><span id="A2.SS4.p2.pic1.p26.29.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Returns almost instantly -- daemon does the waiting, detached from your session. Don’t bump your own tool timeout to cover full trial duration and wait on it inline; just confirm it launched (e.g. trial.status shows &quot;writing_paramfiles&quot; or &quot;submitting&quot; a moment later) and exit. It handles submission retries itself, writes trial.lock / trial.status / trial.result.json for the next instance to read.
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

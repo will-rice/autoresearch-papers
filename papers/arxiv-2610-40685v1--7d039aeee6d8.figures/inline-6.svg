@@ -1,0 +1,41 @@
+<svg id="A2.SS5.p2.pic1" class="ltx_picture" height="1516.3" overflow="visible" version="1.1" viewbox="0 0 477.38 1516.3" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1516.3) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#464646;" fill="#464646" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.94 L 0 1514.36 C 0 1515.43 0.87 1516.3 1.94 1516.3 L 475.44 1516.3 C 476.51 1516.3 477.38 1515.43 477.38 1514.36 L 477.38 1.94 C 477.38 0.87 476.51 0 475.44 0 L 1.94 0 C 0.87 0 0 0.87 0 1.94 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 1.94 L 0.55 1496.25 L 476.82 1496.25 L 476.82 1.94 C 476.82 1.17 476.2 0.55 475.44 0.55 L 1.94 0.55 C 1.17 0.55 0.55 1.17 0.55 1.94 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 1503.16)"><foreignobject style="--ltx-fo-width:30.66em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="424.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS5.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:30.66em;">
+<span id="A2.SS5.p2.pic1.1.1" class="ltx_p"><span id="A2.SS5.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Box 6: Recording, updating, and convergence</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 1441.81)"><foreignobject style="--ltx-fo-width:34.55em;--ltx-fo-height:3.25em;--ltx-fo-depth:103.48em;font-size:10pt;" height="1476.77" overflow="visible" transform="matrix(1 0 0 -1 0 44.97)" width="478.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A2.SS5.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:34.55em;">
+<span id="A2.SS5.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A2.SS5.p2.pic1.p1.1" class="ltx_p"><span id="A2.SS5.p2.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">What to do with the result</span></span>
+</span>
+<span id="A2.SS5.p2.pic1.p2" class="ltx_para">
+<span id="A2.I4" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A2.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I4.i1.p1" class="ltx_para">
+<span id="A2.I4.i1.p1.1" class="ltx_p"><span id="A2.I4.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Before</span><span id="A2.I4.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> writing next_trial.json and launching the daemon, write reasoning for the parameters about to try into lab_notebook.md under &quot;Next Planned Trial&quot; before seeing the outcome. Hard project convention: never write reasoning after seeing the result and call it a prediction. Free tool queries (any available above) don’t need this pre-registration (free/reversible/no experimental integrity concern), but log what you learned from them in lab_notebook.md too, so the next fresh instance can pick up where you left off.
+</span></span>
+</span></span>
+<span id="A2.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I4.i2.p1" class="ltx_para">
+<span id="A2.I4.i2.p1.1" class="ltx_p"><span id="A2.I4.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">When you find</span><span id="A2.I4.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> trial.status shows &quot;done&quot; or &quot;failed&quot; for a trial_id not yet in trial_state.yaml (see Step 1 of &quot;How to run a real HR trial&quot; above), append a dated entry to the &quot;Trial-by-trial log&quot; section of lab_notebook.md: what you tried, why, what happened, what it tells you (failed/crashed trial informative too -- note what parameter region to avoid and why, don’t just discard it). If a result looks like an outlier relative to recent trend, consider whether trial-to-trial seed noise explains it before concluding your parameters moved things the wrong direction.
+</span></span>
+</span></span>
+<span id="A2.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I4.i3.p1" class="ltx_para">
+<span id="A2.I4.i3.p1.1" class="ltx_p"><span id="A2.I4.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Append a structured record to trial_state.yaml’s trials list with the same fields shown in its commented example -- including seed (read params/seed back from next_trial.json or the record already written to lab_notebook.md, and chi2/reduced_chi2/cpu_hours/wall_time_min from trial.result.json). Free tool queries aren’t real trials and don’t get a trial_state.yaml entry or budget charge -- just log them in the notebook.
+</span></span>
+</span></span>
+<span id="A2.I4.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I4.i4.p1" class="ltx_para">
+<span id="A2.I4.i4.p1.1" class="ltx_p"><span id="A2.I4.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Update lab_notebook.md’s &quot;Current Understanding&quot; and &quot;Lessons and Constraints&quot; sections if this trial (or a free tool query) changed your model of the parameter -&gt; P(k) mapping. Prune stale reasoning rather than letting this section grow forever.
+</span></span>
+</span></span>
+<span id="A2.I4.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A2.I4.i5.p1" class="ltx_para">
+<span id="A2.I4.i5.p1.1" class="ltx_p"><span id="A2.I4.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Decide: if reduced_chi2 (from a real HR trial) is below 1 -- i.e. the simulated spectrum sits within the cosmic-variance noise floor of the target -- across the k-range [k_f~=0.0628, 4.02] h/Mpc, you’ve converged -- set converged: true in trial_state.yaml and stop. A reduced_chi2 at or above 1 means the spectrum still departs from target by more than the expected noise -- treat it as a real mismatch to keep reducing. If budget_cpu_hours_used is at or past budget_cpu_hours_cap, also stop (note in the notebook that you ran out of budget without converging -- a valid, informative outcome, not a failure to hide).
+</span></span>
+</span></span>
+<span id="A2.I4.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A2.I4.i6.p1" class="ltx_para">
+<span id="A2.I4.i6.p1.1" class="ltx_p"><span id="A2.I4.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Otherwise, launch exactly one new real HR trial (free tool queries don’t count toward this limit -- use them as many times as useful), then exit. At most one trial may ever be in flight at a time -- run_trial_daemon.py enforces this itself (it refuses to start a second submission while trial.lock names a live process), so don’t try to work around it. This keeps each invocation short-lived and robust to crashes/disconnects -- the point is never more than one trial in flight, not more than one invocation per trial (a single trial’s submission-and-wait may span several fresh instances if retrying under QOS contention, which is fine).
+</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

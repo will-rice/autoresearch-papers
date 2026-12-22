@@ -1,0 +1,203 @@
+<svg id="A3.p1.pic1" class="ltx_picture" height="3334.14" overflow="visible" version="1.1" viewbox="0 0 477.38 3334.14" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,3334.14) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#464646;" fill="#464646" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.94 L 0 3332.2 C 0 3333.27 0.87 3334.14 1.94 3334.14 L 475.44 3334.14 C 476.51 3334.14 477.38 3333.27 477.38 3332.2 L 477.38 1.94 C 477.38 0.87 476.51 0 475.44 0 L 1.94 0 C 0.87 0 0 0.87 0 1.94 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 1.94 L 0.55 3314.09 L 476.82 3314.09 L 476.82 1.94 C 476.82 1.17 476.2 0.55 475.44 0.55 L 1.94 0.55 C 1.17 0.55 0.55 1.17 0.55 1.94 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 3321)"><foreignobject style="--ltx-fo-width:30.66em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="424.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:30.66em;">
+<span id="A3.p1.pic1.1.1" class="ltx_p"><span id="A3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Box 9: Heuristic guide</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 12.79)"><foreignobject style="--ltx-fo-width:34.55em;--ltx-fo-height:237.9em;--ltx-fo-depth:0.2em;font-size:10pt;" height="3294.63" overflow="visible" transform="matrix(1 0 0 -1 0 3291.86)" width="478.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:34.55em;">
+<span id="A3.p1.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p1.1" class="ltx_p"><span id="A3.p1.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Diagnostics Guide: Parameter -&gt; Power Spectrum Symptom Mapping</span></span>
+</span>
+<span id="A3.p1.pic1.p12" class="ltx_para">
+<span id="A3.p1.pic1.p12.1" class="ltx_p"><span id="A3.p1.pic1.p12.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Use this to select which parameter(s) to perturb based on observed discrepancy between simulated and target P(k). Every parameter named here is one of the 12 you can tune (see TASK.md).
+</span></span>
+</span>
+<span id="A3.p1.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p2.1" class="ltx_p"><span id="A3.p1.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If overall amplitude is too low/high (roughly scale-independent across all k)</span></span>
+</span>
+<span id="A3.p1.pic1.p13" class="ltx_para">
+<span id="A3.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I1.i1.p1" class="ltx_para">
+<span id="A3.I1.i1.p1.1" class="ltx_p"><span id="A3.I1.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Increase/decrease <span id="A3.I1.i1.p1.1.1.1" class="ltx_text ltx_font_typewriter">Sigma8</span></span><span id="A3.I1.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> -- direct, clean, monotonic amplitude lever in this setup (see PrimordialAmp note above for why PrimordialAmp itself isn’t useful here). Preferred first choice.
+</span></span>
+</span></span>
+<span id="A3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I1.i2.p1" class="ltx_para">
+<span id="A3.I1.i2.p1.1" class="ltx_p"><span id="A3.I1.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Increase/decrease <span id="A3.I1.i2.p1.1.1.1" class="ltx_text ltx_font_typewriter">Omega0</span></span><span id="A3.I1.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> -- also boosts amplitude but couples to growth rate and shifts turnover scale; use only if Sigma8 alone can’t explain the discrepancy (e.g., background expansion history also off).
+</span></span>
+</span></span>
+<span id="A3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I1.i3.p1" class="ltx_para">
+<span id="A3.I1.i3.p1.1" class="ltx_p"><span id="A3.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">These two are partially degenerate at fixed z; prefer Sigma8 for a pure amplitude fix, reserve Omega0 for cases where shape near turnover is also off.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p3.1" class="ltx_p"><span id="A3.p1.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If large-scale slope/tilt is wrong (power ratio between low-k and high-k off, but amplitude near pivot k~0.05 Mpc^-1 is fine)</span></span>
+</span>
+<span id="A3.p1.pic1.p14" class="ltx_para">
+<span id="A3.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I2.i1.p1" class="ltx_para">
+<span id="A3.I2.i1.p1.1" class="ltx_p"><span id="A3.I2.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Adjust <span id="A3.I2.i1.p1.1.1.1" class="ltx_text ltx_font_typewriter">PrimordialIndex</span></span><span id="A3.I2.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> -- increasing raises relative power at high k vs low k (blue tilt), decreasing does the opposite (red tilt). Nearly scale-independent within the linear regime, degenerate with Sigma8 only in overall normalization, not slope. Monotonic.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p4.1" class="ltx_p"><span id="A3.p1.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If small-scale power (k &gt;~ 1 h/Mpc, but still below this setup’s k_Nyquist ~ 4 h/Mpc – see Ngrid above) is suppressed relative to target, broad trough shape</span></span>
+</span>
+<span id="A3.p1.pic1.p15" class="ltx_para">
+<span id="A3.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I3.i1.p1" class="ltx_para">
+<span id="A3.I3.i1.p1.1" class="ltx_p"><span id="A3.I3.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Rule out resolution first</span><span id="A3.I3.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Ngrid/BoxSize are fixed here, so a suppression that looks purely numerical (rather than shaped like feedback) is worth flagging in your notebook, but isn’t something you can resolve by changing resolution.
+</span></span>
+</span></span>
+<span id="A3.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I3.i2.p1" class="ltx_para">
+<span id="A3.I3.i2.p1.1" class="ltx_p"><span id="A3.I3.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Try wind feedback first</span><span id="A3.I3.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: reduce WindSigma0 and/or WindSpeedFactor -- more predictable, monotonic response than AGN.
+</span></span>
+</span></span>
+<span id="A3.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I3.i3.p1" class="ltx_para">
+<span id="A3.I3.i3.p1.1" class="ltx_p"><span id="A3.I3.i3.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Then AGN, cautiously</span><span id="A3.I3.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: reduce BlackHoleFeedbackFactor/BlackHoleAccretionFactor, or raise SeedBlackHoleMass. Given the self-regulating accretion loop, run a local bracketing scan (2-3 values around current setting) before trusting the sign of the response -- don’t assume a linear gradient from a single perturbation.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p5.1" class="ltx_p"><span id="A3.p1.pic1.p5.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If small-scale power is excessive relative to target (too much power at high k)</span></span>
+</span>
+<span id="A3.p1.pic1.p16" class="ltx_para">
+<span id="A3.I4" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I4.i1.p1" class="ltx_para">
+<span id="A3.I4.i1.p1.1" class="ltx_p"><span id="A3.I4.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Check for overcooling first</span><span id="A3.I4.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: if gas is over-condensing under this setup’s default cooling settings, that’s a fixed-parameter effect you can’t directly counter -- but confirm it’s not a feedback-strength issue before concluding that.
+</span></span>
+</span></span>
+<span id="A3.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I4.i2.p1" class="ltx_para">
+<span id="A3.I4.i2.p1.1" class="ltx_p"><span id="A3.I4.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Increase wind strength</span><span id="A3.I4.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> (WindSigma0, WindSpeedFactor) as the more predictable lever.
+</span></span>
+</span></span>
+<span id="A3.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I4.i3.p1" class="ltx_para">
+<span id="A3.I4.i3.p1.1" class="ltx_p"><span id="A3.I4.i3.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">AGN strengthening</span><span id="A3.I4.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> (raise BlackHoleFeedbackFactor/BlackHoleAccretionFactor, lower SeedBlackHoleMass) plausible but same caveat applies -- verify with a bracketing scan rather than a single trial.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p6.1" class="ltx_p"><span id="A3.p1.pic1.p6.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If suppression trough is present but at the wrong k (too broad/narrow, or centered at wrong scale)</span></span>
+</span>
+<span id="A3.p1.pic1.p17" class="ltx_para">
+<span id="A3.I5" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.p1" class="ltx_para">
+<span id="A3.I5.i1.p1.1" class="ltx_p"><span id="A3.I5.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Adjust <span id="A3.I5.i1.p1.1.1.1" class="ltx_text ltx_font_typewriter">WindFreeTravelLength</span>/<span id="A3.I5.i1.p1.1.1.2" class="ltx_text ltx_font_typewriter">WindFreeTravelDensFac</span></span><span id="A3.I5.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> -- controls how far ejected gas travels before re-coupling, setting the k-range of wind-driven suppression; increasing WindFreeTravelLength pushes suppression to larger scales (lower k). More reliable scale-control knob.
+</span></span>
+</span></span>
+<span id="A3.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i2.p1" class="ltx_para">
+<span id="A3.I5.i2.p1.1" class="ltx_p"><span id="A3.I5.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">SeedBlackHoleMass</span><span id="A3.I5.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> shifts the halo-mass range where AGN feedback activates, setting the k-location of any AGN-driven trough -- treat as a secondary/exploratory knob given the self-regulation caveat, not a precise dial.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p7.1" class="ltx_p"><span id="A3.p1.pic1.p7.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If BAO wiggle amplitude/damping is off</span></span>
+</span>
+<span id="A3.p1.pic1.p18" class="ltx_para">
+<span id="A3.I6" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I6.i1.p1" class="ltx_para">
+<span id="A3.I6.i1.p1.1" class="ltx_p"><span id="A3.I6.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Adjust <span id="A3.I6.i1.p1.1.1.1" class="ltx_text ltx_font_typewriter">OmegaBaryon</span></span><span id="A3.I6.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> (with Omega0 fixed, trading off against CDM fraction) -- directly controls baryon-drag suppression and wiggle contrast; increasing OmegaBaryon deepens wiggle damping and increases suppression at k &gt;~ 0.1 h/Mpc.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p8.1" class="ltx_p"><span id="A3.p1.pic1.p8.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If turnover scale (matter-radiation equality feature) is shifted</span></span>
+</span>
+<span id="A3.p1.pic1.p19" class="ltx_para">
+<span id="A3.I7" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I7.i1.p1" class="ltx_para">
+<span id="A3.I7.i1.p1.1" class="ltx_p"><span id="A3.I7.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Adjust <span id="A3.I7.i1.p1.1.1.1" class="ltx_text ltx_font_typewriter">HubbleParam</span></span><span id="A3.I7.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> -- shifts turnover in h/Mpc units by dk/k ~ dh/h.
+</span></span>
+</span></span>
+<span id="A3.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I7.i2.p1" class="ltx_para">
+<span id="A3.I7.i2.p1.1" class="ltx_p"><span id="A3.I7.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Secondarily, Omega0 also shifts equality redshift and turnover position, but couples more strongly to overall amplitude -- prefer HubbleParam if amplitude away from turnover already matches target.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p9.1" class="ltx_p"><span id="A3.p1.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If results look numerically unconverged (noisy, discontinuous vs. what you’d expect from a smooth parameter change, or high-k power collapses/artificially truncates)</span></span>
+</span>
+<span id="A3.p1.pic1.p20" class="ltx_para">
+<span id="A3.I8" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I8.i1.p1" class="ltx_para">
+<span id="A3.I8.i1.p1.1" class="ltx_p"><span id="A3.I8.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Most likely the fixed Ngrid/BoxSize resolution limit (see Non-physical/numerical parameters above), not something you can fix by changing a tunable parameter. Note it and move on rather than chasing it with feedback parameters.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p10.1" class="ltx_p"><span id="A3.p1.pic1.p10.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">If fit looks good on average but has large scatter/noise at low k specifically</span></span>
+</span>
+<span id="A3.p1.pic1.p21" class="ltx_para">
+<span id="A3.I9" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I9.i1.p1" class="ltx_para">
+<span id="A3.I9.i1.p1.1" class="ltx_p"><span id="A3.I9.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Likely </span><span id="A3.I9.i1.p1.1.2" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">sample variance from this trial’s <span id="A3.I9.i1.p1.1.2.1" class="ltx_text ltx_font_typewriter">Seed</span></span><span id="A3.I9.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> (every trial draws its own -- see TASK.md), not a parameter mis-specification. Don’t over-correct a single trial’s low-k wiggle; check whether the trend holds up over a couple of trials before concluding your parameters moved things the wrong way.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A3.p1.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A3.p1.pic1.p11.1" class="ltx_p"><span id="A3.p1.pic1.p11.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Suggested optimization priority order (highest confidence / most reliably monotonic first)</span></span>
+</span>
+<span id="A3.p1.pic1.p22" class="ltx_para">
+<span id="A3.I10" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A3.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A3.I10.i1.p1" class="ltx_para">
+<span id="A3.I10.i1.p1.1" class="ltx_p"><span id="A3.I10.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Sigma8 (overall amplitude) -- high confidence, monotonic
+</span></span>
+</span></span>
+<span id="A3.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A3.I10.i2.p1" class="ltx_para">
+<span id="A3.I10.i2.p1.1" class="ltx_p"><span id="A3.I10.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">PrimordialIndex (large-vs-small-k tilt) -- high confidence, monotonic
+</span></span>
+</span></span>
+<span id="A3.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A3.I10.i3.p1" class="ltx_para">
+<span id="A3.I10.i3.p1.1" class="ltx_p"><span id="A3.I10.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Omega0 / OmegaBaryon (shape near turnover/BAO) -- moderate confidence, use jointly with amplitude fixed
+</span></span>
+</span></span>
+<span id="A3.I10.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A3.I10.i4.p1" class="ltx_para">
+<span id="A3.I10.i4.p1.1" class="ltx_p"><span id="A3.I10.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">HubbleParam (turnover position, fine correction) -- moderate confidence
+</span></span>
+</span></span>
+<span id="A3.I10.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A3.I10.i5.p1" class="ltx_para">
+<span id="A3.I10.i5.p1.1" class="ltx_p"><span id="A3.I10.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">WindSigma0 / WindSpeedFactor (small-scale suppression strength) -- moderate confidence, reasonably monotonic
+</span></span>
+</span></span>
+<span id="A3.I10.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A3.I10.i6.p1" class="ltx_para">
+<span id="A3.I10.i6.p1.1" class="ltx_p"><span id="A3.I10.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">WindFreeTravelLength / WindFreeTravelDensFac (small-scale suppression scale/k-location) -- moderate confidence
+</span></span>
+</span></span>
+<span id="A3.I10.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A3.I10.i7.p1" class="ltx_para">
+<span id="A3.I10.i7.p1.1" class="ltx_p"><span id="A3.I10.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">BlackHoleFeedbackFactor / BlackHoleAccretionFactor / SeedBlackHoleMass (small-scale suppression, fine-tuning) -- </span><span id="A3.I10.i7.p1.1.2" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">low confidence without a local sensitivity scan</span><span id="A3.I10.i7.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">; treat as exploratory, verify direction empirically before trusting gradient
+</span></span>
+</span></span>
+</span>
+<span id="A3.p1.pic1.p22.1" class="ltx_p"><span id="A3.p1.pic1.p22.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Note for the optimizer:<span id="A3.p1.pic1.p22.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium"> for step 7, budget extra evaluations for a small bracketing scan around the current AGN parameter values before computing a gradient-based update, rather than treating a single forward/backward perturbation as reliable. Resolution (Ngrid/BoxSize) is deliberately absent from this list -- it’s fixed in this harness, not a tuning target.
+</span></span></span>
+</span></span></span></span></foreignobject></g></g></svg>

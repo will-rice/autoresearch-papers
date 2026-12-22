@@ -1,0 +1,48 @@
+<svg id="A2.SS2.p2.pic1" class="ltx_picture" height="891.46" overflow="visible" version="1.1" viewbox="0 0 477.38 891.46" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,891.46) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#464646;" fill="#464646" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.94 L 0 889.52 C 0 890.59 0.87 891.46 1.94 891.46 L 475.44 891.46 C 476.51 891.46 477.38 890.59 477.38 889.52 L 477.38 1.94 C 477.38 0.87 476.51 0 475.44 0 L 1.94 0 C 0.87 0 0 0.87 0 1.94 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 1.94 L 0.55 871.51 L 476.82 871.51 L 476.82 1.94 C 476.82 1.17 476.2 0.55 475.44 0.55 L 1.94 0.55 C 1.17 0.55 0.55 1.17 0.55 1.94 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 878.42)"><foreignobject style="--ltx-fo-width:30.66em;--ltx-fo-height:0.62em;--ltx-fo-depth:0.18em;font-size:10pt;" height="10.97" overflow="visible" transform="matrix(1 0 0 -1 0 8.54)" width="424.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:30.66em;">
+<span id="A2.SS2.p2.pic1.1.1" class="ltx_p"><span id="A2.SS2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Box 3: Free CAMB proxy stage</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 10.03)"><foreignobject style="--ltx-fo-width:34.55em;--ltx-fo-height:61.58em;--ltx-fo-depth:0em;font-size:10pt;" height="852.02" overflow="visible" transform="matrix(1 0 0 -1 0 852.02)" width="478.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A2.SS2.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:34.55em;">
+<span id="A2.SS2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p1.1" class="ltx_p"><span id="A2.SS2.p2.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Low-fidelity CAMB stage (free – optional, use whenever useful)</span></span>
+</span>
+<span id="A2.SS2.p2.pic1.p11" class="ltx_para">
+<span id="A2.SS2.p2.pic1.p11.1" class="ltx_p"><span id="A2.SS2.p2.pic1.p11.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">src/camb_proxy.py’s nonlinear_matter_power() computes CAMB’s halofit nonlinear matter power spectrum for a given cosmology, in seconds, no Slurm job, no CPU-hour cost:
+</span></span>
+<span id="A2.SS2.p2.pic1.p11.2" class="ltx_p"><span id="A2.SS2.p2.pic1.p11.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p2.1" class="ltx_p">import sys</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.3" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p3.1" class="ltx_p">sys.path.insert(0, &quot;{{PROJECT_ROOT}}/src&quot;)</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.4" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p4.1" class="ltx_p">import camb_proxy</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.5" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:326.5pt;"></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.6" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p6.1" class="ltx_p">pk = camb_proxy.nonlinear_matter_power(</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.7" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p7.1" class="ltx_p">    k_h_per_mpc=target_k,</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.8" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS2.p2.pic1.p11.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS2.p2.pic1.p11.8.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A2.SS2.p2.pic1.p11.8.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:309.5pt;">
+<span id="A2.SS2.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p8.1" class="ltx_p">    omega0=..., omega_baryon=..., sigma8=..., hubble_param=..., primordial_index=...,</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.9" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p9.1" class="ltx_p">    z=0.0,</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.10" class="ltx_p" style="width:326.5pt;"><span id="A2.SS2.p2.pic1.p11.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:326.5pt;--ltx-fg-color:#000000;"><span id="A2.SS2.p2.pic1.p11.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:326.5pt;">
+<span id="A2.SS2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A2.SS2.p2.pic1.p10.1" class="ltx_p">)</span>
+</span></span></span></span>
+<span id="A2.SS2.p2.pic1.p11.11" class="ltx_p"><span id="A2.SS2.p2.pic1.p11.11.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Only helps with the 5 cosmological parameters<span id="A2.SS2.p2.pic1.p11.11.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium"> (Omega0, OmegaBaryon, Sigma8, PrimordialIndex, HubbleParam). CAMB/halofit has no representation of AGN feedback or galactic winds -- dark-matter-only calculation. Won’t respond to WindSigma0, WindSpeedFactor, WindFreeTravelLength, WindFreeTravelDensFac, BlackHoleFeedbackFactor, BlackHoleAccretionFactor, or SeedBlackHoleMass -- don’t waste queries tuning those. Expect CAMB to track target at low-k end of this experiment’s range (k close to box’s fundamental mode, ~0.0628 h/Mpc), increasingly diverging toward k=4.02 h/Mpc (box’s particle Nyquist, top of scored range), since true target includes baryonic suppression/feedback signatures CAMB can’t capture -- divergence itself is informative (tells you something about the baryonic physics real trials must pin down), not a sign CAMB is broken. </span>Note<span id="A2.SS2.p2.pic1.p11.11.1.2" class="ltx_text ltx_font_typewriter ltx_font_medium">: a free CAMB-only sweep on this experiment family’s earlier (smaller) box found Sigma8 alone can fake much of that suppression by sitting below true value across this k-range -- don’t treat a CAMB-only match as confirmation cosmology is exactly right; real HR trials (which include baryons) are the only real check.
+</span></span></span>
+<span id="A2.SS2.p2.pic1.p11.12" class="ltx_p"><span id="A2.SS2.p2.pic1.p11.12.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Sensible strategy: use CAMB queries (as many as wanted, free) to find a cosmology matching target well at low-to-mid k, before spending real HR trials. Then use real trials to refine that cosmology and fit the 7 baryonic parameters, which only a real simulation can constrain.
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
