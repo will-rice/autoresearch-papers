@@ -1,0 +1,80 @@
+<svg id="A4.SS10.p5.pic1" class="ltx_picture" height="689.31" overflow="visible" version="1.1" viewbox="0 0 676.77 689.31" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,689.31) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 683.4 C 0 686.66 2.64 689.31 5.91 689.31 L 670.87 689.31 C 674.13 689.31 676.77 686.66 676.77 683.4 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 668.04 L 674.8 668.04 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 673.95)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0em;font-size:10pt;" height="9.46" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS10.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS10.p5.pic1.1.1" class="ltx_p"><span id="A4.SS10.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 647.51)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:45.8em;font-size:10pt;" class="ltx_minipage" height="642.46" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS10.p5.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Summary&quot;: &quot;The paper investigates the impact of data augmentation on the
+grokking phenomenon in neural networks learning modular arithmetic
+operations. Using a transformer model, the study explores how strategic
+data augmentation techniques, such as operand reversal and negation,
+influence grokking across tasks like addition, subtraction, division, and
+permutation. The experimental results show that targeted augmentations can
+significantly accelerate grokking, with combined strategies yielding
+further improvements in most cases.&quot;,
+&quot;Strengths&quot;: [
+    &quot;Addresses a novel and relevant topic in deep learning, focusing on the
+grokking phenomenon.&quot;,
+    &quot;Provides a comprehensive analysis of different data augmentation
+strategies and their effects on grokking dynamics.&quot;,
+    &quot;Robust experimental setup with multiple runs and conditions tested to
+ensure reliability.&quot;,
+    &quot;Findings suggest practical strategies for enhancing model training
+efficiency and generalization capabilities.&quot;
+],
+&quot;Weaknesses&quot;: [
+    &quot;Lacks clarity in some sections, particularly in the methodology and
+the detailed implementation of experiments.&quot;,
+    &quot;Limited discussion on the impact of different augmentation
+probabilities; more thorough investigation needed.&quot;,
+    &quot;Results are highly specific to modular arithmetic operations, limiting
+generalizability to other domains.&quot;,
+    &quot;Insufficient exploration of how these techniques could be applied to
+different neural network architectures.&quot;,
+    &quot;Theoretical justifications for the observed effects are lacking.&quot;,
+    &quot;Potential ethical concerns regarding the use of data augmentation in
+critical applications are not addressed.&quot;
+],
+&quot;Originality&quot;: 3,
+&quot;Quality&quot;: 3,
+&quot;Clarity&quot;: 3,
+&quot;Significance&quot;: 3,
+&quot;Questions&quot;: [
+    &quot;Can the authors provide more details on the methodology and the
+specific implementation of experiments?&quot;,
+    &quot;How do different augmentation probabilities impact the results across
+various tasks?&quot;,
+    &quot;Can the authors discuss the potential applicability of their findings
+to different neural network architectures and other domains?&quot;,
+    &quot;Can the authors provide a more detailed theoretical explanation for
+the observed grokking phenomena with data augmentations?&quot;,
+    &quot;What steps were taken to ensure the reproducibility of the
+experiments?&quot;,
+    &quot;Can the authors discuss the limitations of their approach and
+potential negative societal impacts?&quot;,
+    &quot;Could the authors elaborate on the reasoning behind the observed
+improvements in grokking speed due to data augmentations?&quot;,
+    &quot;What are the potential ethical concerns of applying these data
+augmentation strategies in real-world applications?&quot;,
+    &quot;Can the authors include more ablation studies to dissect the
+individual contributions of each augmentation technique in greater
+detail?&quot;,
+    &quot;How do the results generalize to other neural network architectures or
+more complex tasks beyond modular arithmetic?&quot;
+],
+&quot;Limitations&quot;: [
+    &quot;The paper’s clarity and thoroughness in discussing methodology and
+results need improvement.&quot;,
+    &quot;The generalizability of the findings to other domains and
+architectures requires further exploration.&quot;,
+    &quot;The study acknowledges the sensitivity of results to hyperparameters
+and task specificity. However, it should also consider the broader
+applicability and potential limitations in real-world scenarios.&quot;,
+    &quot;Potential negative societal impacts are not discussed, which is
+important for a comprehensive evaluation of the work.&quot;
+],
+&quot;Ethical Concerns&quot;: false,
+&quot;Soundness&quot;: 3,
+&quot;Presentation&quot;: 3,
+&quot;Contribution&quot;: 3,
+&quot;Overall&quot;: 5,
+&quot;Confidence&quot;: 4,
+&quot;Decision&quot;: &quot;Reject&quot;
+</pre></span></span></foreignobject></g></g></svg>

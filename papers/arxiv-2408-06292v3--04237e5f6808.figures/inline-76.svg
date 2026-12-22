@@ -1,0 +1,20 @@
+<svg id="A4.SS6.p2.pic1" class="ltx_picture" height="191.33" overflow="visible" version="1.1" viewbox="0 0 676.77 191.33" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,191.33) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 185.42 C 0 188.69 2.64 191.33 5.91 191.33 L 670.87 191.33 C 674.13 191.33 676.77 188.69 676.77 185.42 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 169.91 L 674.8 169.91 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 175.82)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS6.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS6.p2.pic1.1.1" class="ltx_p"><span id="A4.SS6.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Idea</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 149.38)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:9.8em;font-size:10pt;" class="ltx_minipage" height="144.32" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS6.p2.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Name&quot;: &quot;rl_lr_adaptation&quot;,
+&quot;Title&quot;: &quot;Reinforcement Learning for Dynamic Learning Rate Adaptation in
+Transformer Training&quot;,
+&quot;Experiment&quot;: &quot;1. Implement a simpler RL method (e.g., Q-learning) that
+takes the current state (e.g., validation loss, current learning rate) and
+determines the adjustment to the learning rate. 2. Use a reward signal
+derived from validation performance to update the Q-values. 3. Modify the
+training loop to incorporate the RL agent’s adjustments to the learning
+rate at each evaluation interval. 4. Compare the training dynamics,
+convergence speed, and final performance with the baseline model using
+static or heuristic-based learning rate schedules on multiple datasets
+(shakespeare_char, enwik8, text8).&quot;,
+&quot;Interestingness&quot;: 9,
+&quot;Feasibility&quot;: 8,
+&quot;Novelty&quot;: 9,
+&quot;novel&quot;: true
+</pre></span></span></foreignobject></g></g></svg>

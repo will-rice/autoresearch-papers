@@ -1,0 +1,36 @@
+<svg id="A21.p1.pic1" class="ltx_picture" height="452.67" overflow="visible" version="1.1" viewbox="0 0 660 452.67" width="660"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,452.67) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 446.76 C 0 450.02 2.64 452.67 5.91 452.67 L 654.1 452.67 C 657.36 452.67 660 450.02 660 446.76 L 660 5.91 C 660 2.64 657.36 0 654.1 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 411.18 L 658.03 411.18 L 658.03 5.91 C 658.03 3.73 656.27 1.97 654.1 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 437.15)"><foreignobject style="--ltx-fo-width:38.76em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.45em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="536.33"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A21.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.76em;">
+<span id="A21.p1.pic1.1.1" class="ltx_p"><span id="A21.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Semantic Divergence Minimization: Reducing Hallucinations in Large Language Models through Iterative Concept Grounding (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 389.76)"><foreignobject style="--ltx-fo-width:44.57em;--ltx-fo-height:0.69em;--ltx-fo-depth:27.17em;font-size:10pt;" height="385.6" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="616.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A21.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.57em;">
+<span id="A21.p1.pic1.2.1" class="ltx_p"><span id="A21.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Problem Statement:<span id="A21.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Large language models often generate hallucinations by diverging from the core semantic content of the input, especially in complex reasoning tasks. This problem undermines the reliability and trustworthiness of LLMs in critical applications that require accurate and factual responses.
+
+<br class="ltx_break"></span></span></span>
+<span id="A21.p1.pic1.2.2" class="ltx_p"><span id="A21.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Motivation:<span id="A21.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> Current approaches like chain-of-thought prompting focus on generating intermediate steps but do not explicitly constrain semantic drift. By continuously grounding generated content to the original semantic space of the input, we can reduce hallucinations while preserving reasoning capabilities. This method leverages the LLM’s own ability to extract and compare semantic concepts, creating a self-correcting mechanism that does not require external knowledge bases or complex architectures.
+
+<br class="ltx_break"></span></span></span>
+<span id="A21.p1.pic1.2.3" class="ltx_p"><span id="A21.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Proposed Method:<span id="A21.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> We introduce Semantic Divergence Minimization (SDM) prompting. For each reasoning step, we prompt the model to:</span></span></span>
+<span id="A21.I1" class="ltx_enumerate">
+<span id="A21.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A21.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A21.I1.i1.p1.1" class="ltx_p"><span id="A21.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generate a candidate next step.</span></span>
+</span></span>
+<span id="A21.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A21.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A21.I1.i2.p1.1" class="ltx_p"><span id="A21.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Extract key semantic concepts from the original input.</span></span>
+</span></span>
+<span id="A21.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A21.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A21.I1.i3.p1.1" class="ltx_p"><span id="A21.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Measure semantic similarity between the candidate step and extracted concepts.</span></span>
+</span></span>
+<span id="A21.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A21.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A21.I1.i4.p1.1" class="ltx_p"><span id="A21.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If similarity is below a threshold, regenerate the step with explicit instructions to incorporate more relevant concepts.</span></span>
+</span></span>
+<span id="A21.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A21.I1.i5.p1" class="ltx_para">
+<span id="A21.I1.i5.p1.1" class="ltx_p"><span id="A21.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Repeat until convergence or maximum iterations.</span></span>
+</span></span>
+</span>
+<span id="A21.p1.pic1.2.4" class="ltx_p"><span id="A21.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">This creates a semantic ’gravity well’ that keeps reasoning tethered to the input’s conceptual core.</span></span>
+</span></span></span></foreignobject></g></g></svg>

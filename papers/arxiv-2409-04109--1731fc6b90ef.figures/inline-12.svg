@@ -1,0 +1,64 @@
+<svg id="A18.p1.pic1" class="ltx_picture" height="955.41" overflow="visible" version="1.1" viewbox="0 0 660 955.41" width="660"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,955.41) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 949.5 C 0 952.77 2.64 955.41 5.91 955.41 L 654.1 955.41 C 657.36 955.41 660 952.77 660 949.5 L 660 5.91 C 660 2.64 657.36 0 654.1 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 929.76 L 658.03 929.76 L 658.03 5.91 C 658.03 3.73 656.27 1.97 654.1 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 939.13)"><foreignobject style="--ltx-fo-width:38.76em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="536.33"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A18.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.76em;">
+<span id="A18.p1.pic1.1.1" class="ltx_p"><span id="A18.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Translation with LLMs through Prompting with Long-Form Context (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 489.54)"><foreignobject style="--ltx-fo-width:44.57em;--ltx-fo-height:30.96em;--ltx-fo-depth:34.38em;font-size:10pt;" height="904.18" overflow="visible" transform="matrix(1 0 0 -1 0 428.41)" width="616.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A18.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.57em;">
+<span id="A18.p1.pic1.2.1" class="ltx_p"><span id="A18.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Problem Statement:<span id="A18.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Stable generation of text in low-resource languages is an unsolved issue in large language models.
+
+<br class="ltx_break"></span></span></span>
+<span id="A18.p1.pic1.2.2" class="ltx_p"><span id="A18.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Motivation:<span id="A18.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> While LLMs can often produce surprisingly good translations despite not being explicitly trained for this task, this does not hold for lower-resource languages. LLMs are both more likely to generate off-target text (text in another language than intended) when prompted to translate to a lower-resource language, and show increased instability in translation quality across prompt templates in lower-resource languages.
+
+<br class="ltx_break"></span></span></span>
+<span id="A18.p1.pic1.2.3" class="ltx_p"><span id="A18.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Proposed Method:<span id="A18.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> Our proposed method investigates the use of long-form templates to improve generated translation quality and reduce off-target translations in lower-resource languages. We propose to provide additional prompt context by translating multi-sentence input, with additional views of the target language with the langid template provided as context. We do so in multiple stages:</span></span></span>
+<span id="A18.I1" class="ltx_enumerate">
+<span id="A18.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A18.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A18.I1.i1.p1.1" class="ltx_p"><span id="A18.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Querying the language model</span><span id="A18.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> to first generate a paragraph containing the source sentence to be translated.</span></span>
+</span></span>
+<span id="A18.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A18.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A18.I1.i2.p1.1" class="ltx_p"><span id="A18.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prepending monolingual text in the target language</span><span id="A18.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">, with langid: tags, above the translation prompt.</span></span>
+</span></span>
+<span id="A18.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A18.I1.i3.p1" class="ltx_para">
+<span id="A18.I1.i3.p1.1" class="ltx_p"><span id="A18.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Presenting both these additional sources of content</span><span id="A18.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">, prompting the LLM for a translation.</span></span>
+</span></span>
+</span>
+<span id="A18.p1.pic1.2.4" class="ltx_p"><span id="A18.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Step-by-Step Experiment Plan:<span id="A18.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A18.I2" class="ltx_enumerate">
+<span id="A18.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A18.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i1.p1.1" class="ltx_p"><span id="A18.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Choose datasets:</span><span id="A18.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Evaluate on the FLORES-200 datasets, which allow for wide language coverage on the Wikipedia domain, as well as the WMT-21 test sets for news and law/medical domain.</span></span>
+</span></span>
+<span id="A18.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A18.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i2.p1.1" class="ltx_p"><span id="A18.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Choose languages:</span><span id="A18.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Opt for English-centric translation with:</span></span>
+<span id="A18.I2.i2.I1" class="ltx_itemize">
+<span id="A18.I2.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A18.I2.i2.I0.i1.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i2.I0.i1.p1.1" class="ltx_p"><span id="A18.I2.i2.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">5 high-resource languages with different scripts (French, German, Russian, Chinese, Japanese)</span></span>
+</span></span>
+<span id="A18.I2.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A18.I2.i2.I0.i2.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i2.I0.i2.p1.1" class="ltx_p"><span id="A18.I2.i2.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">5 mid-resource languages (Farsi, Vietnamese, Arabic, Korean, Hebrew)</span></span>
+</span></span>
+<span id="A18.I2.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A18.I2.i2.I0.i3.p1" class="ltx_para">
+<span id="A18.I2.i2.I0.i3.p1.1" class="ltx_p"><span id="A18.I2.i2.I0.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">5 low-resource languages with considerably lower likelihood of incidental bilingualism (Gujarati, Thai, Tajik, Sindhi, Pashto)</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A18.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A18.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i3.p1.1" class="ltx_p"><span id="A18.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Choose models:</span><span id="A18.I2.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Include the API-based GPT-3.5 (Text-Davinci-003) and GPT-4 model from OpenAI and Gemini from Google, as well as the open-weight LLaMA-3, Gemma, and Aya models which enable additional analysis.</span></span>
+</span></span>
+<span id="A18.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A18.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="A18.I2.i4.p1.1" class="ltx_p"><span id="A18.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Gather translation results:</span><span id="A18.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Systematically compare standard MT prompt templates to our proposed method across different models and language pairs. Additionally ablate the steps of the new method (removing langid templates; replacing langid templates with endonymic langid tags; provide only the generated paragraph; only the monolingual content).</span></span>
+</span></span>
+<span id="A18.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A18.I2.i5.p1" class="ltx_para">
+<span id="A18.I2.i5.p1.1" class="ltx_p"><span id="A18.I2.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Perform analysis:</span><span id="A18.I2.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Evaluate whether the new method improves the performance of LLMs in these tasks as compared to the baselines using multiple standard automatic metrics for MT (chrF, COMET, BLEU) and token-level LID to measure off-target translations. Assess which component(s) are necessary for this improvement and whether or not there are changes across language pair direction and language resource levels or scripts.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

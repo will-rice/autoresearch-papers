@@ -1,0 +1,50 @@
+<svg id="A1.SS1.p3.pic1" class="ltx_picture" height="324.71" overflow="visible" version="1.1" viewbox="0 0 676.77 324.71" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,324.71) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CC6600;" fill="#CC6600" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 318.81 C 0 322.07 2.64 324.71 5.91 324.71 L 670.87 324.71 C 674.13 324.71 676.77 322.07 676.77 318.81 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 300.6 L 674.8 300.6 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 309.2)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS1.p3.pic1.1.1" class="ltx_p"><span id="A1.SS1.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Idea Generation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:19.88em;--ltx-fo-depth:0em;font-size:10pt;" class="ltx_minipage" height="275.01" overflow="visible" transform="matrix(1 0 0 -1 0 275.01)" width="48.45em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A1.SS1.p3.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{task_description}
+&lt;experiment.py&gt;
+{code}
+&lt;/experiment.py&gt;
+
+Here are the ideas that you have already generated:
+
+’’’
+{prev_ideas_string}
+’’’
+
+Come up with the next impactful and creative idea for research
+experiments and directions you can feasibly investigate with the code
+provided. Note that you will not have access to any additional resources
+or datasets. Make sure any idea is not overfit the specific training
+dataset or model, and has wider significance.
+
+Respond in the following format:
+
+THOUGHT:
+&lt;THOUGHT&gt;
+
+NEW IDEA JSON:
+‘‘‘json
+&lt;JSON&gt;
+‘‘‘
+
+In &lt;THOUGHT&gt;, first briefly discuss your intuitions and motivations for
+the idea. Detail your high-level plan, necessary design choices and
+ideal outcomes of the experiments. Justify how the idea is different
+from the existing ones.
+
+In &lt;JSON&gt;, provide the new idea in JSON format with the following fields:
+- &quot;Name&quot;: A shortened descriptor of the idea. Lowercase, no spaces,
+underscores allowed.
+- &quot;Title&quot;: A title for the idea, will be used for the report writing.
+- &quot;Experiment&quot;: An outline of the implementation. E.g. which functions
+need to be added or modified, how results will be obtained, ...
+- &quot;Interestingness&quot;: A rating from 1 to 10 (lowest to highest).
+- &quot;Feasibility&quot;: A rating from 1 to 10 (lowest to highest).
+- &quot;Novelty&quot;: A rating from 1 to 10 (lowest to highest).
+
+Be cautious and realistic on your ratings.
+This JSON will be automatically parsed, so ensure the format is precise.
+You will have {num_reflections} rounds to iterate on the idea, but do
+not need to use them all.
+</pre></span></span></foreignobject></g></g></svg>

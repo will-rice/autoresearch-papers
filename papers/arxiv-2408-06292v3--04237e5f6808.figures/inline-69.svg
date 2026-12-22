@@ -1,0 +1,81 @@
+<svg id="A4.SS2.p5.pic1" class="ltx_picture" height="722.52" overflow="visible" version="1.1" viewbox="0 0 676.77 722.52" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,722.52) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 716.61 C 0 719.87 2.64 722.52 5.91 722.52 L 670.87 722.52 C 674.13 722.52 676.77 719.87 676.77 716.61 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 701.25 L 674.8 701.25 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 707.16)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0em;font-size:10pt;" height="9.46" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS2.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS2.p5.pic1.1.1" class="ltx_p"><span id="A4.SS2.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 680.72)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:48.2em;font-size:10pt;" class="ltx_minipage" height="675.67" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS2.p5.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Summary&quot;: &quot;The paper introduces a multi-scale grid-based noise adaptation
+mechanism for diffusion models to improve their performance on low-
+dimensional datasets. It employs a combination of coarse (5x5) and fine
+(20x20) grids to dynamically adjust noise levels during the diffusion
+process, with L1 regularization encouraging sparsity in fine-grained
+adjustments. The approach is evaluated on four 2D datasets: circle, dino,
+line, and moons, showing improvements in sample quality and distribution
+matching.&quot;,
+&quot;Strengths&quot;: [
+    &quot;The paper addresses a relevant problem in the application of diffusion
+models to low-dimensional data.&quot;,
+    &quot;The proposed multi-scale grid-based noise adaptation mechanism is
+novel and shows potential.&quot;,
+    &quot;The experimental results demonstrate improvements in sample quality
+and distribution matching on several 2D datasets.&quot;
+],
+&quot;Weaknesses&quot;: [
+    &quot;The paper lacks clarity in some sections, especially regarding the
+detailed implementation of the proposed method.&quot;,
+    &quot;The experiments, while showing improvements, lack comprehensive
+analyses and more ablation studies.&quot;,
+    &quot;The potential societal impact and limitations of the proposed method
+are not adequately discussed.&quot;,
+    &quot;The paper does not compare the proposed method with a wide range of
+existing methods, limiting the context of its contributions.&quot;,
+    &quot;There are some formatting issues, such as missing figure captions
+(e.g., Figure 2).&quot;,
+    &quot;The choice of datasets, while diverse, needs better justification in
+terms of their relevance and representativeness for broader applications.&quot;,
+    &quot;The computational overhead and training time increases are significant
+and need more discussion regarding their practical implications.&quot;
+],
+&quot;Originality&quot;: 3,
+&quot;Quality&quot;: 2,
+&quot;Clarity&quot;: 2,
+&quot;Significance&quot;: 3,
+&quot;Questions&quot;: [
+    &quot;Can the authors provide more detailed explanations of the multi-scale
+grid-based noise adaptation mechanism?&quot;,
+    &quot;How does the performance of the proposed method compare to other
+state-of-the-art methods for low-dimensional data generation?&quot;,
+    &quot;Can the authors discuss the potential societal impact and limitations
+of their work in more detail?&quot;,
+    &quot;Can the authors provide more detailed ablation studies to isolate the
+impact of coarse and fine grids, as well as L1 regularization?&quot;,
+    &quot;How does the proposed method perform on higher-dimensional datasets,
+and what are the challenges anticipated in such scenarios?&quot;,
+    &quot;Can the authors elaborate on the choice of the specific grid sizes
+(5x5 and 20x20)? Have alternative configurations been tested?&quot;,
+    &quot;Can the authors provide more visualizations for the generated samples,
+particularly for the dino and moons datasets?&quot;,
+    &quot;Can you provide a detailed explanation of the L1 regularization term
+and its impact on the results?&quot;
+],
+&quot;Limitations&quot;: [
+    &quot;The paper does not discuss the potential societal impact and
+limitations of the proposed method in sufficient detail. It would be
+beneficial to address these aspects to provide a more comprehensive
+understanding of the work’s implications.&quot;,
+    &quot;The paper does not address the potential computational overhead and
+increased training time associated with the proposed method.&quot;,
+    &quot;There is limited discussion on the generalizability of the approach to
+higher-dimensional datasets or other types of data.&quot;,
+    &quot;The paper does not thoroughly address potential limitations of the
+proposed method, such as increased computational complexity and dataset-
+specific tuning requirements.&quot;,
+    &quot;The method’s effectiveness on higher-dimensional datasets remains
+unexplored.&quot;,
+    &quot;Increased computational costs for training and inference.&quot;
+],
+&quot;Ethical Concerns&quot;: false,
+&quot;Soundness&quot;: 2,
+&quot;Presentation&quot;: 2,
+&quot;Contribution&quot;: 2,
+&quot;Overall&quot;: 4,
+&quot;Confidence&quot;: 4,
+&quot;Decision&quot;: &quot;Reject&quot;
+</pre></span></span></foreignobject></g></g></svg>

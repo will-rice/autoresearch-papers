@@ -1,0 +1,67 @@
+<svg id="A4.SS9.p5.pic1" class="ltx_picture" height="556.47" overflow="visible" version="1.1" viewbox="0 0 676.77 556.47" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,556.47) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 550.57 C 0 553.83 2.64 556.47 5.91 556.47 L 670.87 556.47 C 674.13 556.47 676.77 553.83 676.77 550.57 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 535.21 L 674.8 535.21 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 541.11)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0em;font-size:10pt;" height="9.46" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS9.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS9.p5.pic1.1.1" class="ltx_p"><span id="A4.SS9.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 514.68)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:36.2em;font-size:10pt;" class="ltx_minipage" height="509.62" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS9.p5.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Summary&quot;: &quot;This paper investigates the phenomenon of grokking in neural
+networks through the lens of Minimal Description Length (MDL), offering an
+information-theoretic perspective on sudden generalization. The authors
+propose a method to estimate and track MDL during training using weight
+pruning techniques. Experiments on modular arithmetic and permutation tasks
+reveal a strong connection between MDL transitions and grokking points,
+with varying dynamics across different tasks.&quot;,
+&quot;Strengths&quot;: [
+    &quot;The paper addresses a significant and poorly understood phenomenon in
+neural networks, grokking.&quot;,
+    &quot;The use of Minimal Description Length (MDL) to analyze grokking is
+novel and provides valuable insights.&quot;,
+    &quot;The experimental results on modular arithmetic tasks are strong,
+showing clear connections between MDL reduction and generalization.&quot;,
+    &quot;The paper introduces new visualization techniques for understanding
+the relationship between MDL and grokking.&quot;
+],
+&quot;Weaknesses&quot;: [
+    &quot;The description of the weight pruning technique and how MDL is
+estimated lacks clarity and detail.&quot;,
+    &quot;The poor performance on permutation tasks raises questions about the
+generalizability of the findings.&quot;,
+    &quot;The theoretical grounding of the connection between MDL and grokking
+could be strengthened.&quot;,
+    &quot;The experimental setup is not comprehensive enough, with limited
+datasets and tasks.&quot;,
+    &quot;The significance of the results for practical applications in neural
+network training and model design is not well-articulated.&quot;
+],
+&quot;Originality&quot;: 3,
+&quot;Quality&quot;: 2,
+&quot;Clarity&quot;: 2,
+&quot;Significance&quot;: 3,
+&quot;Questions&quot;: [
+    &quot;Can the authors provide a more detailed description of the weight
+pruning technique and how MDL is estimated?&quot;,
+    &quot;What are the potential reasons for the poor performance on permutation
+tasks, and how might the approach be improved?&quot;,
+    &quot;Can the authors provide more theoretical grounding for the connection
+between MDL and grokking?&quot;,
+    &quot;How is the weight pruning technique implemented for MDL estimation,
+and why was the specific threshold chosen?&quot;,
+    &quot;Can the authors extend their experiments to more complex and diverse
+tasks to test the generalizability of their findings?&quot;,
+    &quot;What are the practical implications of these findings for neural
+network training and model design?&quot;
+],
+&quot;Limitations&quot;: [
+    &quot;The paper needs to address the clarity of the description of methods,
+particularly weight pruning and MDL estimation.&quot;,
+    &quot;The generalizability of the findings beyond modular arithmetic tasks
+is questionable based on the results for permutation tasks.&quot;,
+    &quot;The potential negative societal impacts of this work are not
+discussed, although the focus on theoretical and empirical analysis may
+have minimal direct societal consequences.&quot;
+],
+&quot;Ethical Concerns&quot;: false,
+&quot;Soundness&quot;: 2,
+&quot;Presentation&quot;: 2,
+&quot;Contribution&quot;: 2,
+&quot;Overall&quot;: 3,
+&quot;Confidence&quot;: 4,
+&quot;Decision&quot;: &quot;Reject&quot;
+</pre></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,71 @@
+<svg id="A16.p1.pic1" class="ltx_picture" height="1045.96" overflow="visible" version="1.1" viewbox="0 0 660 1045.96" width="660"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1045.96) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1040.06 C 0 1043.32 2.64 1045.96 5.91 1045.96 L 654.1 1045.96 C 657.36 1045.96 660 1043.32 660 1040.06 L 660 5.91 C 660 2.64 657.36 0 654.1 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1020.32 L 658.03 1020.32 L 658.03 5.91 C 658.03 3.73 656.27 1.97 654.1 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1029.68)"><foreignobject style="--ltx-fo-width:38.76em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="536.33"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A16.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.76em;">
+<span id="A16.p1.pic1.1.1" class="ltx_p"><span id="A16.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Modular Calibration for Long-form Answers (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 405.75)"><foreignobject style="--ltx-fo-width:44.57em;--ltx-fo-height:43.56em;--ltx-fo-depth:28.33em;font-size:10pt;" height="994.74" overflow="visible" transform="matrix(1 0 0 -1 0 602.76)" width="616.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A16.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.57em;">
+<span id="A16.p1.pic1.2.1" class="ltx_p"><span id="A16.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Problem Statement:<span id="A16.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Calibrating the confidence of Large Language Models (LLMs) when generating long-form answers, such as essays and code, remains an open challenge in the field of natural language processing.
+
+<br class="ltx_break"></span></span></span>
+<span id="A16.p1.pic1.2.2" class="ltx_p"><span id="A16.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Motivation:<span id="A16.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> While numerous methods have been developed to calibrate the performance of LLMs on multiple-choice questions or open-domain questions with short answers, extending these approaches to tasks requiring lengthy responses presents significant difficulties. For instance, in code generation tasks (e.g., the HumanEval dataset), traditional confidence extraction methods like perplexity may prove inadequate due to the substantial variation in answer length across questions. Verbalized confidence can be affected by instruction tuning artifacts or unclear scope, while the reliability of metrics such as Expected Calibration Error (ECE) and Macro-averaged Calibration Error (MacroCE) may be compromised by differences in task settings. Our aim is to propose a novel pipeline for confidence extraction and calibration of LLMs for long-form answers, drawing inspiration from methods used for short or fixed-set answers. This approach will enable us to monitor the model’s long-form answer generation process and apply targeted external augmentation when necessary, thereby enhancing both performance and efficiency.
+
+<br class="ltx_break"></span></span></span>
+<span id="A16.p1.pic1.2.3" class="ltx_p"><span id="A16.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Proposed Method:<span id="A16.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> We introduce Modular Calibration, a process comprising four core steps:</span></span></span>
+<span id="A16.I1" class="ltx_enumerate">
+<span id="A16.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A16.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A16.I1.i1.p1.1" class="ltx_p"><span id="A16.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Extend:</span><span id="A16.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Prompt the model to elaborate on the original question in relation to the answer, identifying which components of the question are addressed in the long-form response.</span></span>
+</span></span>
+<span id="A16.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A16.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A16.I1.i2.p1.1" class="ltx_p"><span id="A16.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Decompose:</span><span id="A16.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Instruct the LLM to break down the extended question and long-form answer into multiple modules.</span></span>
+</span></span>
+<span id="A16.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A16.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A16.I1.i3.p1.1" class="ltx_p"><span id="A16.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Extract Confidence:</span><span id="A16.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Utilize verbalized confidence or perplexity to determine the confidence level for each module.</span></span>
+</span></span>
+<span id="A16.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A16.I1.i4.p1" class="ltx_para">
+<span id="A16.I1.i4.p1.1" class="ltx_p"><span id="A16.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Merge:</span><span id="A16.I1.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Based on the relationships between the modular questions/answers and the overall questions/answers, prompt the model to combine the modular confidence scores into an overall score representing the confidence in the long-form answer.</span></span>
+</span></span>
+</span>
+<span id="A16.p1.pic1.2.4" class="ltx_p"><span id="A16.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each of these steps is executed by prompting the same LLM in different ways to elicit the desired response.
+
+<br class="ltx_break"></span></span>
+<span id="A16.p1.pic1.2.5" class="ltx_p"><span id="A16.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Step-by-Step Experiment Plan:<span id="A16.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A16.I2" class="ltx_enumerate">
+<span id="A16.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A16.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i1.p1.1" class="ltx_p"><span id="A16.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Gather Datasets:</span><span id="A16.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Select datasets featuring long answers with correctness annotations. Potential candidates include GSM8K, Code Gen, and Essay Writing.</span></span>
+</span></span>
+<span id="A16.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A16.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i2.p1.1" class="ltx_p"><span id="A16.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Construct Prompts:</span></span>
+<span id="A16.I2.i2.I1" class="ltx_itemize">
+<span id="A16.I2.i2.I1.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<span id="A16.I2.i2.I1.ix1.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i2.I1.ix1.p1.1" class="ltx_p"><span id="A16.I2.i2.I1.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Establish a baseline using direct prompting, where a query is presented without special techniques.</span></span>
+</span></span>
+<span id="A16.I2.i2.I1.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<span id="A16.I2.i2.I1.ix2.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i2.I1.ix2.p1.1" class="ltx_p"><span id="A16.I2.i2.I1.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze outputs to refine prompts for the Extend and Decompose steps.</span></span>
+</span></span>
+<span id="A16.I2.i2.I1.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(c)</span> 
+<span id="A16.I2.i2.I1.ix3.p1" class="ltx_para">
+<span id="A16.I2.i2.I1.ix3.p1.1" class="ltx_p"><span id="A16.I2.i2.I1.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For the Confidence step, employ vanilla perplexity or verbalized confidence extraction. If performance is unsatisfactory, explore advanced methods built upon these techniques, such as those presented in recent research (e.g., FaR paper).</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A16.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A16.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i3.p1.1" class="ltx_p"><span id="A16.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Select Models:</span><span id="A16.I2.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Evaluate GPT-3.5 (Text-Davinci-003) and GPT-4 from the OpenAI API, as well as the open-source LLaMA-3-70B-chat.</span></span>
+</span></span>
+<span id="A16.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A16.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="A16.I2.i4.p1.1" class="ltx_p"><span id="A16.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Get Results:</span><span id="A16.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Obtain confidence predictions from the models on the selected datasets using both baseline methods and the proposed Modular Calibration approach.</span></span>
+</span></span>
+<span id="A16.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A16.I2.i5.p1" class="ltx_para">
+<span id="A16.I2.i5.p1.1" class="ltx_p"><span id="A16.I2.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Analyze Results:</span><span id="A16.I2.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Compare the calibration performance of LLMs using the new method against the baselines (e.g., the perplexity of the entire long-form answer). Conduct qualitative and quantitative analyses on each component of the Modular Calibration process.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

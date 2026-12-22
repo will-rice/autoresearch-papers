@@ -1,0 +1,85 @@
+<svg id="A4.SS4.p5.pic1" class="ltx_picture" height="722.52" overflow="visible" version="1.1" viewbox="0 0 676.77 722.52" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,722.52) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 716.61 C 0 719.87 2.64 722.52 5.91 722.52 L 670.87 722.52 C 674.13 722.52 676.77 719.87 676.77 716.61 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 701.25 L 674.8 701.25 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 707.16)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0em;font-size:10pt;" height="9.46" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS4.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS4.p5.pic1.1.1" class="ltx_p"><span id="A4.SS4.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 680.72)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:48.2em;font-size:10pt;" class="ltx_minipage" height="675.67" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS4.p5.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Summary&quot;: &quot;The paper ’DualDiff: Enhancing Mode Capture in Low-Dimensional
+Diffusion Models via Dual-Expert Denoising’ introduces a dual-expert
+denoising architecture aimed at enhancing diffusion models’ performance on
+low-dimensional datasets. The method uses a gating mechanism to combine two
+specialized expert networks dynamically, which helps in capturing multiple
+modes in low-dimensional data distributions. The paper demonstrates
+substantial improvements in terms of mode capture and sample diversity,
+validated through various experiments on 2D datasets like ’circle’, ’dino’,
+’line’, and ’moons’.&quot;,
+&quot;Strengths&quot;: [
+    &quot;The paper addresses a relevant and challenging problem in the field of
+generative modeling.&quot;,
+    &quot;The dual-expert architecture and dynamic gating mechanism are novel
+and well-formulated.&quot;,
+    &quot;Extensive experiments provide strong evidence of the approach’s
+effectiveness.&quot;,
+    &quot;The introduction of a diversity loss term to encourage multiple mode
+capture is a valuable contribution.&quot;
+],
+&quot;Weaknesses&quot;: [
+    &quot;The novelty of combining two expert networks with a gating mechanism
+is somewhat incremental.&quot;,
+    &quot;The choice of datasets is limited to simple 2D shapes, which might not
+fully demonstrate the generalizability of the approach.&quot;,
+    &quot;The evaluation of gating mechanism behavior is not sufficiently
+detailed.&quot;,
+    &quot;The increased training and inference times are a significant drawback
+that may limit practical applicability.&quot;,
+    &quot;The diversity loss term is weighted arbitrarily without thorough
+justification for the chosen value.&quot;,
+    &quot;The paper lacks detailed ablation studies to isolate the impact of
+different components (e.g., gating mechanism, diversity loss).&quot;,
+    &quot;Potential limitations and negative societal impacts are not adequately
+addressed.&quot;
+],
+&quot;Originality&quot;: 3,
+&quot;Quality&quot;: 3,
+&quot;Clarity&quot;: 3,
+&quot;Significance&quot;: 3,
+&quot;Questions&quot;: [
+    &quot;Could you provide more detailed analysis on how the gating mechanism
+adapts during training?&quot;,
+    &quot;How would the model perform on higher-dimensional datasets or more
+complex low-dimensional datasets?&quot;,
+    &quot;Is the choice of the diversity loss weight (lambda) empirically validated?
+Could different values lead to significantly different results?&quot;,
+    &quot;Can the authors provide more details on the gating mechanism and how
+it determines the weight for each expert network?&quot;,
+    &quot;How does the performance vary with different configurations of the
+gating network?&quot;,
+    &quot;Can the authors explain the choice of hyperparameters, particularly
+the value of lambda in the diversity loss term?&quot;,
+    &quot;Can the authors provide more detailed ablation studies to quantify the
+impact of each component (e.g., gating mechanism, diversity loss)?&quot;,
+    &quot;How does the model perform with different types of aggregators for the
+expert networks?&quot;,
+    &quot;Can more qualitative examples and visualizations be provided to
+substantiate the claims of improved mode capture?&quot;,
+    &quot;Can you provide more details on the architecture of the expert
+networks and the gating mechanism?&quot;,
+    &quot;How does the diversity loss term impact the final performance, and
+what are the trade-offs?&quot;,
+    &quot;Can you include more comprehensive ablation studies to evaluate the
+impact of each component of the proposed method?&quot;,
+    &quot;What are the computational costs associated with the dual-expert
+architecture, and how do they compare to the baseline?&quot;
+],
+&quot;Limitations&quot;: [
+    &quot;The increased computational cost and the focus on low-dimensional
+datasets are the primary limitations of the proposed approach.&quot;,
+    &quot;The generalizability to higher-dimensional settings remains unclear.&quot;,
+    &quot;Potential negative societal impacts and limitations are not adequately
+addressed.&quot;
+],
+&quot;Ethical Concerns&quot;: false,
+&quot;Soundness&quot;: 3,
+&quot;Presentation&quot;: 3,
+&quot;Contribution&quot;: 3,
+&quot;Overall&quot;: 5,
+&quot;Confidence&quot;: 4,
+&quot;Decision&quot;: &quot;Reject&quot;
+</pre></span></span></foreignobject></g></g></svg>

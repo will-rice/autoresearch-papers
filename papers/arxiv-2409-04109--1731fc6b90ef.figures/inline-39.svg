@@ -1,0 +1,68 @@
+<svg id="A23.p3.pic1" class="ltx_picture" height="1026.09" overflow="visible" version="1.1" viewbox="0 0 660 1026.09" width="660"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1026.09) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1020.19 C 0 1023.45 2.64 1026.09 5.91 1026.09 L 654.1 1026.09 C 657.36 1026.09 660 1023.45 660 1020.19 L 660 5.91 C 660 2.64 657.36 0 654.1 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 984.61 L 658.03 984.61 L 658.03 5.91 C 658.03 3.73 656.27 1.97 654.1 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1010.58)"><foreignobject style="--ltx-fo-width:38.76em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.45em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="536.33"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A23.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.76em;">
+<span id="A23.p3.pic1.1.1" class="ltx_p"><span id="A23.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Temporal Dependency Unfolding: Improving Code Generation for Complex Stateful Systems (Part 3)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 963.19)"><foreignobject style="--ltx-fo-width:44.57em;--ltx-fo-height:0.69em;--ltx-fo-depth:68.61em;font-size:10pt;" height="959.03" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="616.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A23.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.57em;">
+<span id="A23.p3.pic1.2.1" class="ltx_p"><span id="A23.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">5. Test Case Examples:<span id="A23.p3.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A23.I4" class="ltx_itemize">
+<span id="A23.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A23.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.p1.1" class="ltx_p"><span id="A23.I4.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Test Case 1:</span></span>
+<span id="A23.I4.i1.I1" class="ltx_itemize">
+<span id="A23.I4.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i1.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Baseline Prompt Input (Direct Prompting): Generate Python code for a simple multi-threaded producer-consumer system with a shared buffer. The producer should generate random numbers and add them to the buffer, while the consumer should remove and process these numbers. Implement proper synchronization to avoid race conditions.</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i2.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Baseline Prompt Expected Output (Direct Prompting): [Python code for a simple producer-consumer system]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i3.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Input (Temporal Dependency Unfolding; Step 1: State Identification): For a multi-threaded producer-consumer system with a shared buffer, identify the key states and variables that change over time in this system:</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i4.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i4.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Expected Output (Temporal Dependency Unfolding; Step 1: State Identification): [List of key states and variables]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i5.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i5.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i5.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Input (Temporal Dependency Unfolding; Step 2: Temporal Graph Construction): Create a conceptual graph showing how the identified states evolve and interact over time for the producer-consumer system:</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i6.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i6.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i6.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Output (Temporal Dependency Unfolding; Step 2: Temporal Graph Construction): [Conceptual graph of state evolution and interactions]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i7.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i7.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i7.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Input (Temporal Dependency Unfolding; Step 3: Staged Code Generation): Generate code for the producer functionality in the producer-consumer system, focusing on its interaction with the buffer and synchronization mechanisms:</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i8.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i8.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i8.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i8.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Output (Temporal Dependency Unfolding; Step 3: Staged Code Generation): [Python code for producer functionality]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i9.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i9.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i9.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i9.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Input (Temporal Dependency Unfolding; Step 4: Consistency Verification): Verify the temporal consistency of the generated producer code and suggest any necessary adjustments:</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i10.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i10.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i10.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i10.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Output (Temporal Dependency Unfolding; Step 4: Consistency Verification): [Verification and adjustment suggestions]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i11.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i11.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i11.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i11.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Input (Temporal Dependency Unfolding; Step 5: Integration): Integrate the generated producer code with a consumer and main control logic to create a complete producer-consumer system, ensuring proper handling of all temporal dependencies:</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i12.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i12.p1" class="ltx_para ltx_noindent">
+<span id="A23.I4.i1.I1.i12.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i12.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proposed Prompt Output (Temporal Dependency Unfolding; Step 5: Integration): [Complete Python code for producer-consumer system]</span></span>
+</span></span>
+<span id="A23.I4.i1.I1.i13" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A23.I4.i1.I1.i13.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A23.I4.i1.I1.i13.p1" class="ltx_para">
+<span id="A23.I4.i1.I1.i13.p1.1" class="ltx_p"><span id="A23.I4.i1.I1.i13.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Explanation:</span><span id="A23.I4.i1.I1.i13.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The Temporal Dependency Unfolding method produces a more comprehensive and robust solution compared to the baseline. It explicitly handles temporal dependencies, includes proper synchronization, and provides mechanisms for graceful termination. The staged approach allows for better handling of edge cases and improved overall system design.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A23.p3.pic1.2.2" class="ltx_p"><span id="A23.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">6. Fallback Plan:<span id="A23.p3.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> If the Temporal Dependency Unfolding method does not show significant improvement over the baselines, we can pivot the project in several ways. First, we could conduct an in-depth analysis of where and why the method fails, which could provide valuable insights into the limitations of current language models in handling temporal reasoning tasks. This analysis could involve examining the intermediate outputs (state identification, temporal graphs) to understand where the reasoning breaks down. Second, we could explore combining our method with other techniques, such as retrieval-augmented generation, to see if providing relevant examples improves performance. Third, we could focus on developing a new evaluation framework specifically designed to assess temporal reasoning in code generation, which could be a valuable contribution to the field even if our primary method doesn’t outperform baselines. Lastly, we could investigate whether the method performs better on certain types of temporal dependencies or specific programming domains, which could lead to a more targeted approach for improving code generation in those areas.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

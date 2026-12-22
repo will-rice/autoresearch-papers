@@ -1,0 +1,28 @@
+<svg id="A3.p41.pic1" class="ltx_picture" height="311.13" overflow="visible" version="1.1" viewbox="0 0 676.77 311.13" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,311.13) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 305.22 C 0 308.48 2.64 311.13 5.91 311.13 L 670.87 311.13 C 674.13 311.13 676.77 308.48 676.77 305.22 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 269.26 L 674.8 269.26 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 278.24)"><foreignobject style="--ltx-fo-width:43.6em;--ltx-fo-height:1.95em;--ltx-fo-depth:0.22em;font-size:10pt;" height="30.06" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="603.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p41.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.6em;">
+<span id="A3.p41.pic1.1.1" class="ltx_p"><span id="A3.p41.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Idea 39/50 - <span id="A3.p41.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">adaptive_curriculum_grokking</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.27)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:17.43em;--ltx-fo-depth:0.18em;font-size:10pt;" class="ltx_minipage" height="243.67" overflow="visible" transform="matrix(1 0 0 -1 0 241.18)" width="48.45em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A3.p41.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Name&quot;: &quot;adaptive_curriculum_grokking&quot;,
+&quot;Title&quot;: &quot;Adaptive Curriculum Learning in Grokking: Optimizing Example
+Difficulty for Efficient Algorithmic Understanding&quot;,
+&quot;Experiment&quot;: &quot;1. Modify AbstractDataset to include a difficulty scoring
+function (e.g., input magnitude for modular arithmetic, cycle length for
+permutations). 2. Implement adaptive sampling strategy: start with easiest
+20%
+level exceeds 90%
+tracking difficulty of selected examples. 4. Run experiments comparing
+adaptive curriculum, random sampling, and static curriculum (increasing
+difficulty linearly) across all datasets. 5. Track metrics: time to
+grokking, final validation accuracy, learning trajectory smoothness, and
+example difficulty distribution over time. 6. Analyze relationship between
+difficulty progression and grokking onset. 7. Visualize learning curves and
+difficulty progression for each strategy. 8. Compare consistency and speed
+of grokking across different random seeds for each strategy. 9. Analyze
+computational efficiency by comparing total number of examples needed to
+achieve grokking for each strategy. 10. Compare attention patterns at key
+points (pre-grokking, during grokking, post-grokking) across strategies to
+understand how adaptive curriculum affects internal representations.&quot;,
+&quot;Interestingness&quot;: 9,
+&quot;Feasibility&quot;: 8,
+&quot;Novelty&quot;: 9,
+&quot;novel&quot;: true
+</pre></span></span></foreignobject></g></g></svg>

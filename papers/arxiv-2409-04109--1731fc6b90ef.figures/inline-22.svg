@@ -1,0 +1,106 @@
+<svg id="A20.p1.pic1" class="ltx_picture" height="987" overflow="visible" version="1.1" viewbox="0 0 660 987" width="660"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,987) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 981.1 C 0 984.36 2.64 987 5.91 987 L 654.1 987 C 657.36 987 660 984.36 660 981.1 L 660 5.91 C 660 2.64 657.36 0 654.1 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 961.36 L 658.03 961.36 L 658.03 5.91 C 658.03 3.73 656.27 1.97 654.1 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 970.72)"><foreignobject style="--ltx-fo-width:38.76em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="536.33"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A20.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.76em;">
+<span id="A20.p1.pic1.1.1" class="ltx_p"><span id="A20.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">LLM Directed Retrieval Querying for Improving Factuality (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 454.72)"><foreignobject style="--ltx-fo-width:44.57em;--ltx-fo-height:35.76em;--ltx-fo-depth:31.87em;font-size:10pt;" height="935.78" overflow="visible" transform="matrix(1 0 0 -1 0 494.83)" width="616.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A20.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.57em;">
+<span id="A20.p1.pic1.2.1" class="ltx_p"><span id="A20.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Problem Statement:<span id="A20.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Large language models can generate flexible, long-form language generations, but LLM-generated responses often contain hallucinated or factually inconsistent content. Particularly in high-risk settings, there is a need for methods to improve the factuality of LLMs.
+
+<br class="ltx_break"></span></span></span>
+<span id="A20.p1.pic1.2.2" class="ltx_p"><span id="A20.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Motivation:<span id="A20.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> A common framework for improving the factuality of LLM generations is retrieval augmented generation (RAG). In a RAG framework, a retriever takes a query as input and retrieves external knowledge from a high-quality knowledge base from reliable sources. The retrieved content is incorporated into the prompt for generating the response. One issue with this approach is that the quality of the generation can be bottlenecked by the quality of the retrieved content. Retrieval can be challenging for tasks where the query objective is underspecified or additional reasoning (or multi-step reasoning) on the query is required to retrieve content that supports the query.
+
+<br class="ltx_break"></span></span></span>
+<span id="A20.p1.pic1.2.3" class="ltx_p"><span id="A20.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Proposed Method:<span id="A20.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> Our method refines the query by using an LLM to decompose the problem into sub-questions and generate candidate answers to expand each sub-question. The key steps include:</span></span></span>
+<span id="A20.I1" class="ltx_enumerate">
+<span id="A20.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A20.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i1.p1.1" class="ltx_p"><span id="A20.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Decomposing the original question into sub-questions using an LLM.</span></span>
+</span></span>
+<span id="A20.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A20.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i2.p1.1" class="ltx_p"><span id="A20.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generating candidate answers for each sub-question using the LLM.</span></span>
+</span></span>
+<span id="A20.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A20.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i3.p1.1" class="ltx_p"><span id="A20.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Expanding each sub-question with generated candidate answers to create retrieval queries.</span></span>
+</span></span>
+<span id="A20.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A20.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i4.p1.1" class="ltx_p"><span id="A20.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Retrieving passages for each expanded query.</span></span>
+</span></span>
+<span id="A20.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A20.I1.i5.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i5.p1.1" class="ltx_p"><span id="A20.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Filtering retrieved passages based on retrieval model score.</span></span>
+</span></span>
+<span id="A20.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A20.I1.i6.p1" class="ltx_para ltx_noindent">
+<span id="A20.I1.i6.p1.1" class="ltx_p"><span id="A20.I1.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Aggregating filtered passages across sub-questions.</span></span>
+</span></span>
+<span id="A20.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A20.I1.i7.p1" class="ltx_para">
+<span id="A20.I1.i7.p1.1" class="ltx_p"><span id="A20.I1.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prompting the generative LLM with the aggregated passages as context to answer the original question.</span></span>
+</span></span>
+</span>
+<span id="A20.p1.pic1.2.4" class="ltx_p"><span id="A20.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Step-by-Step Experiment Plan:<span id="A20.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A20.I2" class="ltx_enumerate">
+<span id="A20.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A20.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i1.p1.1" class="ltx_p"><span id="A20.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Choose RAG datasets</span><span id="A20.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> where the retrieval task has underspecified/unique objectives or requires multi-hop reasoning, such as BIRCO and HotpotQA.</span></span>
+</span></span>
+<span id="A20.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A20.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i2.p1.1" class="ltx_p"><span id="A20.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Select a retriever,</span><span id="A20.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> such as an E5 or BGE model, and a generative LLM, such as GPT or LLaMA-3.</span></span>
+</span></span>
+<span id="A20.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A20.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i3.p1.1" class="ltx_p"><span id="A20.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Establish Baseline:</span></span>
+<span id="A20.I2.i3.I1" class="ltx_itemize">
+<span id="A20.I2.i3.I1.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<span id="A20.I2.i3.I1.ix1.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i3.I1.ix1.p1.1" class="ltx_p"><span id="A20.I2.i3.I1.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use the example question as the query to the retriever to retrieve relevant content from the retrieval passage pool.</span></span>
+</span></span>
+<span id="A20.I2.i3.I1.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<span id="A20.I2.i3.I1.ix2.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i3.I1.ix2.p1.1" class="ltx_p"><span id="A20.I2.i3.I1.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Construct a prompt that provides the retrieved context passages and the question.</span></span>
+</span></span>
+<span id="A20.I2.i3.I1.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(c)</span> 
+<span id="A20.I2.i3.I1.ix3.p1" class="ltx_para">
+<span id="A20.I2.i3.I1.ix3.p1.1" class="ltx_p"><span id="A20.I2.i3.I1.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prompt the generative LLM to answer the question using the context.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A20.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A20.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.p1.1" class="ltx_p"><span id="A20.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Implement Proposed Method:</span></span>
+<span id="A20.I2.i4.I1" class="ltx_itemize">
+<span id="A20.I2.i4.I1.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<span id="A20.I2.i4.I1.ix1.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix1.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prompt the generative LLM to decompose the question into sub-questions.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<span id="A20.I2.i4.I1.ix2.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix2.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For each sub-question, prompt the generative LLM to generate candidate answers.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(c)</span> 
+<span id="A20.I2.i4.I1.ix3.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix3.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use semantic similarity to cluster the generated candidate answers and sample for semantic diversity.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(d)</span> 
+<span id="A20.I2.i4.I1.ix4.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix4.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Construct retrieval queries by expanding each sub-question with sampled candidate answers.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(e)</span> 
+<span id="A20.I2.i4.I1.ix5.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix5.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Retrieve passages using each query and aggregate results for each sub-question.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(f)</span> 
+<span id="A20.I2.i4.I1.ix6.p1" class="ltx_para ltx_noindent">
+<span id="A20.I2.i4.I1.ix6.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Deduplicate retrieved passages and filter based on retrieval model score.</span></span>
+</span></span>
+<span id="A20.I2.i4.I1.ix7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">(g)</span> 
+<span id="A20.I2.i4.I1.ix7.p1" class="ltx_para">
+<span id="A20.I2.i4.I1.ix7.p1.1" class="ltx_p"><span id="A20.I2.i4.I1.ix7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prompt the generative LLM with filtered passages as context to answer the original question.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

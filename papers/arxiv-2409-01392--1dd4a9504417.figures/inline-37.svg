@@ -1,0 +1,123 @@
+<svg id="A8.pic37" class="ltx_picture" height="666.21" overflow="visible" version="1.1" viewbox="0 0 687.5 666.21" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,666.21) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0C69DA;" fill="#0C69DA" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 660.31 C 0 663.57 2.64 666.21 5.91 666.21 L 681.59 666.21 C 684.86 666.21 687.5 663.57 687.5 660.31 L 687.5 5.91 C 687.5 2.64 684.86 0 681.59 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FBFCFE;" fill="#FBFCFE" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 660.31 C 1.97 662.48 3.73 664.24 5.91 664.24 L 681.59 664.24 C 683.77 664.24 685.53 662.48 685.53 660.31 L 685.53 5.91 C 685.53 3.73 683.77 1.97 681.59 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:54.78em;--ltx-fo-height:46.16em;--ltx-fo-depth:0em;font-size:10pt;" height="638.66" overflow="visible" transform="matrix(1 0 0 -1 0 638.66)" width="758"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.pic37.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:54.78em;">
+<span id="A8.pic37.1.1" class="ltx_p"><span id="A8.pic37.1.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p1" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p1.1" class="ltx_p">&lt;/principle&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.2" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.3" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p3" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p3.1" class="ltx_p">- Example: scribble_image_repaint</span>
+</span></span></span></span>
+<span id="A8.pic37.1.4" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.5" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p5" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p5.1" class="ltx_p">&lt;function&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.6" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.6.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.6.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.6.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.6.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p6" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p6.1" class="ltx_p">This workflow follows a sketch-to-image paradigm, where it takes a scribble image (&quot;simple_graffiti.png&quot;) along with a text prompt (&quot;a bird, open wings&quot;) and generates a detailed, high-quality image based on both the scribble and the prompt.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.7" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p7" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p7.1" class="ltx_p">&lt;/function&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.8" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.9" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p9" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p9.1" class="ltx_p">&lt;principle&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.10" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.10.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.10.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.10.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.10.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p10" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p10.1" class="ltx_p">The workflow first loads and inverts the input scribble image. The inverted image is then used by a &quot;control_v11p_sd15_scribble_fp16&quot; ControlNet model to extract and applied to the scribble, controlling and guiding the image generation process. A pre-trained model (&quot;dreamshaper_8.safetensors&quot;) processes the positive conditioning generated by the combination of the text prompt and the ControlNet’s output, along with negative conditioning from undesired traits such as &quot;horror&quot; and &quot;lowres.&quot; The latent space image is generated using a KSampler and further decoded by the VAE to form the final image. The model synthesizes a highly detailed image while adhering closely to both the shape of the scribble and the desired features implied by the text prompt.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.11" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p11" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p11.1" class="ltx_p">&lt;/principle&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.12" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.13" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p13" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p13.1" class="ltx_p">## History</span>
+</span></span></span></span>
+<span id="A8.pic37.1.14" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.15" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.15.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.15.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.15.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.15.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p15" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p15.1" class="ltx_p">Here is a recent history of your thought, plan and action in the previous steps. The most recent record is at the bottom.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.16" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.17" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p17" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p17.1" class="ltx_p">- Step: 1</span>
+</span></span></span></span>
+<span id="A8.pic37.1.18" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.19" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p19" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p19.1" class="ltx_p">&lt;thought&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.20" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.20.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.20.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.20.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.20.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p20" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p20.1" class="ltx_p">Since the history is empty, I need to start by loading a relevant reference workflow that can be used as a base for generating the 2-second video of colorful fish in an aquarium. The &quot;text_to_video&quot; reference seems appropriate to use as it involves generating video from text prompts, which aligns with the first part of the task.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.21" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p21" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p21.1" class="ltx_p">&lt;/thought&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.22" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.23" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p23" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p23.1" class="ltx_p">&lt;plan&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.24" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p24" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p24.1" class="ltx_p">Step 1: I will load the &quot;text_to_video&quot; reference workflow to use it as the base.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.25" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.25.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.25.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.25.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.25.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p25" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p25.1" class="ltx_p">Step 2: I will adapt the workflow to modify the prompt to match the requirements (&quot;colorful fish swimming in an aquarium with bubbles rising&quot;).</span>
+</span></span></span></span>
+<span id="A8.pic37.1.26" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.26.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.26.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.26.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.26.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p26" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p26.1" class="ltx_p">Step 3: I will combine it with the &quot;video_frame_interpolation&quot; reference to enable interpolation for smoother video.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.27" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p27" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p27.1" class="ltx_p">Step 4: I will adapt the interpolation multiplier to 3x to achieve the expected frame rate increase.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.28" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p28" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p28.1" class="ltx_p">Step 5: I will finish the task by confirming the generated output meets the required specifications.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.29" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p29" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p29.1" class="ltx_p">&lt;/plan&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.30" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.31" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p31" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p31.1" class="ltx_p">&lt;action&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.32" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p32" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p32.1" class="ltx_p">load(name=&quot;text_to_video&quot;)</span>
+</span></span></span></span>
+<span id="A8.pic37.1.33" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p33" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p33.1" class="ltx_p">&lt;/action&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.34" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.35" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p35" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p35.1" class="ltx_p">- Step: 2</span>
+</span></span></span></span>
+<span id="A8.pic37.1.36" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic37.1.37" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic37.p37" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p37.1" class="ltx_p">&lt;thought&gt;</span>
+</span></span></span></span>
+<span id="A8.pic37.1.38" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.38.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.38.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic37.1.38.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic37.1.38.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic37.p38" class="ltx_para ltx_noindent">
+<span id="A8.pic37.p38.1" class="ltx_p">The current workflow generates a 3-second video of a landscape scene, but this is not aligned with the task of generating a 2-second video of colorful fish swimming in an aquarium with bubbles rising. I need to adapt the text prompt accordingly to match the requirements. Additionally, the frame rate is currently 8 frames per second, but after generating the video, we will need to interpolate it to increase the frame rate by 3x to make the motion smoother.</span>
+</span></span></span></span>
+<span id="A8.pic37.1.39" class="ltx_p" style="width:465.6pt;"><span id="A8.pic37.1.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic37.1.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,176 @@
+<svg id="A8.pic3" class="ltx_picture" height="1038.89" overflow="visible" version="1.1" viewbox="0 0 687.5 1038.89" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1038.89) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1032.99 C 0 1036.25 2.64 1038.89 5.91 1038.89 L 681.59 1038.89 C 684.86 1038.89 687.5 1036.25 687.5 1032.99 L 687.5 5.91 C 687.5 2.64 684.86 0 681.59 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1014.78 L 685.53 1014.78 L 685.53 5.91 C 685.53 3.73 683.77 1.97 681.59 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1023.38)"><foreignobject style="--ltx-fo-width:46.56em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="644.26"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.pic3.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.56em;">
+<span id="A8.pic3.1.1" class="ltx_p"><span id="A8.pic3.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">PlanAgent Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:46.56em;--ltx-fo-height:71.29em;--ltx-fo-depth:0.2em;font-size:10pt;" height="989.2" overflow="visible" transform="matrix(1 0 0 -1 0 986.44)" width="644.26"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A8.pic3.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:46.56em;">
+<span id="A8.pic3.p60" class="ltx_para">
+<span id="A8.pic3.p60.1" class="ltx_p"><span id="A8.pic3.p60.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p1" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p1.1" class="ltx_p">## Task</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.2" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.3" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.3.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.3.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p3" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p3.1" class="ltx_p">ComfyUI uses workflows to create and execute Stable Diffusion pipelines so that users can design their own workflows to generate highly customized artworks. ComfyUI workflows can be formulated into the equivalent Python code, where each statement represents the execution of a single node. You are an expert in ComfyUI, helping users to design workflows according to their requirements.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.4" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.5" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p5" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p5.1" class="ltx_p">Now you are required to create a ComfyUI workflow to finish the following task:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.6" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.7" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p7" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p7.1" class="ltx_p">{instruction}</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.8" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.9" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p9" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p9.1" class="ltx_p">The core requirements and the expected paradigm are analyzed as follows:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.10" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.11" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p11" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p11.1" class="ltx_p">{analysis}</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.12" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.13" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.13.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.13.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p13" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p13.1" class="ltx_p">Improving the quality of the generation result with additional steps, such as upscaling and interpolation, is not recommended, unless specified in the requirements.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.14" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.15" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p15" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p15.1" class="ltx_p">## Reference</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.16" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.17" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p17" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p17.1" class="ltx_p">According to the requirements, we have retrieved some relevant workflows which may be helpful:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.18" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.19" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p19" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p19.1" class="ltx_p">{reference}</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.20" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.21" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p21" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p21.1" class="ltx_p">## History</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.22" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.23" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.23.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.23.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.23.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.23.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p23" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p23.1" class="ltx_p">Here is a recent history of your thought, plan and action in the previous steps. The most recent record is at the bottom.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.24" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.25" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p25" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p25.1" class="ltx_p">{history}</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.26" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.27" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p27" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p27.1" class="ltx_p">## Workspace</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.28" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.29" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p29" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p29.1" class="ltx_p">The code and annotation of the current workflow you are working on are presented as follows:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.30" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.31" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p31" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p31.1" class="ltx_p">{workspace}</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.32" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.33" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p33" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p33.1" class="ltx_p">## Action</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.34" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.35" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.35.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.35.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.35.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.35.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p35" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p35.1" class="ltx_p">Based on the history and workspace, you should first think about what functions have been implemented and what modules remain to be added. Your thought should be enclosed with &quot;&lt;thought&gt;&quot; tag. For example: &lt;thought&gt;The basic pipeline has been implemented, but a module is needed to improve the quality.&lt;/thought&gt;.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.36" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.37" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.37.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.37.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.37.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.37.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p37" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p37.1" class="ltx_p">After that, you should update your step-by-step plan to further modify your workflow. There are {limitation} steps remaining, so your plan should contain at most {limitation} steps. Make sure that each step is feasible to be converted into a single action. Your plan should be enclosed with &quot;&lt;plan&gt;&quot; tag. For example: &lt;plan&gt;Step 1: I will refer to &quot;reference_name&quot; to add a module. Step 2: I will finish the task since the expected effects are realized.&lt;/plan&gt;.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.38" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.39" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.39.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.39.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.39.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.39.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p39" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p39.1" class="ltx_p">Finally, you should choose one of the following actions and specify the arguments (if required), so that the updated workflow can realize the first step in your plan. You should provide your action with the format of function calls in Python. Your action should be enclosed with &quot;&lt;action&gt;&quot; tag. For example: &lt;action&gt;combine(name=&quot;reference_name&quot;)&lt;/action&gt;, &lt;action&gt;adapt(prompt=&quot;Change the factor to 0.5 and rewrite the prompt.&quot;)&lt;/action&gt;, and &lt;action&gt;finish()&lt;/action&gt;.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.40" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.41" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.41.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.41.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.41.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.41.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p41" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p41.1" class="ltx_p">- `load`: Load a reference workflow into the workspace to replace the current workflow, so that you can start over. Arguments:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.42" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p42" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p42.1" class="ltx_p">  - `name`: The name of the reference workflow you want to load.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.43" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.43.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.43.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.43.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.43.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p43" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p43.1" class="ltx_p">- `combine`: Combine the current workflow with a reference workflow, so that necessary modules can be added. Arguments:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.44" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p44" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p44.1" class="ltx_p">  - `name`: The name of the reference workflow you want to combine.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.45" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.45.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.45.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.45.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.45.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p45" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p45.1" class="ltx_p">- `adapt`: Adapt some parameters in the current workflow, so that the expected effects can be realized. Arguments:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.46" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p46" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p46.1" class="ltx_p">  - `prompt`: The prompt to specify the adaptation you want to make.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.47" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.47.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.47.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.47.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.47.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p47" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p47.1" class="ltx_p">- `retrieve`: Retrieve a new batch of reference workflows, so that more useful references can be found. Arguments:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.48" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p48" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p48.1" class="ltx_p">  - `prompt`: The prompt to describe the reference you want to retrieve.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.49" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p49" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p49.1" class="ltx_p">- `finish`: Finish the task since the current workflow can realize the expected effects.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.50" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.51" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p51" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p51.1" class="ltx_p">Refer to the history before making a decision. Here are some general rules you should follow:</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.52" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.53" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p53" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p53.1" class="ltx_p">1. You should choose the `load` action if and only if the history is empty.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.54" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.54.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.54.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.54.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.54.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p54" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p54.1" class="ltx_p">2. If you choose the `load` or `combine` action, make sure the name exists in the reference. Otherwise, try to update the reference with the `retrieve` action.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.55" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.55.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.55.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.55.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.55.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p55" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p55.1" class="ltx_p">3. You should not choose the `adapt` action twice in a row, because they can be simplified into a single action.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.56" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.56.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.56.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A8.pic3.p60.56.1.3" class="ltx_text ltx_inline-block" style="width:17.0pt;"> </span><span id="A8.pic3.p60.56.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:448.6pt;">
+<span id="A8.pic3.p56" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p56.1" class="ltx_p">4. If you choose the `adapt` or `retrieve` action, make sure the prompt is concise and contains all the necessary information.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.57" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p57" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p57.1" class="ltx_p">5. You should choose the `finish` action before the remaining steps count down to 0.</span>
+</span></span></span></span>
+<span id="A8.pic3.p60.58" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:465.6pt;"></span></span></span>
+<span id="A8.pic3.p60.59" class="ltx_p" style="width:465.6pt;"><span id="A8.pic3.p60.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:80%;width:465.6pt;--ltx-fg-color:#000000;"><span id="A8.pic3.p60.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:465.6pt;">
+<span id="A8.pic3.p59" class="ltx_para ltx_noindent">
+<span id="A8.pic3.p59.1" class="ltx_p">Now, provide your thought, plan and action with the required format.</span>
+</span></span></span></span>
+</span>
+<span id="A8.F8" class="ltx_figure">
+<span class="ltx_caption" style="--ltx-fg-color:#000000;"><span class="ltx_tag ltx_tag_figure"><span id="A8.F8.5" class="ltx_text" style="font-size:90%;">Figure 8</span>: </span><span id="A8.F8.6" class="ltx_text" style="font-size:90%;">Prompt template for PlanAgent.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

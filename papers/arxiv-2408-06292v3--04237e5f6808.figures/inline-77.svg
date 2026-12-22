@@ -1,0 +1,100 @@
+<svg id="A4.SS6.p5.pic1" class="ltx_picture" height="871.96" overflow="visible" version="1.1" viewbox="0 0 676.77 871.96" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,871.96) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 866.05 C 0 869.31 2.64 871.96 5.91 871.96 L 670.87 871.96 C 674.13 871.96 676.77 869.31 676.77 866.05 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 850.69 L 674.8 850.69 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 856.6)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0em;font-size:10pt;" height="9.46" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS6.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A4.SS6.p5.pic1.1.1" class="ltx_p"><span id="A4.SS6.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 830.16)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.63em;--ltx-fo-depth:59em;font-size:10pt;" class="ltx_minipage" height="825.11" overflow="visible" transform="matrix(1 0 0 -1 0 8.72)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS6.p5.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;Summary&quot;: &quot;The paper explores the application of Q-learning to dynamically
+adjust the learning rate during transformer model training, aiming to
+enhance training efficiency and model performance. The state is represented
+by the validation loss and current learning rate, and the Q-learning agent
+learns to adjust the learning rate to optimize the training process. The
+approach is validated on three datasets: shakespeare_char, enwik8, and
+text8.&quot;,
+&quot;Strengths&quot;: [
+    &quot;The application of Q-learning for dynamic learning rate adaptation
+during transformer training is novel and interesting.&quot;,
+    &quot;The paper addresses an important problem in neural network training:
+the selection of an appropriate learning rate schedule.&quot;,
+    &quot;Comprehensive experimental setup on multiple datasets.&quot;
+],
+&quot;Weaknesses&quot;: [
+    &quot;The experimental results do not convincingly demonstrate a significant
+improvement over baseline methods. The best validation loss achieved by the
+Q-learning method on the shakespeare_char dataset is worse than the
+baseline.&quot;,
+    &quot;The choice of state representation (validation loss and current
+learning rate) is not well-justified.&quot;,
+    &quot;The paper lacks a detailed comparison with other sophisticated
+adaptive learning rate methods like AdamW, LAMB, Lookahead, or Noisy
+Adam.&quot;,
+    &quot;The clarity of the explanation on Q-learning and the reward signal
+could be improved.&quot;,
+    &quot;The technical details of the Q-learning implementation and its
+integration with transformer training are not thoroughly explained.&quot;,
+    &quot;The significance of the results is questionable given the additional
+complexity introduced by the Q-learning agent.&quot;,
+    &quot;The figures and tables are not clear and do not provide sufficient
+insight into the benefits of the proposed method.&quot;,
+    &quot;The paper does not sufficiently address the limitations of the
+proposed method, such as sensitivity to hyperparameters and potential
+overhead from the Q-learning agent.&quot;,
+    &quot;The discussion on the broader impacts and potential applications of
+the approach is limited.&quot;
+],
+&quot;Originality&quot;: 2,
+&quot;Quality&quot;: 2,
+&quot;Clarity&quot;: 2,
+&quot;Significance&quot;: 2,
+&quot;Questions&quot;: [
+    &quot;Can you provide a detailed justification for the choice of state
+representation (validation loss and current learning rate)?&quot;,
+    &quot;How does your method compare with other adaptive learning rate methods
+like AdamW, LAMB, Lookahead, or Noisy Adam in terms of both performance and
+computational overhead?&quot;,
+    &quot;Can you clarify the reward signal used in your Q-learning approach?&quot;,
+    &quot;Why were other RL approaches not considered or compared with
+Q-learning?&quot;,
+    &quot;Can the authors provide more details on the hyperparameter tuning
+process?&quot;,
+    &quot;Can the authors provide more details on the state and action space
+used in Q-learning?&quot;,
+    &quot;How sensitive is the approach to the choice of hyperparameters for
+Q-learning?&quot;,
+    &quot;Can the authors provide a more in-depth analysis of why Q-learning
+leads to better performance?&quot;,
+    &quot;Can you provide more details on the implementation of the Q-learning
+agent and its interaction with the training process?&quot;,
+    &quot;What specific benefits does Q-learning offer over other RL-based
+hyperparameter optimization methods?&quot;,
+    &quot;Can you elaborate on the marginal improvements in validation loss? Why
+are the differences so small?&quot;,
+    &quot;How does the proposed method generalize to other types of neural
+network architectures or other hyperparameters?&quot;,
+    &quot;Can the authors provide more insights into the robustness and
+generality of the proposed Q-learning based approach?&quot;,
+    &quot;How does the method perform on other types of neural network
+architectures apart from transformers?&quot;,
+    &quot;Can the authors discuss potential limitations and ethical concerns in
+more detail?&quot;
+],
+&quot;Limitations&quot;: [
+    &quot;The method’s performance is sensitive to the choice of
+hyperparameters, and there is additional overhead introduced by the
+Q-learning agent.&quot;,
+    &quot;The experimental results do not convincingly demonstrate significant
+improvements over baseline methods.&quot;,
+    &quot;The approach may not generalize well to other types of neural network
+architectures without further tuning.&quot;,
+    &quot;The authors should discuss the potential drawbacks and challenges of
+using Q-learning for learning rate adaptation in more detail.&quot;,
+    &quot;The paper does not adequately address the potential limitations and
+ethical concerns of the proposed approach. It is important to discuss how
+the method scales to other neural network architectures and the potential
+risks associated with its use.&quot;
+],
+&quot;Ethical Concerns&quot;: false,
+&quot;Soundness&quot;: 2,
+&quot;Presentation&quot;: 2,
+&quot;Contribution&quot;: 2,
+&quot;Overall&quot;: 3,
+&quot;Confidence&quot;: 4,
+&quot;Decision&quot;: &quot;Reject&quot;
+</pre></span></span></foreignobject></g></g></svg>
