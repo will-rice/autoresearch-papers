@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 779 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 782 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-21T06:19:29+00:00 | arxiv:2612.34105v1 | [From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging](papers/arxiv-2612-34105v1--eadee2e8c5be.md)                           | arxiv  |
+| 2026-12-19T14:59:49+00:00 | arxiv:2612.32244v1 | [Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch](papers/arxiv-2612-32244v1--1bb868e882e1.md)                                              | arxiv  |
 | 2026-12-18T19:52:36+00:00 | arxiv:2612.31572v1 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](papers/arxiv-2612-31572v1--6441ce860a49.md)                                                        | arxiv  |
 | 2026-12-18T08:47:09+00:00 | arxiv:2612.30312v1 | [Guiding ML Research Agents through Effect Prediction and Observation](papers/arxiv-2612-30312v1--2a6e123ec660.md)                                                         | arxiv  |
 | 2026-12-17T23:36:22+00:00 | arxiv:2612.29781v1 | [Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](papers/arxiv-2612-29781v1--a3f6fed85527.md)                                     | arxiv  |
@@ -20,6 +22,7 @@ The 30 most recent of 779 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-16T11:21:24+00:00 | arxiv:2612.28492v1 | [Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE](papers/arxiv-2612-28492v1--448d37b77bed.md)                                               | arxiv  |
 | 2026-12-16T06:59:39+00:00 | arxiv:2612.26017v1 | [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](papers/arxiv-2612-26017v1--cba851f5e7ff.md)                                             | arxiv  |
 | 2026-12-16T05:24:25+00:00 | arxiv:2612.25928v2 | [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](papers/arxiv-2612-25928v2--3abed2b26665.md) | arxiv  |
+| 2026-12-16T02:58:32+00:00 | arxiv:2612.25794v2 | [Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794v2)                                                                         | arxiv  |
 | 2026-12-15T07:45:01+00:00 | arxiv:2612.23943v1 | [An AI scientist for verifiable wireless communications research](papers/arxiv-2612-23943v1--3d0b1243a55e.md)                                                              | arxiv  |
 | 2026-12-15T02:55:24+00:00 | arxiv:2612.23623v1 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](papers/arxiv-2612-23623v1--b8e65fc48a7c.md)                                              | arxiv  |
 | 2026-12-14T08:29:30+00:00 | arxiv:2612.21750v1 | [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](papers/arxiv-2612-21750v1--e2a80763bc5f.md)                                                | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 779 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-06T07:57:21+00:00 | arxiv:2612.09490v1 | [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](papers/arxiv-2612-09490v1--e0e085f4e33a.md)                                          | arxiv  |
 | 2026-12-05T05:59:54+00:00 | arxiv:2612.08604v1 | [The Autonomous Research Compiler for Physics-Verified Device Design](papers/arxiv-2612-08604v1--871b2ed5805b.md)                                                          | arxiv  |
 | 2026-12-04T12:14:07+00:00 | arxiv:2612.07372v1 | [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](papers/arxiv-2612-07372v1--b97f1896dfa3.md)                                    | arxiv  |
-| 2026-12-04T04:39:51+00:00 | arxiv:2612.06859v1 | [How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](papers/arxiv-2612-06859v1--172fbc2713f6.md)                                              | arxiv  |
-| 2026-12-03T04:01:32+00:00 | arxiv:2612.04936v1 | [Copanion: Towards a Trustworthy Autonomous Research Agent](papers/arxiv-2612-04936v1--23fa752a8215.md)                                                                    | arxiv  |
-| 2026-12-02T16:55:51+00:00 | arxiv:2612.04162v1 | [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](papers/arxiv-2612-04162v1--ac9be74c83b8.md)                                     | arxiv  |
 
 <!-- papers-index:end -->
 
