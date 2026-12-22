@@ -1,0 +1,14 @@
+<svg id="A3.SS3.SSS3.p5.pic1" class="ltx_picture" height="211.55" overflow="visible" version="1.1" viewbox="0 0 550 211.55" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,211.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8856A7;" fill="#8856A7" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 211.55 L 550 211.55 L 550 0 Z" /></g><g style="--ltx-fill-color:#F3EEF6;" fill="#F3EEF6" fill-opacity="1.0"><path style="stroke:none" d="M 5.53 0 L 5.53 211.55 L 550 211.55 L 550 0 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.45 177.04)"><foreignobject style="--ltx-fo-width:38.35em;--ltx-fo-height:1.89em;--ltx-fo-depth:12.19em;font-size:10pt;" height="194.95" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="530.66"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.SSS3.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.35em;">
+<span id="A3.SS3.SSS3.p5.pic1.1.1" class="ltx_p"><span id="A3.SS3.SSS3.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Analysis<span id="A3.SS3.SSS3.p5.pic1.1.1.1.1" class="ltx_text ltx_font_medium">: 
+This instance targets an inconsistency in the operational definition of the SNAPcmini construct.
+Specifically, the results section states that the assembled SNAPcmini complex includes the SNAPC2 subunit,
+while the methods section explicitly describes the construction of SNAPcmini using only SNAPC4, SNAPC3,
+and SNAPC1, with SNAPC2 removed from the cloning procedure.
+The original explanation additionally referenced a speculative statement regarding SNAPC2’s expected
+presence in the minimal core, which introduced unnecessary ambiguity and reduced the clarity of the
+definition-level inconsistency.
+By removing this auxiliary statement, the modified instance focuses on a clear and realistic mismatch
+between experimental description and implementation, which is representative of RQD-type errors
+commonly encountered in academic writing.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

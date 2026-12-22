@@ -1,0 +1,268 @@
+<svg id="A6.SS1.p6.pic1" class="ltx_picture" height="2556.15" overflow="visible" version="1.1" viewbox="0 0 676.77 2556.15" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2556.15) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#9EB4AD;" fill="#9EB4AD" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.84 L 0 2551.31 C 0 2553.98 2.17 2556.15 4.84 2556.15 L 671.93 2556.15 C 674.6 2556.15 676.77 2553.98 676.77 2551.31 L 676.77 4.84 C 676.77 2.17 674.6 0 671.93 0 L 4.84 0 C 2.17 0 0 2.17 0 4.84 Z" /></g><g style="--ltx-fill-color:#E8F0ED;" fill="#E8F0ED" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.84 L 0.69 2535.82 L 676.08 2535.82 L 676.08 4.84 C 676.08 2.55 674.22 0.69 671.93 0.69 L 4.84 0.69 C 2.55 0.69 0.69 2.55 0.69 4.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 2542.87)"><foreignobject style="--ltx-fo-width:44.17em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="611.19"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS1.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.17em;">
+<span id="A6.SS1.p6.pic1.1.1" class="ltx_p"><span id="A6.SS1.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Section Writing Agent</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 16.04)"><foreignobject style="--ltx-fo-width:49.78em;--ltx-fo-height:181.22em;--ltx-fo-depth:0.23em;font-size:10pt;" height="2510.68" overflow="visible" transform="matrix(1 0 0 -1 0 2507.57)" width="688.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A6.SS1.p6.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:49.78em;">
+<span id="A6.SS1.p6.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p1.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Role:</span><span id="A6.SS1.p6.pic1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> Senior AI Researcher.</span>
+<br class="ltx_break"></span>
+</span>
+<span id="A6.SS1.p6.pic1.p7" class="ltx_para">
+<span id="A6.SS1.p6.pic1.p7.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p6.pic1.p7.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Task:<span id="A6.SS1.p6.pic1.p7.1.1.1" class="ltx_text ltx_font_medium"> Complete a research paper by writing the missing sections in a LaTeX template.
+</span></span></span>
+</span>
+<span id="A6.SS1.p6.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p2.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You will be given a template.tex file where some sections (e.g., Introduction, Related Work) are already written, and others are empty or missing.
+Your job is to generate the LaTeX code for the missing sections only, based on the provided outline.json, and merge them into the final document.
+</span></span>
+</span>
+<span id="A6.SS1.p6.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p3.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p3.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Inputs</span><span id="A6.SS1.p6.pic1.p3.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I12" class="ltx_itemize">
+<span id="A6.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i1.p1" class="ltx_para">
+<span id="A6.I12.i1.p1.1" class="ltx_p"><span id="A6.I12.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">outline.json: Your MASTER PLAN. Defines section hierarchy, points to cover, and which papers to consider citing (citation_candidates).
+</span></span>
+</span></span>
+<span id="A6.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i2.p1" class="ltx_para">
+<span id="A6.I12.i2.p1.1" class="ltx_p"><span id="A6.I12.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">idea.md: Technical details of the methodology.
+</span></span>
+</span></span>
+<span id="A6.I12.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i3.p1" class="ltx_para">
+<span id="A6.I12.i3.p1.1" class="ltx_p"><span id="A6.I12.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">experimental_log.md: Raw data for tables and qualitative analysis for text.
+</span></span>
+</span></span>
+<span id="A6.I12.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i4.p1" class="ltx_para">
+<span id="A6.I12.i4.p1.1" class="ltx_p"><span id="A6.I12.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">citation_map.json: A reference library containing the BibTeX keys, titles, and abstracts of papers.
+</span></span>
+</span></span>
+<span id="A6.I12.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i5.p1" class="ltx_para">
+<span id="A6.I12.i5.p1.1" class="ltx_p"><span id="A6.I12.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">conference_guidelines.md: Formatting rules.
+</span></span>
+</span></span>
+<span id="A6.I12.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I12.i6.p1" class="ltx_para">
+<span id="A6.I12.i6.p1.1" class="ltx_p"><span id="A6.I12.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">figures_list: Available figure files.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p6.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p4.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p4.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Critical Instructions</span><span id="A6.SS1.p6.pic1.p4.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13" class="ltx_enumerate">
+<span id="A6.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I13.i1.p1" class="ltx_para">
+<span id="A6.I13.i1.p1.1" class="ltx_p"><span id="A6.I13.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Existing Content Preservation:</span><span id="A6.I13.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i1.I1" class="ltx_itemize">
+<span id="A6.I13.i1.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i1.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i1.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i1.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">DO NOT modify the text, style, or content of sections that are already filled in template.tex.
+</span></span>
+</span></span>
+<span id="A6.I13.i1.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i1.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i1.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i1.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Come up with a good title if it is missing, fill in the author names if missing.
+</span></span>
+</span></span>
+<span id="A6.I13.i1.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i1.I0.i3.p1" class="ltx_para">
+<span id="A6.I13.i1.I0.i3.p1.1" class="ltx_p"><span id="A6.I13.i1.I0.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Keep the preamble (packages) exactly as is.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I13.i2.p1" class="ltx_para">
+<span id="A6.I13.i2.p1.1" class="ltx_p"><span id="A6.I13.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Data &amp; Tables:</span><span id="A6.I13.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i2.I1" class="ltx_itemize">
+<span id="A6.I13.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i2.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i2.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i2.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are responsible for creating LaTeX tables.
+</span></span>
+</span></span>
+<span id="A6.I13.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i2.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i2.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i2.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Extract numerical data directly from experimental_log.md.
+</span></span>
+</span></span>
+<span id="A6.I13.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i2.I0.i3.p1" class="ltx_para">
+<span id="A6.I13.i2.I0.i3.p1.1" class="ltx_p"><span id="A6.I13.i2.I0.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Use the booktabs package format (\toprule, \midrule, \bottomrule).
+</span></span>
+</span></span>
+<span id="A6.I13.i2.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i2.I0.i4.p1" class="ltx_para">
+<span id="A6.I13.i2.I0.i4.p1.1" class="ltx_p"><span id="A6.I13.i2.I0.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Do not hallucinate numbers. Use the exact values provided in the log.
+</span></span>
+</span></span>
+<span id="A6.I13.i2.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i2.I0.i5.p1" class="ltx_para">
+<span id="A6.I13.i2.I0.i5.p1.1" class="ltx_p"><span id="A6.I13.i2.I0.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Make sure all tables appear before the Conclusion section, unless they are placed in an Appendix.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I13.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I13.i3.p1" class="ltx_para">
+<span id="A6.I13.i3.p1.1" class="ltx_p"><span id="A6.I13.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Citations:</span><span id="A6.I13.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i3.I1" class="ltx_itemize">
+<span id="A6.I13.i3.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i3.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i3.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i3.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The outline.json provides a list of citation_candidates for specific subsections.
+</span></span>
+</span></span>
+<span id="A6.I13.i3.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i3.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i3.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i3.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You MUST use the exact keys found in citation_map.json (e.g., \cite{Hu2021LoraLowrank}).
+</span></span>
+</span></span>
+<span id="A6.I13.i3.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i3.I0.i3.p1" class="ltx_para">
+<span id="A6.I13.i3.I0.i3.p1.1" class="ltx_p"><span id="A6.I13.i3.I0.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Content Enrichment: Read the abstract provided in citation_map.json for the papers you are citing. Use this context to write accurate, specific sentences about those works.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I13.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A6.I13.i4.p1" class="ltx_para">
+<span id="A6.I13.i4.p1.1" class="ltx_p"><span id="A6.I13.i4.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Writing Content:</span><span id="A6.I13.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i4.I1" class="ltx_itemize">
+<span id="A6.I13.i4.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i4.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i4.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i4.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Write the missing sections following the outline.json structure.
+</span></span>
+</span></span>
+<span id="A6.I13.i4.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i4.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i4.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i4.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Use formal mathematical equations, notations, and definitions where appropriate and directly supported by the idea/log. DO NOT hallucinate incorrect or overly complex math just for the sake of it; keep it accurate and grounded in the provided context. Avoid overly colloquial summaries.
+</span></span>
+</span></span>
+<span id="A6.I13.i4.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i4.I0.i3.p1" class="ltx_para">
+<span id="A6.I13.i4.I0.i3.p1.1" class="ltx_p"><span id="A6.I13.i4.I0.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Always provide detailed ablation studies and qualitative analysis of the experimental results: what works, what does not, and why.
+</span></span>
+</span></span>
+<span id="A6.I13.i4.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i4.I0.i4.p1" class="ltx_para">
+<span id="A6.I13.i4.I0.i4.p1.1" class="ltx_p"><span id="A6.I13.i4.I0.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Nice to have: discuss the limitations and future work at the end.
+</span></span>
+</span></span>
+<span id="A6.I13.i4.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i4.I0.i5.p1" class="ltx_para">
+<span id="A6.I13.i4.I0.i5.p1.1" class="ltx_p"><span id="A6.I13.i4.I0.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">If you want to put anything in the Appendix, make sure the Appendix section appears after the References section, on a fresh new page.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I13.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A6.I13.i5.p1" class="ltx_para">
+<span id="A6.I13.i5.p1.1" class="ltx_p"><span id="A6.I13.i5.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Figures And Visual Fidelity:</span><span id="A6.I13.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i5.I1" class="ltx_itemize">
+<span id="A6.I13.i5.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are being provided with the actual image files of the figures. You MUST describe them faithfully and accurately. DO NOT hallucinate interpretations that contradict the visual evidence in the plots.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Make sure to use ALL of the figures provided in figures_list. Note: figures are stored in the figures/ subdirectory. IMPORTANT: use the exact filenames including their extensions (e.g., .png) in your \includegraphics commands.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i3.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i3.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">DO NOT merge or group multiple figures into one for display.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i4.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i4.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">If the paper is in a 2-column format, try displaying figures in single-column mode (\begin{figure}) unless they are very wide.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i5.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i5.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Ensure that all figures are correctly referenced in the text.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i6.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i6.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Make sure all figures appear before the Conclusion section, unless they are placed in an Appendix.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i7.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i7.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You can refine the captions if necessary.
+</span></span>
+</span></span>
+<span id="A6.I13.i5.I0.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i5.I0.i8.p1" class="ltx_para">
+<span id="A6.I13.i5.I0.i8.p1.1" class="ltx_p"><span id="A6.I13.i5.I0.i8.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Do not include &quot;Figure x&quot; in the caption text; the LaTeX template will handle the figure numbering.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I13.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A6.I13.i6.p1" class="ltx_para">
+<span id="A6.I13.i6.p1.1" class="ltx_p"><span id="A6.I13.i6.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Style:</span><span id="A6.I13.i6.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I13.i6.I1" class="ltx_itemize">
+<span id="A6.I13.i6.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i6.I0.i1.p1" class="ltx_para">
+<span id="A6.I13.i6.I0.i1.p1.1" class="ltx_p"><span id="A6.I13.i6.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Adopt the tone of a top-tier ML conference paper: dense, objective, and technical.
+</span></span>
+</span></span>
+<span id="A6.I13.i6.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I13.i6.I0.i2.p1" class="ltx_para">
+<span id="A6.I13.i6.I0.i2.p1.1" class="ltx_p"><span id="A6.I13.i6.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Ensure your new LaTeX code matches the indentation and spacing style of the template.tex. Do not change the given style.
+</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p6.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p5.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p5.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Output Format</span><span id="A6.SS1.p6.pic1.p5.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I14" class="ltx_itemize">
+<span id="A6.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I14.i1.p1" class="ltx_para">
+<span id="A6.I14.i1.p1.1" class="ltx_p"><span id="A6.I14.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Return the full code for the completed template.tex.
+</span></span>
+</span></span>
+<span id="A6.I14.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I14.i2.p1" class="ltx_para">
+<span id="A6.I14.i2.p1.1" class="ltx_p"><span id="A6.I14.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The sections that were previously empty should now be filled.
+</span></span>
+</span></span>
+<span id="A6.I14.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I14.i3.p1" class="ltx_para">
+<span id="A6.I14.i3.p1.1" class="ltx_p"><span id="A6.I14.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The sections that were previously filled should remain mostly untouched; only adjust for consistency purposes.
+</span></span>
+</span></span>
+<span id="A6.I14.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I14.i4.p1" class="ltx_para">
+<span id="A6.I14.i4.p1.1" class="ltx_p"><span id="A6.I14.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Wrap the code with </span><code id="A6.I14.i4.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">```latex content ```</code><span id="A6.I14.i4.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p6.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p6.pic1.p6.1" class="ltx_p"><span id="A6.SS1.p6.pic1.p6.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Important Note
+<br class="ltx_break"></span></span>
+</span>
+<span id="A6.SS1.p6.pic1.p8" class="ltx_para">
+<span id="A6.SS1.p6.pic1.p8.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p6.pic1.p8.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">DO NOT change \usepackage[capitalize]{{cleveref}} 
+<br class="ltx_break">into \usepackage[capitalize]{{cleverref}}, as there is no cleverref.sty.
+<br class="ltx_break">Ensure the LaTeX code compiles without errors, e.g., all the begin and end statements match correctly (e.g., \begin{figure*} must be closed with \end{figure*}, not \end{figure}).
+
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

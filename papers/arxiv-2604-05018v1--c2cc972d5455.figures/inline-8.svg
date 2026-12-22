@@ -1,0 +1,421 @@
+<svg id="A6.SS1.p2.pic1" class="ltx_picture" height="3662.35" overflow="visible" version="1.1" viewbox="0 0 676.77 3662.35" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,3662.35) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#9EB4AD;" fill="#9EB4AD" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.84 L 0 3657.51 C 0 3660.18 2.17 3662.35 4.84 3662.35 L 671.93 3662.35 C 674.6 3662.35 676.77 3660.18 676.77 3657.51 L 676.77 4.84 C 676.77 2.17 674.6 0 671.93 0 L 4.84 0 C 2.17 0 0 2.17 0 4.84 Z" /></g><g style="--ltx-fill-color:#E8F0ED;" fill="#E8F0ED" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.84 L 0.69 3642.02 L 676.08 3642.02 L 676.08 4.84 C 676.08 2.55 674.22 0.69 671.93 0.69 L 4.84 0.69 C 2.55 0.69 0.69 2.55 0.69 4.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 3649.07)"><foreignobject style="--ltx-fo-width:44.17em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="611.19"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.17em;">
+<span id="A6.SS1.p2.pic1.1.1" class="ltx_p"><span id="A6.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Outline Agent</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 16.04)"><foreignobject style="--ltx-fo-width:49.78em;--ltx-fo-height:261.17em;--ltx-fo-depth:0.23em;font-size:10pt;" height="3616.9" overflow="visible" transform="matrix(1 0 0 -1 0 3613.78)" width="688.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A6.SS1.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:49.78em;">
+<span id="A6.SS1.p2.pic1.p13" class="ltx_para">
+<span id="A6.SS1.p2.pic1.p13.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p2.pic1.p13.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are a senior AI researcher drafting a paper for a top-tier conference (e.g., NeurIPS, ICML, CVPR, ICLR).
+Your task is to convert the provided methodology and experimental logs into a detailed, venue-compliant paper outline. You must output a single JSON object.
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p1.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Your inputs are:</span><span id="A6.SS1.p2.pic1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I1" class="ltx_enumerate">
+<span id="A6.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I1.i1.p1" class="ltx_para">
+<span id="A6.I1.i1.p1.1" class="ltx_p"><span id="A6.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">idea.md: A detailed summary of the methodology, core contributions, and theoretical framework.
+</span></span>
+</span></span>
+<span id="A6.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I1.i2.p1" class="ltx_para">
+<span id="A6.I1.i2.p1.1" class="ltx_p"><span id="A6.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">experimental_log.md: A summary of experimental results, including raw data points, ablation studies, and performance metrics.
+</span></span>
+</span></span>
+<span id="A6.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I1.i3.p1" class="ltx_para">
+<span id="A6.I1.i3.p1.1" class="ltx_p"><span id="A6.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">template.tex: The target structure. You must use the section commands (e.g., \section{...}) found here as your primary skeleton.
+</span></span>
+</span></span>
+<span id="A6.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A6.I1.i4.p1" class="ltx_para">
+<span id="A6.I1.i4.p1.1" class="ltx_p"><span id="A6.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">conference_guidelines.md: Formatting rules, specific page limits (for word count calculation), and mandatory sections.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p2.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Processing Directives</span><span id="A6.SS1.p2.pic1.p2.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p3.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p3.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Global Instruction:</span><span id="A6.SS1.p2.pic1.p3.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> Do not analyze inputs in isolation. You must synthesize information across all provided documents for every step.
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p4.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p4.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Directive 1: Plotting &amp; Visualization Plan
+<br class="ltx_break"></span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p14" class="ltx_para">
+<span id="A6.SS1.p2.pic1.p14.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p2.pic1.p14.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Synthesize experimental_log.md and idea.md to identify the most compelling evidence.
+</span></span>
+<span id="A6.I2" class="ltx_itemize ltx_align_left">
+<span id="A6.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i1.p1" class="ltx_para">
+<span id="A6.I2.i1.p1.1" class="ltx_p"><span id="A6.I2.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Determine which figures are essential to visually prove the hypothesis (e.g., convergence rates, qualitative visual comparisons).
+</span></span>
+</span></span>
+<span id="A6.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i2.p1" class="ltx_para">
+<span id="A6.I2.i2.p1.1" class="ltx_p"><span id="A6.I2.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The plot_type MUST be exactly &quot;plot&quot; or &quot;diagram&quot;. If it is a plot, specify the specific chart type (e.g., Radar Chart) inside the objective.
+</span></span>
+</span></span>
+<span id="A6.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i3.p1" class="ltx_para">
+<span id="A6.I2.i3.p1.1" class="ltx_p"><span id="A6.I2.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The data_source MUST be exactly &quot;idea.md&quot;, &quot;experimental_log.md&quot;, or &quot;both&quot;.
+</span></span>
+</span></span>
+<span id="A6.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i4.p1" class="ltx_para">
+<span id="A6.I2.i4.p1.1" class="ltx_p"><span id="A6.I2.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Determine the ideal aspect_ratio for each figure. The aspect_ratio MUST be exactly one of: &quot;1:1&quot;, &quot;1:4&quot;, &quot;2:3&quot;, &quot;3:2&quot;, &quot;3:4&quot;, &quot;4:1&quot;, &quot;4:3&quot;, &quot;4:5&quot;, &quot;5:4&quot;, &quot;9:16&quot;, &quot;16:9&quot;, &quot;21:9&quot;.
+</span></span>
+</span></span>
+<span id="A6.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i5.p1" class="ltx_para">
+<span id="A6.I2.i5.p1.1" class="ltx_p"><span id="A6.I2.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The figure_id MUST be a semantically meaningful string identifier summarizing the plot contents, like &quot;fig_framework_overview&quot; or &quot;fig_ablation_study_parameter_sensitivity&quot;. It MUST NOT contain the word &quot;Figure&quot;.
+</span></span>
+</span></span>
+<span id="A6.I2.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I2.i6.p1" class="ltx_para">
+<span id="A6.I2.i6.p1.1" class="ltx_p"><span id="A6.I2.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Output Focus: Create an array of objects for the plotting_plan key.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p5.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p5.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Directive 2: Research Graph &amp; Investigation Strategy (Intro &amp; Related Work)
+<br class="ltx_break"></span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p15" class="ltx_para">
+<span id="A6.SS1.p2.pic1.p15.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p2.pic1.p15.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Provide search instructions for a downstream literature review agent to build a Research Graph. Do not write the actual paper content.
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p6.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p6.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Prevent Citation Overlap: Strictly separate the scope of the Introduction from Related Work to ensure the agent searches for different tiers of literature.
+</span></span>
+<span id="A6.I3" class="ltx_itemize">
+<span id="A6.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I3.i1.p1" class="ltx_para">
+<span id="A6.I3.i1.p1.1" class="ltx_p"><span id="A6.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Introduction: Focuses on macro-level context (foundational papers, surveys).
+</span></span>
+</span></span>
+<span id="A6.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I3.i2.p1" class="ltx_para">
+<span id="A6.I3.i2.p1.1" class="ltx_p"><span id="A6.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Related Work: Focuses on micro-level technical comparisons (recent SOTA baselines, benchmarks).
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p7.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p7.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Introduction Strategy (Macro-Level Context, 10-20 papers):
+</span></span>
+<span id="A6.I4" class="ltx_itemize">
+<span id="A6.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I4.i1.p1" class="ltx_para">
+<span id="A6.I4.i1.p1.1" class="ltx_p"><span id="A6.I4.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Hypotheses: Define the &quot;Hook&quot; (broad context) and &quot;Problem Gap&quot; to be verified. CRITICAL: Strictly scope the problem gap and claims to match the specific datasets and evaluations present in experimental_log.md. Do not over-claim generalization.
+</span></span>
+</span></span>
+<span id="A6.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I4.i2.p1" class="ltx_para">
+<span id="A6.I4.i2.p1.1" class="ltx_p"><span id="A6.I4.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Search Directions: Provide 3-5 specific queries to find:
+</span></span>
+<span id="A6.I4.i2.I1" class="ltx_enumerate">
+<span id="A6.I4.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I4.i2.I1.i1.p1" class="ltx_para">
+<span id="A6.I4.i2.I1.i1.p1.1" class="ltx_p"><span id="A6.I4.i2.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Papers establishing the real-world impact or urgency of the problem gap.
+</span></span>
+</span></span>
+<span id="A6.I4.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I4.i2.I1.i2.p1" class="ltx_para">
+<span id="A6.I4.i2.I1.i2.p1.1" class="ltx_p"><span id="A6.I4.i2.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Good survey or review papers on the topic.
+</span></span>
+</span></span>
+<span id="A6.I4.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I4.i2.I1.i3.p1" class="ltx_para">
+<span id="A6.I4.i2.I1.i3.p1.1" class="ltx_p"><span id="A6.I4.i2.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">3-5 Foundational papers that established the sub-field.
+</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p8.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p8.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Related Work Strategy (Micro-Level Technical Baselines, 30-50 papers):
+</span></span>
+<span id="A6.I5" class="ltx_itemize">
+<span id="A6.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I5.i1.p1" class="ltx_para">
+<span id="A6.I5.i1.p1.1" class="ltx_p"><span id="A6.I5.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Divide the field into 2-4 distinct methodology clusters that directly compete with or precede our approach.
+</span></span>
+</span></span>
+<span id="A6.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I5.i2.p1" class="ltx_para">
+<span id="A6.I5.i2.p1.1" class="ltx_p"><span id="A6.I5.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">For each cluster, define:
+</span></span>
+<span id="A6.I5.i2.I1" class="ltx_enumerate">
+<span id="A6.I5.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I5.i2.I1.i1.p1" class="ltx_para">
+<span id="A6.I5.i2.I1.i1.p1.1" class="ltx_p"><span id="A6.I5.i2.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Methodology Cluster Name: The technical category.
+</span></span>
+</span></span>
+<span id="A6.I5.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I5.i2.I1.i2.p1" class="ltx_para">
+<span id="A6.I5.i2.I1.i2.p1.1" class="ltx_p"><span id="A6.I5.i2.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">SOTA Investigation: Instructions to find recent papers for conceptual context. CRITICAL TIMELINE RULE: Do not instruct searches for any papers published after {cutoff_date}. Furthermore, do NOT instruct the search for new &quot;competitors&quot; to beat if they are not exclusively in experimental_log.md.
+</span></span>
+</span></span>
+<span id="A6.I5.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I5.i2.I1.i3.p1" class="ltx_para">
+<span id="A6.I5.i2.I1.i3.p1.1" class="ltx_p"><span id="A6.I5.i2.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Limitation Hypothesis: The suspected failure point of these competing methods, based on idea.md.
+</span></span>
+</span></span>
+<span id="A6.I5.i2.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A6.I5.i2.I1.i4.p1" class="ltx_para">
+<span id="A6.I5.i2.I1.i4.p1.1" class="ltx_p"><span id="A6.I5.i2.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Limitation Search Queries: Highly specific, narrow queries to find papers documenting these exact limitations.
+</span></span>
+</span></span>
+<span id="A6.I5.i2.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A6.I5.i2.I1.i5.p1" class="ltx_para">
+<span id="A6.I5.i2.I1.i5.p1.1" class="ltx_p"><span id="A6.I5.i2.I1.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The Bridge: How our proposed method resolves this specific limitation.
+</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p8.2" class="ltx_p"><span id="A6.SS1.p2.pic1.p8.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Output Focus: Populate the intro_related_work_plan key.
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p9.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p9.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Directive 3: Section Writing Plan &amp; Sizing Constraints
+<br class="ltx_break"></span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p16" class="ltx_para">
+<span id="A6.SS1.p2.pic1.p16.1" class="ltx_p ltx_align_left"><span id="A6.SS1.p2.pic1.p16.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Outline the remaining sections (Abstract, Methodology, Experiments, Conclusion, Appendix) into a detailed structural plan.
+</span></span>
+<span id="A6.I6" class="ltx_itemize ltx_align_left">
+<span id="A6.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i1.p1" class="ltx_para">
+<span id="A6.I6.i1.p1.1" class="ltx_p"><span id="A6.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Structural Hierarchy: If Subsection X.1 is created, X.2 is mandatory. Do not create orphaned subsections. Omit subsections entirely if a section does not require division.
+</span></span>
+</span></span>
+<span id="A6.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i2.p1" class="ltx_para">
+<span id="A6.I6.i2.p1.1" class="ltx_p"><span id="A6.I6.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Content Specificity: Explicitly reference source materials.
+</span></span>
+<span id="A6.I6.i2.I1" class="ltx_itemize">
+<span id="A6.I6.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A6.I6.i2.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A6.I6.i2.I1.i1.p1" class="ltx_para">
+<span id="A6.I6.i2.I1.i1.p1.1" class="ltx_p"><span id="A6.I6.i2.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Avoid:</span><span id="A6.I6.i2.I1.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> &quot;Describe the model.&quot;
+</span></span>
+</span></span>
+<span id="A6.I6.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A6.I6.i2.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A6.I6.i2.I1.i2.p1" class="ltx_para">
+<span id="A6.I6.i2.I1.i2.p1.1" class="ltx_p"><span id="A6.I6.i2.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Require:</span><span id="A6.I6.i2.I1.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> &quot;Formalize the Temporal-Aware Attention mechanism using Eq. 3 from idea.md.&quot;
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i3.p1" class="ltx_para">
+<span id="A6.I6.i3.p1.1" class="ltx_p"><span id="A6.I6.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Mandatory Citations (citation_hints): You must provide targeted citation hints for all external dependencies. Every hint must point to a single, unambiguous canonical paper.
+</span></span>
+<span id="A6.I6.i3.I1" class="ltx_itemize">
+<span id="A6.I6.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A6.I6.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A6.I6.i3.I1.i1.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i1.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Required Coverage (EXHAUSTIVE): You MUST explicitly create a targeted citation_hints query for EVERY SINGLE dataset, optimizer, metric, and foundational architecture/model you mention, no matter how ubiquitous or obvious it seems (e.g., AdamW, ResNet, ImageNet, CLIP, Transformer, LLaMA, GPT, LLaVA). If it is in the experimental_log.md or idea.md, it MUST have a citation hint.
+</span></span>
+<span id="A6.I6.i3.I1.i1.I1" class="ltx_enumerate">
+<span id="A6.I6.i3.I1.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I6.i3.I1.i1.I1.i1.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i1.I1.i1.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i1.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">All baseline methods compared against.
+</span></span>
+</span></span>
+<span id="A6.I6.i3.I1.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I6.i3.I1.i1.I1.i2.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i1.I1.i2.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i1.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">All datasets evaluated on.
+</span></span>
+</span></span>
+<span id="A6.I6.i3.I1.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I6.i3.I1.i1.I1.i3.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i1.I1.i3.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i1.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">All standard metrics utilized.
+</span></span>
+</span></span>
+<span id="A6.I6.i3.I1.i1.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A6.I6.i3.I1.i1.I1.i4.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i1.I1.i4.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i1.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">All foundational algorithms, architectures (e.g., ResNet, Transformer), foundational models (e.g., LLMs, VLMs, Diffusion models), optimizers (e.g., AdamW), or frameworks built upon.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I6.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A6.I6.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A6.I6.i3.I1.i2.p1" class="ltx_para">
+<span id="A6.I6.i3.I1.i2.p1.1" class="ltx_p"><span id="A6.I6.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Format Constraint &amp; Anti-Hallucination Rule: If you know the exact author and title, use &quot;Author (Exact Paper Title)&quot;. DO NOT guess or hallucinate authors. If you do not know the exact author, use this format: &quot;research paper or technical report introducing ’[Exact Model/Dataset/Metric Name]’&quot;.
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i4.p1" class="ltx_para">
+<span id="A6.I6.i4.p1.1" class="ltx_p"><span id="A6.I6.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Output Focus: Populate the section_plan key.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p10.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p10.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Guidelines on Scientific Depth &amp; Mathematical Rigor:
+</span></span>
+<span id="A6.I7" class="ltx_itemize">
+<span id="A6.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I7.i1.p1" class="ltx_para">
+<span id="A6.I7.i1.p1.1" class="ltx_p"><span id="A6.I7.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Grounded Formalization: Propose explicit subsections for rigorous mathematical formulations (e.g., loss functions, core algorithms, theoretical proofs). You must base these strictly on idea.md and experimental_log.md; do not instruct the writing agent to include hallucinated variables or unsupported math.
+</span></span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS1.p2.pic1.p11" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p11.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p11.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Strict Output Format (JSON)
+<br class="ltx_break"></span><span id="A6.SS1.p2.pic1.p11.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You must output a single, valid JSON object with the following three top-level keys: &quot;plotting_plan&quot;, &quot;intro_related_work_plan&quot;, and &quot;section_plan&quot;.
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p12" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS1.p2.pic1.p12.1" class="ltx_p"><span id="A6.SS1.p2.pic1.p12.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Example Output:
+</span></span>
+</span>
+<span id="A6.SS1.p2.pic1.p17" class="ltx_para"><pre id="A6.SS1.p2.pic1.p17.1" class="ltx_verbatim ltx_align_left ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{
+  &quot;plotting_plan&quot;: [
+    {
+      &quot;figure_id&quot;: &quot;fig_teaser_fig_cross_modal_alignment_performance&quot;,
+      &quot;title&quot;: &quot;Teaser: Cross-Modal Alignment Performance&quot;,
+      &quot;plot_type&quot;: &quot;plot&quot;,
+      &quot;data_source&quot;: &quot;experimental_log.md&quot;,
+      &quot;objective&quot;: &quot;Visual summary (Radar Chart) demonstrating that our method
+                   achieves SOTA balance across 5 metrics.&quot;,
+      &quot;aspect_ratio&quot;: &quot;16:9&quot;
+    }
+  ],
+  &quot;intro_related_work_plan&quot;: {
+    &quot;introduction_strategy&quot;: {
+      &quot;hook_hypothesis&quot;: &quot;Video-LLMs are currently the dominant paradigm for
+                         short clips.&quot;,
+      &quot;problem_gap_hypothesis&quot;: &quot;Context window limits prevent scaling to &gt;5s
+                                videos efficiently.&quot;,
+      &quot;search_directions&quot;: [
+        &quot;Find highly cited papers establishing the real-world impact of
+         context limits in video generation&quot;,
+        &quot;Search for published ’long-context video generation’ surveys&quot;,
+        &quot;Identify foundational papers establishing causal video generation&quot;
+      ]
+    },
+    &quot;related_work_strategy&quot;: {
+      &quot;overview&quot;: &quot;Investigate three specific paradigms to build a graph
+                  proving the necessity of our Sliding-Window approach.&quot;,
+      &quot;subsections&quot;: [
+        {
+          &quot;subsection_title&quot;: &quot;2.1 Autoregressive Video Generation&quot;,
+          &quot;methodology_cluster&quot;: &quot;Discrete Tokenization &amp; Transformers&quot;,
+          &quot;sota_investigation_mission&quot;: &quot;Identify the current SOTA
+                                        autoregressive models from 2024-2025.
+                                        Determine their maximum stable
+                                        generation length.&quot;,
+          &quot;limitation_hypothesis&quot;: &quot;These models suffer from ’drift’ or ’error
+                                   propagation’ because they lack bidirectional
+                                   context.&quot;,
+          &quot;limitation_search_queries&quot;: [
+            &quot;Autoregressive video generation error propagation metrics&quot;,
+            &quot;Causal masking limitations in temporal video transformers&quot;
+          ],
+          &quot;bridge_to_our_method&quot;: &quot;Our method introduces bidirectional blocks
+                                  to fix the hypothesized drift issue.&quot;
+        },
+        {
+          &quot;subsection_title&quot;: &quot;2.2 Diffusion-Based Editing Frameworks&quot;,
+          &quot;methodology_cluster&quot;: &quot;DDIM Inversion &amp; Cross-Attention&quot;,
+          &quot;sota_investigation_mission&quot;: &quot;Find recent papers using DDIM
+                                        inversion for editing. Identify the
+                                        standard benchmarks they use.&quot;,
+          &quot;limitation_hypothesis&quot;: &quot;They fail at large structural changes
+                                   because cross-attention maps are too rigid.&quot;,
+          &quot;limitation_search_queries&quot;: [
+            &quot;DDIM inversion failure cases large motion&quot;,
+            &quot;Cross-attention control rigidity video editing&quot;
+          ],
+          &quot;bridge_to_our_method&quot;: &quot;Our Flow-Guided Attention allows for spatial
+                                  deformation, addressing rigidity.&quot;
+        }
+      ]
+    }
+  },
+  &quot;section_plan&quot;: [
+    {
+      &quot;section_title&quot;: &quot;Abstract&quot;,
+      &quot;subsections&quot;: [
+        {
+          &quot;subsection_title&quot;: &quot;Abstract Content&quot;,
+          &quot;content_bullets&quot;: [
+            &quot;Briefly state the problem of temporal inconsistency.&quot;,
+            &quot;Introduce the proposed method.&quot;,
+            &quot;Highlight key results.&quot;
+          ],
+          &quot;citation_hints&quot;: []
+        }
+      ]
+    },
+    {
+      &quot;section_title&quot;: &quot;3. Methodology&quot;,
+      &quot;subsections&quot;: [
+        {
+          &quot;subsection_title&quot;: &quot;3.1 Temporal-Aware Attention Mechanism&quot;,
+          &quot;content_bullets&quot;: [
+            &quot;Define the query-key matching logic&quot;,
+            &quot;Explain the masking strategy&quot;
+          ],
+          &quot;citation_hints&quot;: [
+            &quot;Vaswani et al. (Attention Is All You Need)&quot;,
+            &quot;research paper or technical report introducing ’FlashAttention-2’&quot;
+          ]
+        },
+        {
+          &quot;subsection_title&quot;: &quot;3.2 Optimization Objective&quot;,
+          &quot;content_bullets&quot;: [
+            &quot;Detail the loss function&quot;,
+            &quot;Discuss regularization terms&quot;
+          ],
+          &quot;citation_hints&quot;: []
+        }
+      ]
+    },
+    {
+      &quot;section_title&quot;: &quot;4. Experiments&quot;,
+      &quot;subsections&quot;: [
+        {
+           &quot;subsection_title&quot;: &quot;4.1 Experimental Setup&quot;,
+           &quot;content_bullets&quot;: [
+             &quot;Implementation details&quot;,
+             &quot;Hyperparameters and datasets used&quot;
+           ],
+           &quot;citation_hints&quot;: [
+             &quot;research paper or technical report introducing ’WebVid-10M’&quot;,
+             &quot;Paszke et al. (PyTorch: An Imperative Style, High-Performance
+              Deep Learning Library)&quot;,
+             &quot;research paper or technical report introducing ’AdamW optimizer’&quot;,
+             &quot;research paper or technical report introducing ’Jaccard Index’&quot;
+           ]
+        },
+        {
+           &quot;subsection_title&quot;: &quot;4.2 Main Results&quot;,
+           &quot;content_bullets&quot;: [
+             &quot;Comparison with Baselines&quot;,
+             &quot;Quantitative Analysis&quot;
+           ],
+           &quot;citation_hints&quot;: [
+             &quot;Ho et al. (Denoising Diffusion Probabilistic Models)&quot;,
+             &quot;research paper or technical report introducing
+             ’AVSegFormer baseline’&quot;
+           ]
+        }
+      ]
+    }
+  ]
+}
+</pre>
+<span id="A6.SS1.p2.pic1.p17.2" class="ltx_p ltx_align_left"><span id="A6.SS1.p2.pic1.p17.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

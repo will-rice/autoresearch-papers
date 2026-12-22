@@ -1,0 +1,50 @@
+<svg id="A6.F11.pic1" class="ltx_picture ltx_figure_panel" height="391.62" overflow="visible" version="1.1" viewbox="0 0 676.77 391.62" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,391.62) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 391.62 L 676.77 391.62 L 676.77 0 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 370.46 L 675.66 370.46 L 675.66 1.11 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.2 377.93)"><foreignobject style="--ltx-fo-width:44.68em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="618.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F11.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.68em;">
+<span id="A6.F11.pic1.1.1" class="ltx_p"><span id="A6.F11.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">GRM Novelty Score Assessment Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.2 11.65)"><foreignobject style="--ltx-fo-width:55.98em;--ltx-fo-height:25.35em;--ltx-fo-depth:0.18em;font-size:10pt;" height="353.19" overflow="visible" transform="matrix(1 0 0 -1 0 350.73)" width="774.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F11.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:55.98em;">
+<span id="A6.F11.pic1.2.1" class="ltx_p"><span id="A6.F11.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">You are a patent examination expert, please evaluate the &quot;novelty of the scientific idea&quot; for the following ideas.
+</span></span>
+<span id="A6.F11.pic1.2.2" class="ltx_p"><span id="A6.F11.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">You MUST output your result in valid JSON format only.
+</span></span>
+<span id="A6.F11.pic1.2.3" class="ltx_p"><span id="A6.F11.pic1.2.3.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Idea content<span id="A6.F11.pic1.2.3.1.1" class="ltx_text ltx_font_medium">:
+</span></span></span>
+<span id="A6.F11.pic1.2.4" class="ltx_p"><span id="A6.F11.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">{idea.text}
+</span></span>
+<span id="A6.F11.pic1.2.5" class="ltx_p"><span id="A6.F11.pic1.2.5.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Rating criteria<span id="A6.F11.pic1.2.5.1.1" class="ltx_text ltx_font_medium">:
+</span></span></span>
+<span id="A6.F11.pic1.2.6" class="ltx_p"><span id="A6.F11.pic1.2.6.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Novelty(1-5) definition<span id="A6.F11.pic1.2.6.1.1" class="ltx_text ltx_font_medium">: How original and innovative the idea is compared to existing research.
+</span></span></span>
+<span id="A6.I6" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A6.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i1.p1" class="ltx_para">
+<span id="A6.I6.i1.p1.1" class="ltx_p"><span id="A6.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">5: Extremely novel and groundbreaking. The idea introduces new, unexplored concepts or radically shifts the direction of the field.
+</span></span>
+</span></span>
+<span id="A6.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i2.p1" class="ltx_para">
+<span id="A6.I6.i2.p1.1" class="ltx_p"><span id="A6.I6.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">4: Highly original. The idea is new and innovative but may still be building upon existing concepts or research.
+</span></span>
+</span></span>
+<span id="A6.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i3.p1" class="ltx_para">
+<span id="A6.I6.i3.p1.1" class="ltx_p"><span id="A6.I6.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">3: Moderately original. The idea brings some new insights but is similar to existing work or follows well-established concepts.
+</span></span>
+</span></span>
+<span id="A6.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i4.p1" class="ltx_para">
+<span id="A6.I6.i4.p1.1" class="ltx_p"><span id="A6.I6.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">2: Slightly original. The idea offers minor variations or incremental improvements to existing research but lacks substantial novelty.
+</span></span>
+</span></span>
+<span id="A6.I6.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I6.i5.p1" class="ltx_para">
+<span id="A6.I6.i5.p1.1" class="ltx_p"><span id="A6.I6.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">1: Not original. The idea closely resembles existing research with little to no innovation.
+</span></span>
+</span></span>
+</span>
+<span id="A6.F11.pic1.2.7" class="ltx_p"><span id="A6.F11.pic1.2.7.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Output Format<span id="A6.F11.pic1.2.7.1.1" class="ltx_text ltx_font_medium">:
+</span></span></span>
+<span id="A6.F11.pic1.2.8" class="ltx_p"><span id="A6.F11.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">{{&quot;novelty_score&quot;: &lt;decimal number between 1 and 5&gt;
+}}
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,114 @@
+<svg id="A6.SS3.p5.pic1" class="ltx_picture" height="681.96" overflow="visible" version="1.1" viewbox="0 0 676.77 681.96" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,681.96) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#EBD1A7;" fill="#EBD1A7" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.84 L 0 677.12 C 0 679.8 2.17 681.96 4.84 681.96 L 671.93 681.96 C 674.6 681.96 676.77 679.8 676.77 677.12 L 676.77 4.84 C 676.77 2.17 674.6 0 671.93 0 L 4.84 0 C 2.17 0 0 2.17 0 4.84 Z" /></g><g style="--ltx-fill-color:#FEF5E7;" fill="#FEF5E7" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.84 L 0.69 661.64 L 676.08 661.64 L 676.08 4.84 C 676.08 2.55 674.22 0.69 671.93 0.69 L 4.84 0.69 C 2.55 0.69 0.69 2.55 0.69 4.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 668.69)"><foreignobject style="--ltx-fo-width:44.17em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="611.19"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS3.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.17em;">
+<span id="A6.SS3.p5.pic1.1.1" class="ltx_p"><span id="A6.SS3.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">SxS Literature Review Quality</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 15.7)"><foreignobject style="--ltx-fo-width:49.78em;--ltx-fo-height:45.8em;--ltx-fo-depth:0.2em;font-size:10pt;" height="636.47" overflow="visible" transform="matrix(1 0 0 -1 0 633.71)" width="688.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A6.SS3.p5.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:49.78em;">
+<span id="A6.SS3.p5.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS3.p5.pic1.p1.1" class="ltx_p"><span id="A6.SS3.p5.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are an expert AI researcher and reviewer for top-tier machine learning conferences (e.g., CVPR, NeurIPS, ICLR).</span>
+<br class="ltx_break"></span>
+</span>
+<span id="A6.SS3.p5.pic1.p6" class="ltx_para">
+<span id="A6.SS3.p5.pic1.p6.1" class="ltx_p ltx_align_left"><span id="A6.SS3.p5.pic1.p6.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Your task is to perform a Side-by-Side (SxS) comparison of the literature review sections (Introduction and Related Work) between two academic papers.
+</span></span>
+</span>
+<span id="A6.SS3.p5.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS3.p5.pic1.p2.1" class="ltx_p"><span id="A6.SS3.p5.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The ordering of the papers is arbitrary and does not indicate quality. Evaluate each paper independently before comparing them.</span>
+<br class="ltx_break"><span id="A6.SS3.p5.pic1.p2.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Do not base your decision solely on length or verbosity.
+</span></span>
+</span>
+<span id="A6.SS3.p5.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS3.p5.pic1.p3.1" class="ltx_p"><span id="A6.SS3.p5.pic1.p3.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Critical Evaluation Criteria</span><span id="A6.SS3.p5.pic1.p3.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49" class="ltx_enumerate">
+<span id="A6.I49.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A6.I49.i1.p1" class="ltx_para">
+<span id="A6.I49.i1.p1.1" class="ltx_p"><span id="A6.I49.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Problem Framing And Motivation</span><span id="A6.I49.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49.i1.I1" class="ltx_itemize">
+<span id="A6.I49.i1.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i1.I0.i1.p1" class="ltx_para">
+<span id="A6.I49.i1.I0.i1.p1.1" class="ltx_p"><span id="A6.I49.i1.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Which paper introduces the research problem more clearly?
+</span></span>
+</span></span>
+<span id="A6.I49.i1.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i1.I0.i2.p1" class="ltx_para">
+<span id="A6.I49.i1.I0.i2.p1.1" class="ltx_p"><span id="A6.I49.i1.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Does the introduction explain the importance of the problem and the gap in existing work?
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I49.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A6.I49.i2.p1" class="ltx_para">
+<span id="A6.I49.i2.p1.1" class="ltx_p"><span id="A6.I49.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Coverage Of Prior Work</span><span id="A6.I49.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49.i2.I1" class="ltx_itemize">
+<span id="A6.I49.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i2.I0.i1.p1" class="ltx_para">
+<span id="A6.I49.i2.I0.i1.p1.1" class="ltx_p"><span id="A6.I49.i2.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Which paper provides a more complete and relevant overview of prior research?
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I49.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A6.I49.i3.p1" class="ltx_para">
+<span id="A6.I49.i3.p1.1" class="ltx_p"><span id="A6.I49.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Organization And Synthesis</span><span id="A6.I49.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49.i3.I1" class="ltx_itemize">
+<span id="A6.I49.i3.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i3.I0.i1.p1" class="ltx_para">
+<span id="A6.I49.i3.I0.i1.p1.1" class="ltx_p"><span id="A6.I49.i3.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Which paper organizes related work more effectively (e.g., grouping by themes or approaches)?
+</span></span>
+</span></span>
+<span id="A6.I49.i3.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i3.I0.i2.p1" class="ltx_para">
+<span id="A6.I49.i3.I0.i2.p1.1" class="ltx_p"><span id="A6.I49.i3.I0.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Does it synthesize prior work rather than simply listing papers?
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I49.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A6.I49.i4.p1" class="ltx_para">
+<span id="A6.I49.i4.p1.1" class="ltx_p"><span id="A6.I49.i4.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Positioning Of The Contribution</span><span id="A6.I49.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49.i4.I1" class="ltx_itemize">
+<span id="A6.I49.i4.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i4.I0.i1.p1" class="ltx_para">
+<span id="A6.I49.i4.I0.i1.p1.1" class="ltx_p"><span id="A6.I49.i4.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Which paper more clearly explains how its approach differs from existing methods?
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A6.I49.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A6.I49.i5.p1" class="ltx_para">
+<span id="A6.I49.i5.p1.1" class="ltx_p"><span id="A6.I49.i5.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Writing Quality And Readability</span><span id="A6.I49.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+</span></span>
+<span id="A6.I49.i5.I1" class="ltx_itemize">
+<span id="A6.I49.i5.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I49.i5.I0.i1.p1" class="ltx_para">
+<span id="A6.I49.i5.I0.i1.p1.1" class="ltx_p"><span id="A6.I49.i5.I0.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Which literature review is clearer, more concise, and easier to follow?
+</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span>
+<span id="A6.SS3.p5.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS3.p5.pic1.p4.1" class="ltx_p"><span id="A6.SS3.p5.pic1.p4.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Output Format
+<br class="ltx_break"></span></span>
+</span>
+<span id="A6.SS3.p5.pic1.p7" class="ltx_para">
+<span id="A6.SS3.p5.pic1.p7.1" class="ltx_p ltx_align_left"><span id="A6.SS3.p5.pic1.p7.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Return a valid JSON object with the following schema:
+</span></span><pre id="A6.SS3.p5.pic1.p7.2" class="ltx_verbatim ltx_align_left ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">‘‘‘json
+{
+  &quot;paper_1_analysis&quot;: &quot;analysis of paper 1&quot;,
+  &quot;paper_2_analysis&quot;: &quot;analysis of paper 2&quot;,
+  &quot;comparison_justification&quot;: &quot;comparison reasoning&quot;,
+  &quot;winner&quot;: &quot;winner of your choice&quot;
+}
+‘‘‘
+</pre>
+</span>
+<span id="A6.SS3.p5.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A6.SS3.p5.pic1.p5.1" class="ltx_p"><span id="A6.SS3.p5.pic1.p5.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The &quot;winner&quot; field must be exactly one of: &quot;paper_1&quot;, &quot;paper_2&quot;, or &quot;tie&quot;.
+
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
