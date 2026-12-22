@@ -13,7 +13,7 @@ The 30 most recent of 779 papers. Every paper is listed in [papers.csv](papers.c
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| 2026-12-18T19:52:36+00:00 | arxiv:2612.31572v1 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572v1)                                                                | arxiv  |
+| 2026-12-18T19:52:36+00:00 | arxiv:2612.31572v1 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](papers/arxiv-2612-31572v1--6441ce860a49.md)                                                        | arxiv  |
 | 2026-12-18T08:47:09+00:00 | arxiv:2612.30312v1 | [Guiding ML Research Agents through Effect Prediction and Observation](papers/arxiv-2612-30312v1--2a6e123ec660.md)                                                         | arxiv  |
 | 2026-12-17T23:36:22+00:00 | arxiv:2612.29781v1 | [Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](papers/arxiv-2612-29781v1--a3f6fed85527.md)                                     | arxiv  |
 | 2026-12-17T00:40:11+00:00 | arxiv:2612.27692v1 | [PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](papers/arxiv-2612-27692v1--73e4cf022c84.md)                                                     | arxiv  |
