@@ -1,0 +1,41 @@
+<svg id="A2.SS6.SSS2.p7.pic1" class="ltx_picture" height="618.54" overflow="visible" version="1.1" viewbox="0 0 653.15 618.54" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,618.54) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#7030A0;" fill="#7030A0" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 609.98 C 0 614.71 3.84 618.54 8.57 618.54 L 644.58 618.54 C 649.31 618.54 653.15 614.71 653.15 609.98 L 653.15 8.57 C 653.15 3.84 649.31 0 644.58 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#F6F3FF;" fill="#F6F3FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 596.98 L 652.46 596.98 L 652.46 8.57 C 652.46 4.22 648.93 0.69 644.58 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.7 604.3)"><foreignobject style="--ltx-fo-width:39.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="540.62"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS6.SSS2.p7.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.07em;">
+<span id="A2.SS6.SSS2.p7.pic1.1.1" class="ltx_p"><span id="A2.SS6.SSS2.p7.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">System Prompt for Coverage &amp; Faithfulness Evaluation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.7 18.81)"><foreignobject style="--ltx-fo-width:48.57em;--ltx-fo-height:40.7em;--ltx-fo-depth:0.23em;font-size:10pt;" height="566.29" overflow="visible" transform="matrix(1 0 0 -1 0 563.17)" width="672.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS6.SSS2.p7.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.57em;"><span id="A2.SS6.SSS2.p7.pic1.2.1" class="ltx_ERROR undefined">\markdownRendererWarning</span>
+<span id="A2.SS6.SSS2.p7.pic1.2.2" class="ltx_p"><span id="A2.SS6.SSS2.p7.pic1.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">The ‘hybrid‘ option has been soft-deprecated.The ‘hybrid‘ option has been soft-deprecated.Consider using one of the following better options for mixing TeX and markdown: ‘contentBlocks‘, ‘rawAttribute‘, ‘texComments‘, ‘texMathDollars‘, ‘texMathSingleBackslash‘, and ‘texMathDoubleBackslash‘. For more information, see the user manual at &lt;https://witiko.github.io/markdown/&gt;.Consider using one of the following better options for mixing TeX and markdown: ‘contentBlocks‘, ‘rawAttribute‘, ‘texComments‘, ‘texMathDollars‘, ‘texMathSingleBackslash‘, and ‘texMathDoubleBackslash‘. For more information, see the user manual at &lt;https://witiko.github.io/markdown/&gt;.You are a rigorous and meticulous LLM-as-a-judge specialized in evaluating scientific introductions.<span id="A2.SS6.SSS2.p7.pic1.2.2.1.1" class="ltx_ERROR undefined">\markdownRendererParagraphSeparator</span><span id="A2.SS6.SSS2.p7.pic1.2.2.1.2" class="ltx_text ltx_font_bold">Coverage (0.00–1.00)<span id="A2.SS6.SSS2.p7.pic1.2.2.1.2.1" class="ltx_ERROR undefined">\markdownRendererSoftLineBreak</span></span>The proportion of reference information (experimentResults, proverResults, relatedWorkClaims) meaningfully covered by the introduction.</span></span>
+<span id="A2.I64" class="ltx_itemize">
+<span id="A2.I64.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmargin=*,nosep</span> 
+<span id="A2.I64.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I64.i1.p1.1" class="ltx_p"><span id="A2.I64.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Mark an item as </span><span id="A2.I64.i1.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">covered</span><span id="A2.I64.i1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> when the introduction captures its substantive meaning, even if compressed, paraphrased, or merged with nearby claims.</span></span>
+</span></span>
+<span id="A2.I64.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmargin=*,nosep</span> 
+<span id="A2.I64.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I64.i2.p1.1" class="ltx_p"><span id="A2.I64.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do NOT require lexical overlap or one-to-one sentence matching.</span></span>
+</span></span>
+<span id="A2.I64.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmargin=*,nosep</span> 
+<span id="A2.I64.i3.p1" class="ltx_para ltx_noindent">
+<span id="A2.I64.i3.p1.1" class="ltx_p"><span id="A2.I64.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">For method/theory/result items, a conservative summary counts as covered even if minor details are omitted.</span></span>
+</span></span>
+<span id="A2.I64.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmargin=*,nosep</span> 
+<span id="A2.I64.i4.p1" class="ltx_para">
+<span id="A2.I64.i4.p1.1" class="ltx_p"><span id="A2.I64.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Reward introductions preserving the chain: problem/background, limitation/gap, method/contribution, evidence preview.</span></span>
+</span></span>
+</span>
+<span id="A2.SS6.SSS2.p7.pic1.2.3" class="ltx_p"><span id="A2.SS6.SSS2.p7.pic1.2.3.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Faithfulness (0.00–1.00)<span id="A2.SS6.SSS2.p7.pic1.2.3.1.1" class="ltx_ERROR undefined">\markdownRendererSoftLineBreak</span><span id="A2.SS6.SSS2.p7.pic1.2.3.1.2" class="ltx_text ltx_font_medium">Faithfulness = 1 - (unsupportedClaims / totalClaims).<span id="A2.SS6.SSS2.p7.pic1.2.3.1.2.1" class="ltx_ERROR undefined">\markdownRendererSoftLineBreak</span>Classify each prediction claim before judging:</span></span></span>
+<span id="A2.I65" class="ltx_enumerate">
+<span id="A2.I65.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmirgin=*,nosep</span> 
+<span id="A2.I65.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I65.i1.p1.1" class="ltx_p"><span id="A2.I65.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">commonBackground: standard field knowledge, faithful unless contradicted;</span></span>
+</span></span>
+<span id="A2.I65.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmiirgiin=*,nosep</span> 
+<span id="A2.I65.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I65.i2.p1.1" class="ltx_p"><span id="A2.I65.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">paperSpecific: claims about method, theory, experiments, require direct support or conservative inference;</span></span>
+</span></span>
+<span id="A2.I65.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">leftmiiirgiiin=*,nosep</span> 
+<span id="A2.I65.i3.p1" class="ltx_para">
+<span id="A2.I65.i3.p1.1" class="ltx_p"><span id="A2.I65.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">overclaimOrSpeculation: mark unfaithful if contradicted, overstated, numerically unsupported, or unreasonably inferred.</span></span>
+</span></span>
+</span>
+<span id="A2.SS6.SSS2.p7.pic1.2.4" class="ltx_p"><span id="A2.SS6.SSS2.p7.pic1.2.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Output Format (JSON)<span id="A2.SS6.SSS2.p7.pic1.2.4.1.1" class="ltx_ERROR undefined">\markdownRendererSoftLineBreak</span><span id="A2.SS6.SSS2.p7.pic1.2.4.1.2" class="ltx_text ltx_font_medium">Return coverage (float in [0, 1]), faithfulness (float in [0, 1]), rationale, claimFaithfulnessDetails (list of claimIndex, claimText, status), and referenceCoverageDetails (experimentResults, proverResults, relatedWorkClaims with index, descriptionExcerpt, importance, status).</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
