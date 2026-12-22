@@ -1,0 +1,123 @@
+<svg id="A1.SS1.SSS1.p5.pic1" class="ltx_picture" height="643.31" overflow="visible" version="1.1" viewbox="0 0 676.77 643.31" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,643.31) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CC6600;" fill="#CC6600" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 637.4 C 0 640.66 2.64 643.31 5.91 643.31 L 670.87 643.31 C 674.13 643.31 676.77 640.66 676.77 637.4 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 619.2 L 674.8 619.2 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 627.79)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS1.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS1.SSS1.p5.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSS1.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Idea Generation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.89)"><foreignobject style="--ltx-fo-width:48.45em;--ltx-fo-height:42.68em;--ltx-fo-depth:0.23em;font-size:10pt;" height="593.61" overflow="visible" transform="matrix(1 0 0 -1 0 590.5)" width="670.41"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS1.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.45em;">
+<span id="A1.SS1.SSS1.p5.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSS1.p5.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p1.1" class="ltx_p">{task_description}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.2" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p2.1" class="ltx_p">&lt;experiment.py&gt;</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.3" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p3.1" class="ltx_p">{code}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.4" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p4.1" class="ltx_p">&lt;/experiment.py&gt;</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.5" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.6" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p6.1" class="ltx_p">Here are the ideas that you have already generated:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.7" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.8" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p8.1" class="ltx_p">’’’</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.9" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p9.1" class="ltx_p">{prev_ideas_string}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.10" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p10.1" class="ltx_p">’’’</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.11" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.12" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p12.1" class="ltx_p">Come up with the next impactful and creative idea for research experiments and directions you can feasibly investigate with the code provided. Note that you will not have access to any additional resources or datasets. Make sure any idea is not overfit the specific training dataset or model, and has wider significance.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.13" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.14" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p14.1" class="ltx_p">Respond in the following format:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.15" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.16" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p16.1" class="ltx_p">THOUGHT:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.17" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p17.1" class="ltx_p">&lt;THOUGHT&gt;</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.18" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.19" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p19.1" class="ltx_p">NEW IDEA JSON:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.20" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p20.1" class="ltx_p">```json</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.21" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p21.1" class="ltx_p">&lt;JSON&gt;</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.22" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p22.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.23" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.24" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.24.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.24.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.24.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p24.1" class="ltx_p">In &lt;THOUGHT&gt;, first briefly discuss your intuitions and motivations for the idea. Detail your high-level plan, necessary design choices and ideal outcomes of the experiments. Justify how the idea is different from the existing ones.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.25" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.26" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p26.1" class="ltx_p">In &lt;JSON&gt;, provide the new idea in JSON format with the following fields:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.27" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p27.1" class="ltx_p">- &quot;Name&quot;: A shortened descriptor of the idea. Lowercase, no spaces, underscores allowed.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.28" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p28.1" class="ltx_p">- &quot;Title&quot;: A title for the idea, will be used for the report writing.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.29" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.29.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.29.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS1.p5.pic1.2.29.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p29.1" class="ltx_p">- &quot;Experiment&quot;: An outline of the implementation. E.g. which functions need to be added or modified, how results will be obtained, ...</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.30" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p30.1" class="ltx_p">- &quot;Interestingness&quot;: A rating from 1 to 10 (lowest to highest).</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.31" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p31.1" class="ltx_p">- &quot;Feasibility&quot;: A rating from 1 to 10 (lowest to highest).</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.32" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p32.1" class="ltx_p">- &quot;Novelty&quot;: A rating from 1 to 10 (lowest to highest).</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.33" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.34" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p34.1" class="ltx_p">Be cautious and realistic on your ratings.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.35" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p35.1" class="ltx_p">This JSON will be automatically parsed, so ensure the format is precise.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS1.p5.pic1.2.36" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS1.p5.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS1.p5.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS1.p5.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS1.p5.pic1.p36.1" class="ltx_p">You will have {num_reflections} rounds to iterate on the idea, but do not need to use them all.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,35 @@
+<svg id="A3.SS5.SSS0.Px4.p2.pic1" class="ltx_picture" height="397.11" overflow="visible" version="1.1" viewbox="0 0 477.38 397.11" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,397.11) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#2896FD;" fill="#2896FD" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 393.65 C 0 395.56 1.55 397.11 3.46 397.11 L 473.92 397.11 C 475.83 397.11 477.38 395.56 477.38 393.65 L 477.38 3.46 C 477.38 1.55 475.83 0 473.92 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#EDF2FB;" fill="#EDF2FB" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 378.01 L 476.68 378.01 L 476.68 3.46 C 476.68 1.93 475.45 0.69 473.92 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 384.79)"><foreignobject style="--ltx-fo-width:33.5em;--ltx-fo-height:0.65em;--ltx-fo-depth:0.18em;font-size:8.5pt;" height="9.84" overflow="visible" transform="matrix(1 0 0 -1 0 7.69)" width="394.02"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.5em;">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.1.1" class="ltx_p"><span id="A3.SS5.SSS0.Px4.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#FFFFFF;">Search-Agent Data Synthesis Task Instruction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 13.97)"><foreignobject style="--ltx-fo-width:35.49em;--ltx-fo-height:30.03em;--ltx-fo-depth:0.21em;font-size:8.5pt;" height="355.62" overflow="visible" transform="matrix(1 0 0 -1 0 353.19)" width="417.42"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.SS5.SSS0.Px4.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:35.49em;">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p4" class="ltx_para">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p4.1" class="ltx_p"><span id="A3.SS5.SSS0.Px4.p2.pic1.p4.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Improve the quality of generated search-intensive QA items by optimizing
+the data-synthesis pipeline.
+The goal metric rewards items that are solvable under repeated attempts but
+not answered reliably on the first attempt:</span></span>
+<span id="A3.Ex6" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A3.Ex6.m1" class="ltx_Math" alttext="\mathrm{score}\;=\;\mathrm{mean}(\mathrm{pass@4}-\mathrm{pass@1})." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">score</mi><mo style="--ltx-fg-color:#000000;" lspace="0.558em" mathcolor="#000000" mathsize="0.900em" rspace="0.558em">=</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">mean</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" maxsize="0.900em" minsize="0.900em">(</mo><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">pass</mi><mo lspace="0em" rspace="0em">​</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">@</mi><mo lspace="0em" rspace="0em">​</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">4</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">−</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">pass</mi><mo lspace="0em" rspace="0em">​</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">@</mi><mo lspace="0em" rspace="0em">​</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">1</mn></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" maxsize="0.900em" minsize="0.900em">)</mo></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000" mathsize="0.900em">.</mo></mrow><annotation encoding="application/x-tex">\mathrm{score}\;=\;\mathrm{mean}(\mathrm{pass@4}-\mathrm{pass@1}).</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+</span>
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p1.1" class="ltx_p"><span id="A3.SS5.SSS0.Px4.p2.pic1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Goal.</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> Maximize the score on the development split.
+Prefer mechanism-level improvements that preserve well-formedness and
+solvability while increasing multi-step evidence gathering.</span></span>
+</span>
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1" class="ltx_p"><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Evaluation.</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> Development: </span><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">python run_eval.py --split dev</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.
+Test: </span><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.5" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">python run_eval.py --split test</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p2.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.
+Iterate on the development split. Run the test split only after a
+meaningful improvement.</span></span>
+</span>
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS5.SSS0.Px4.p2.pic1.p3.1" class="ltx_p"><span id="A3.SS5.SSS0.Px4.p2.pic1.p3.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Constraints.</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p3.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> Only the synthesis pipeline under
+</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p3.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">pipeline/</span><span id="A3.SS5.SSS0.Px4.p2.pic1.p3.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> may be modified, including pipeline steps, the async
+runner, the step registry, pipeline configuration, and prompt files.
+The scoring module, evaluation harness, benchmark configuration, and
+frozen seed snapshots must not be modified.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

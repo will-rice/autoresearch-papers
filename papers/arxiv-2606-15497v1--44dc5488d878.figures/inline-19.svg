@@ -1,0 +1,202 @@
+<svg id="A1.SS2.SSS8.p7.pic1" class="ltx_picture" height="859.17" overflow="visible" version="1.1" viewbox="0 0 676.77 859.17" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,859.17) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CC6600;" fill="#CC6600" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 853.26 C 0 856.52 2.64 859.17 5.91 859.17 L 670.87 859.17 C 674.13 859.17 676.77 856.52 676.77 853.26 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 835.05 L 674.8 835.05 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 843.65)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.SSS8.p7.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS2.SSS8.p7.pic1.1.1" class="ltx_p"><span id="A1.SS2.SSS8.p7.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Example Stage 1 summary</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.89)"><foreignobject style="--ltx-fo-width:48.45em;--ltx-fo-height:58.28em;--ltx-fo-depth:0.23em;font-size:10pt;" height="809.47" overflow="visible" transform="matrix(1 0 0 -1 0 806.36)" width="670.41"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.SSS8.p7.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.45em;">
+<span id="A1.SS2.SSS8.p7.pic1.2.1" class="ltx_p"><span id="A1.SS2.SSS8.p7.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p1.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.2" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.2.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.2.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.2.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p2.1" class="ltx_p">  &quot;Experiment_description&quot;: &quot;The experiments implement and evaluate Attribute-Jacobian Regularization (AJR) to address spurious correlations in models trained on a Colored-MNIST dataset. Different nodes compare AJR against Empirical Risk Minimization (ERM) to assess robustness and fairness improvements.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.3" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p3.1" class="ltx_p">  &quot;Significance&quot;: &quot;These experiments are crucial in understanding how AJR can improve model robustness to spurious correlations, a common problem in machine learning. The findings suggest that AJR can enhance worst-group accuracy, indicating better fairness and reduced reliance on non-causal features, with potential implications for more equitable AI systems.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.4" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.4.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.4.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.4.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p4.1" class="ltx_p">  &quot;Description&quot;: &quot;The experiments involve training simple CNN models on a Colored-MNIST dataset with AJR applied to penalize the model’s sensitivity to color augmentations. This regularization aims to reduce reliance on spurious correlations by incorporating a term \u03bb\u2016\u2202\u2113/\u2202\u03b1\u2016\u00b2 into the loss function. The performance is evaluated using standard accuracy and worst-group accuracy metrics.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.5" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p5.1" class="ltx_p">  &quot;List_of_included_plots&quot;: [</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.6" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p6.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.7" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.7.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p7.1" class="ltx_p">      &quot;path&quot;: &quot;experiments/2025-08-03_14-36-08_attribute_jacobian_regularization_attempt_0/logs/0-run/experiment_results/experiment_c6f4e1559a5f4c58a034b1c50d4ca4b8_proc_206780/colored_mnist_group_analysis.png&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.8" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.8.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p8.1" class="ltx_p">      &quot;description&quot;: &quot;The per-group accuracy plot shows significant improvements in accuracy consistency across digit-color combinations, though some groups remain challenging.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.9" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.9.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.9.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.9.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p9.1" class="ltx_p">      &quot;analysis&quot;: &quot;This plot demonstrates AJR’s ability to improve fairness across different groups, though dataset imbalance may still affect performance.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.10" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p10.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.11" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p11.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.12" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p12.1" class="ltx_p">      &quot;path&quot;: &quot;experiments/2025-08-03_14-36-08_attribute_jacobian_regularization_attempt_0/logs/0-run/experiment_results/experiment_c6f4e1559a5f4c58a034b1c50d4ca4b8_proc_206780/colored_mnist_ajr_effect.png&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.13" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.13.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p13.1" class="ltx_p">      &quot;description&quot;: &quot;AJR regularization impact plot shows improved worst-group accuracy and reduced performance gap between standard and worst-group accuracies.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.14" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.14.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.14.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.14.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p14.1" class="ltx_p">      &quot;analysis&quot;: &quot;This plot confirms that AJR effectively increases model robustness to spurious correlations over time.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.15" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p15.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.16" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p16.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.17" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.17.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.17.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.17.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p17.1" class="ltx_p">      &quot;path&quot;: &quot;experiments/2025-08-03_14-36-08_attribute_jacobian_regularization_attempt_0/logs/0-run/experiment_results/experiment_d1b529dfdf8c4ea6966b4b9af7112c94_proc_206782/colored_mnist_combined_metrics_comparison.png&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.18" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.18.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.18.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.18.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p18.1" class="ltx_p">      &quot;description&quot;: &quot;Training loss curves for ERM and AJR show similar convergence, indicating AJR does not add significant optimization difficulty.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.19" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.19.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.19.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.19.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p19.1" class="ltx_p">      &quot;analysis&quot;: &quot;This plot suggests that AJR is computationally feasible and does not impede model training efficiency.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.20" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p20.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.21" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p21.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.22" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.22.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.22.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.22.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p22.1" class="ltx_p">      &quot;path&quot;: &quot;experiments/2025-08-03_14-36-08_attribute_jacobian_regularization_attempt_0/logs/0-run/experiment_results/experiment_d1b529dfdf8c4ea6966b4b9af7112c94_proc_206782/colored_mnist_ajr_results.png&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.23" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.23.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.23.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.23.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p23.1" class="ltx_p">      &quot;description&quot;: &quot;Validation loss shows AJR initially higher but eventually comparable to ERM, indicating potential need for more epochs.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.24" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.24.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.24.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.24.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p24.1" class="ltx_p">      &quot;analysis&quot;: &quot;AJR’s potential requirement for longer training suggests the need for careful tuning and experimentation.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.25" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p25.1" class="ltx_p">    }</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.26" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p26.1" class="ltx_p">  ],</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.27" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p27.1" class="ltx_p">  &quot;Key_numerical_results&quot;: [</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.28" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p28.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.29" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p29.1" class="ltx_p">      &quot;result&quot;: 0.906,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.30" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.30.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.30.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.30.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p30.1" class="ltx_p">      &quot;description&quot;: &quot;Validation accuracy for AJR implementation in Node c6f4e1559a5f4c58a034b1c50d4ca4b8.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.31" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.31.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p31.1" class="ltx_p">      &quot;analysis&quot;: &quot;AJR achieves high validation accuracy, showing its effectiveness in learning despite spurious correlations.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.32" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p32.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.33" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p33.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.34" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p34.1" class="ltx_p">      &quot;result&quot;: 0.6957,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.35" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p35.1" class="ltx_p">      &quot;description&quot;: &quot;Worst-group accuracy for AJR in Node c6f4e1559a5f4c58a034b1c50d4ca4b8.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.36" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.36.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.36.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.36.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p36.1" class="ltx_p">      &quot;analysis&quot;: &quot;Significant improvement in worst-group accuracy highlights AJR’s strength in addressing fairness issues.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.37" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p37.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.38" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p38.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.39" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p39.1" class="ltx_p">      &quot;result&quot;: 0.9485,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.40" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p40.1" class="ltx_p">      &quot;description&quot;: &quot;Worst-group accuracy for AJR in Node d1b529dfdf8c4ea6966b4b9af7112c94.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.41" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.41.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.41.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.41.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p41.1" class="ltx_p">      &quot;analysis&quot;: &quot;Performance indicates AJR’s potential variability in effectiveness, suggesting importance of hyper-parameter tuning.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.42" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p42.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.43" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p43.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.44" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p44.1" class="ltx_p">      &quot;result&quot;: 0.9555,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.45" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p45.1" class="ltx_p">      &quot;description&quot;: &quot;Worst-group accuracy for AJR in Node 707e4d07e5e440cc8d8cc48630f8e542.&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.46" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS8.p7.pic1.2.46.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p46.1" class="ltx_p">      &quot;analysis&quot;: &quot;Higher worst-group accuracy reinforces AJR’s potential to improve robustness in certain settings.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.47" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p47.1" class="ltx_p">    }</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.48" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p48.1" class="ltx_p">  ]</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS8.p7.pic1.2.49" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS8.p7.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS8.p7.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS8.p7.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS8.p7.pic1.p49.1" class="ltx_p">}</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

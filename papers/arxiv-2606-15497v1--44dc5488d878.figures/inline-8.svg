@@ -1,0 +1,1023 @@
+<svg id="A1.SS1.SSS2.p2.pic1" class="ltx_picture" height="4925.17" overflow="visible" version="1.1" viewbox="0 0 676.77 4925.17" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,4925.17) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CC6600;" fill="#CC6600" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 4919.26 C 0 4922.52 2.64 4925.17 5.91 4925.17 L 670.87 4925.17 C 674.13 4925.17 676.77 4922.52 676.77 4919.26 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 4901.06 L 674.8 4901.06 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 4909.65)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS1.SSS2.p2.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSS2.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Generalized Idea Generation System and User Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:48.45em;--ltx-fo-height:352.15em;--ltx-fo-depth:0.2em;font-size:10pt;" height="4875.53" overflow="visible" transform="matrix(1 0 0 -1 0 4872.76)" width="670.41"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.45em;">
+<span id="A1.SS1.SSS2.p2.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSS2.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p1.1" class="ltx_p"># This file trains a DDPM diffusion model on 2D datasets.</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.2" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.3" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p3.1" class="ltx_p">import argparse</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.4" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p4.1" class="ltx_p">import json</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.5" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p5.1" class="ltx_p">import os.path as osp</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.6" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p6.1" class="ltx_p">import pathlib</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.7" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p7.1" class="ltx_p">import pickle</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.8" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p8.1" class="ltx_p">import time</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.9" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.10" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p10.1" class="ltx_p">import npeet.entropy_estimators as ee</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.11" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p11.1" class="ltx_p">import numpy as np</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.12" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p12.1" class="ltx_p">import torch</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.13" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p13.1" class="ltx_p">from torch import nn</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.14" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p14.1" class="ltx_p">from torch.nn import functional as F</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.15" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p15.1" class="ltx_p">from torch.optim.lr_scheduler import CosineAnnealingLR</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.16" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p16.1" class="ltx_p">from torch.utils.data import DataLoader</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.17" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p17.1" class="ltx_p">from tqdm.auto import tqdm</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.18" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.19" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p19.1" class="ltx_p">import datasets</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.20" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p20.1" class="ltx_p">from ema_pytorch import EMA</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.21" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.22" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p22.1" class="ltx_p">device = torch.device(&quot;cuda&quot; if torch.cuda.is_available() else &quot;cpu&quot;)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.23" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.24" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.25" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p25.1" class="ltx_p">class SinusoidalEmbedding(nn.Module):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.26" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p26.1" class="ltx_p">    def __init__(self, dim: int, scale: float = 1.0):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.27" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p27.1" class="ltx_p">        super().__init__()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.28" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p28.1" class="ltx_p">        self.dim = dim</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.29" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p29.1" class="ltx_p">        self.scale = scale</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.30" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.31" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p31.1" class="ltx_p">    def forward(self, x: torch.Tensor):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.32" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p32.1" class="ltx_p">        x = x * self.scale</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.33" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p33.1" class="ltx_p">        half_dim = self.dim // 2</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.34" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p34.1" class="ltx_p">        emb = torch.log(torch.Tensor([10000.0])) / (half_dim - 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.35" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p35.1" class="ltx_p">        emb = torch.exp(-emb * torch.arange(half_dim)).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.36" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p36.1" class="ltx_p">        emb = x.unsqueeze(-1) * emb.unsqueeze(0)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.37" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p37.1" class="ltx_p">        emb = torch.cat((torch.sin(emb), torch.cos(emb)), dim=-1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.38" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p38.1" class="ltx_p">        return emb</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.39" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.40" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.41" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p41.1" class="ltx_p">class ResidualBlock(nn.Module):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.42" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p42.1" class="ltx_p">    def __init__(self, width: int):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.43" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p43.1" class="ltx_p">        super().__init__()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.44" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p44.1" class="ltx_p">        self.ff = nn.Linear(width, width)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.45" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p45.1" class="ltx_p">        self.act = nn.ReLU()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.46" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.47" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p47.1" class="ltx_p">    def forward(self, x: torch.Tensor):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.48" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p48.1" class="ltx_p">        return x + self.ff(self.act(x))</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.49" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.50" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.51" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p51.1" class="ltx_p">class MLPDenoiser(nn.Module):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.52" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p52.1" class="ltx_p">    def __init__(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.53" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p53.1" class="ltx_p">            self,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.54" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p54.1" class="ltx_p">            embedding_dim: int = 128,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.55" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p55.1" class="ltx_p">            hidden_dim: int = 256,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.56" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p56.1" class="ltx_p">            hidden_layers: int = 3,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.57" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p57.1" class="ltx_p">    ):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.58" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p58.1" class="ltx_p">        super().__init__()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.59" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p59.1" class="ltx_p">        self.time_mlp = SinusoidalEmbedding(embedding_dim)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.60" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p60.1" class="ltx_p">        # sinusoidal embeddings help capture high-frequency patterns for low-dim data</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.61" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.61.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.61.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.61.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p61.1" class="ltx_p">        self.input_mlp1 = SinusoidalEmbedding(eAs with human-authored research, some AI-generated ideambedding_dim, scale=25.0)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.62" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p62.1" class="ltx_p">        self.input_mlp2 = SinusoidalEmbedding(embedding_dim, scale=25.0)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.63" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.64" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p64.1" class="ltx_p">        self.network = nn.Sequential(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.65" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p65.1" class="ltx_p">            nn.Linear(embedding_dim * 3, hidden_dim),</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.66" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p66.1" class="ltx_p">            *[ResidualBlock(hidden_dim) for _ in range(hidden_layers)],</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.67" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p67.1" class="ltx_p">            nn.ReLU(),</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.68" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p68.1" class="ltx_p">            nn.Linear(hidden_dim, 2),</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.69" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p69.1" class="ltx_p">        )</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.70" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.71" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p71.1" class="ltx_p">    def forward(self, x, t):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.72" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p72.1" class="ltx_p">        x1_emb = self.input_mlp1(x[:, 0])</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.73" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p73.1" class="ltx_p">        x2_emb = self.input_mlp2(x[:, 1])</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.74" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p74.1" class="ltx_p">        t_emb = self.time_mlp(t)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.75" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p75.1" class="ltx_p">        emb = torch.cat([x1_emb, x2_emb, t_emb], dim=-1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.76" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p76.1" class="ltx_p">        return self.network(emb)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.77" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.78" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.79" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p79.1" class="ltx_p">class NoiseScheduler():</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.80" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p80.1" class="ltx_p">    def __init__(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.81" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p81.1" class="ltx_p">            self,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.82" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p82.1" class="ltx_p">            num_timesteps=1000,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.83" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p83.1" class="ltx_p">            beta_start=0.0001,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.84" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p84.1" class="ltx_p">            beta_end=0.02,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.85" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p85.1" class="ltx_p">            beta_schedule=&quot;linear&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.86" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p86.1" class="ltx_p">    ):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.87" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p87.1" class="ltx_p">        self.num_timesteps = num_timesteps</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.88" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p88.1" class="ltx_p">        if beta_schedule == &quot;linear&quot;:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.89" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p89.1" class="ltx_p">            self.betas = torch.linspace(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.90" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p90.1" class="ltx_p">                beta_start, beta_end, num_timesteps, dtype=torch.float32).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.91" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p91.1" class="ltx_p">        elif beta_schedule == &quot;quadratic&quot;:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.92" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p92.1" class="ltx_p">            self.betas = (torch.linspace(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.93" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.93.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.93.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.93.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p93.1" class="ltx_p">                beta_start ** 0.5, beta_end ** 0.5, num_timesteps, dtype=torch.float32) ** 2).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.94" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p94.1" class="ltx_p">        else:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.95" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.95.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p95.1" class="ltx_p">            raise ValueError(f&quot;Unknown beta schedule: {beta_schedule}&quot;)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.96" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.97" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p97.1" class="ltx_p">        self.alphas = 1.0 - self.betas</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.98" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p98.1" class="ltx_p">        self.alphas_cumprod = torch.cumprod(self.alphas, axis=0).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.99" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p99.1" class="ltx_p">        self.alphas_cumprod_prev = F.pad(self.alphas_cumprod[:-1], (1, 0), value=1.).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.100" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.101" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.101.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p101.1" class="ltx_p">        # required for self.add_noise</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.102" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.102.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p102.1" class="ltx_p">        self.sqrt_alphas_cumprod = (self.alphas_cumprod ** 0.5).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.103" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p103.1" class="ltx_p">        self.sqrt_one_minus_alphas_cumprod = ((1 - self.alphas_cumprod) ** 0.5).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.104" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.105" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p105.1" class="ltx_p">        # required for reconstruct_x0</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.106" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p106" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p106.1" class="ltx_p">        self.sqrt_inv_alphas_cumprod = torch.sqrt(1 / self.alphas_cumprod).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.107" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p107.1" class="ltx_p">        self.sqrt_inv_alphas_cumprod_minus_one = torch.sqrt(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.108" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.108.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p108.1" class="ltx_p">            1 / self.alphas_cumprod - 1).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.109" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.109.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.110" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.110.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p110.1" class="ltx_p">        # required for q_posterior</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.111" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.111.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.111.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.111.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p111.1" class="ltx_p">        self.posterior_mean_coef1 = self.betas * torch.sqrt(self.alphas_cumprod_prev) / (1. - self.alphas_cumprod).to(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.112" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p112.1" class="ltx_p">            device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.113" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.113.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.113.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.113.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p113" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p113.1" class="ltx_p">        self.posterior_mean_coef2 = ((1. - self.alphas_cumprod_prev) * torch.sqrt(self.alphas) / (</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.114" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p114.1" class="ltx_p">                1. - self.alphas_cumprod)).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.115" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.115.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.116" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p116.1" class="ltx_p">    def reconstruct_x0(self, x_t, t, noise):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.117" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.117.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p117.1" class="ltx_p">        s1 = self.sqrt_inv_alphas_cumprod[t]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.118" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p118.1" class="ltx_p">        s2 = self.sqrt_inv_alphas_cumprod_minus_one[t]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.119" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p119.1" class="ltx_p">        s1 = s1.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.120" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p120.1" class="ltx_p">        s2 = s2.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.121" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.121.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p121.1" class="ltx_p">        return s1 * x_t - s2 * noise</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.122" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.123" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p123.1" class="ltx_p">    def q_posterior(self, x_0, x_t, t):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.124" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p124.1" class="ltx_p">        s1 = self.posterior_mean_coef1[t]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.125" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p125.1" class="ltx_p">        s2 = self.posterior_mean_coef2[t]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.126" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p126.1" class="ltx_p">        s1 = s1.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.127" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p127.1" class="ltx_p">        s2 = s2.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.128" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p128" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p128.1" class="ltx_p">        mu = s1 * x_0 + s2 * x_t</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.129" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p129.1" class="ltx_p">        return mu</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.130" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.131" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.131.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p131.1" class="ltx_p">    def get_variance(self, t):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.132" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.132.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p132.1" class="ltx_p">        if t == 0:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.133" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p133.1" class="ltx_p">            return 0</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.134" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.135" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.135.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.135.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.135.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p135" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p135.1" class="ltx_p">        variance = self.betas[t] * (1. - self.alphas_cumprod_prev[t]) / (1. - self.alphas_cumprod[t])</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.136" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.136.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p136.1" class="ltx_p">        variance = variance.clip(1e-20)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.137" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.137.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.137.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p137" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p137.1" class="ltx_p">        return variance</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.138" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.138.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.138.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.139" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.139.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.139.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p139" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p139.1" class="ltx_p">    def step(self, model_output, timestep, sample):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.140" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.140.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.140.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p140" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p140.1" class="ltx_p">        t = timestep</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.141" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.141.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.141.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p141" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p141.1" class="ltx_p">        pred_original_sample = self.reconstruct_x0(sample, t, model_output)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.142" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.142.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.142.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p142" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p142.1" class="ltx_p">        pred_prev_sample = self.q_posterior(pred_original_sample, sample, t)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.143" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.143.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.143.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.144" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.144.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.144.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p144" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p144.1" class="ltx_p">        variance = 0</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.145" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.145.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.145.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p145" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p145.1" class="ltx_p">        if t &gt; 0:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.146" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.146.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.146.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p146" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p146.1" class="ltx_p">            noise = torch.randn_like(model_output)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.147" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.147.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.147.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p147" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p147.1" class="ltx_p">            variance = (self.get_variance(t) ** 0.5) * noise</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.148" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.148.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.148.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.149" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.149.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.149.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p149" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p149.1" class="ltx_p">        pred_prev_sample = pred_prev_sample + variance</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.150" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.150.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.150.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.151" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.151.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.151.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p151" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p151.1" class="ltx_p">        return pred_prev_sample</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.152" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.152.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.152.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.153" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.153.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.153.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p153" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p153.1" class="ltx_p">    def add_noise(self, x_start, x_noise, timesteps):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.154" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.154.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.154.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p154" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p154.1" class="ltx_p">        s1 = self.sqrt_alphas_cumprod[timesteps]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.155" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.155.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.155.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p155" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p155.1" class="ltx_p">        s2 = self.sqrt_one_minus_alphas_cumprod[timesteps]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.156" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.156.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.156.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.157" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.157.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.157.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p157" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p157.1" class="ltx_p">        s1 = s1.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.158" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.158.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.158.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p158" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p158.1" class="ltx_p">        s2 = s2.reshape(-1, 1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.159" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.159.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.159.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.160" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.160.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.160.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p160" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p160.1" class="ltx_p">        return s1 * x_start + s2 * x_noise</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.161" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.161.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.161.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.162" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.162.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.162.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p162" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p162.1" class="ltx_p">    def __len__(self):</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.163" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.163.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.163.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p163" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p163.1" class="ltx_p">        return self.num_timesteps</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.164" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.164.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.164.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.165" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.165.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.165.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.166" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.166.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.166.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p166" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p166.1" class="ltx_p">if __name__ == &quot;__main__&quot;:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.167" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.167.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.167.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p167" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p167.1" class="ltx_p">    parser = argparse.ArgumentParser()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.168" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.168.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.168.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p168" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p168.1" class="ltx_p">    parser.add_argument(&quot;--train_batch_size&quot;, type=int, default=256)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.169" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.169.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.169.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p169" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p169.1" class="ltx_p">    parser.add_argument(&quot;--eval_batch_size&quot;, type=int, default=10000)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.170" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.170.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.170.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p170" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p170.1" class="ltx_p">    parser.add_argument(&quot;--learning_rate&quot;, type=float, default=3e-4)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.171" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.171.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.171.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p171" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p171.1" class="ltx_p">    parser.add_argument(&quot;--num_timesteps&quot;, type=int, default=100)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.172" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.172.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.172.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p172" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p172.1" class="ltx_p">    parser.add_argument(&quot;--num_train_steps&quot;, type=int, default=10000)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.173" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.173.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.173.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.173.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.173.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p173" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p173.1" class="ltx_p">    parser.add_argument(&quot;--beta_schedule&quot;, type=str, default=&quot;linear&quot;, choices=[&quot;linear&quot;, &quot;quadratic&quot;])</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.174" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.174.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.174.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p174" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p174.1" class="ltx_p">    parser.add_argument(&quot;--embedding_dim&quot;, type=int, default=128)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.175" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.175.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.175.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p175" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p175.1" class="ltx_p">    parser.add_argument(&quot;--hidden_size&quot;, type=int, default=256)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.176" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.176.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.176.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p176" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p176.1" class="ltx_p">    parser.add_argument(&quot;--hidden_layers&quot;, type=int, default=3)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.177" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.177.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.177.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p177" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p177.1" class="ltx_p">    parser.add_argument(&quot;--out_dir&quot;, type=str, default=&quot;run_0&quot;)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.178" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.178.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.178.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p178" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p178.1" class="ltx_p">    config = parser.parse_args()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.179" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.179.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.179.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.180" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.180.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.180.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p180" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p180.1" class="ltx_p">    final_infos = {}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.181" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.181.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.181.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p181" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p181.1" class="ltx_p">    all_results = {}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.182" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.182.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.182.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.183" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.183.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.183.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p183" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p183.1" class="ltx_p">    pathlib.Path(config.out_dir).mkdir(parents=True, exist_ok=True)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.184" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.184.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.184.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.185" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.185.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.185.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p185" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p185.1" class="ltx_p">    for dataset_name in [&quot;circle&quot;, &quot;dino&quot;, &quot;line&quot;, &quot;moons&quot;]:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.186" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.186.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.186.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p186" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p186.1" class="ltx_p">        dataset = datasets.get_dataset(dataset_name, n=100000)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.187" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.187.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.187.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p187" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p187.1" class="ltx_p">        dataloader = DataLoader(dataset, batch_size=config.train_batch_size, shuffle=True)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.188" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.188.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.188.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.189" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.189.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.189.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p189" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p189.1" class="ltx_p">        model = MLPDenoiser(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.190" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.190.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.190.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p190" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p190.1" class="ltx_p">            embedding_dim=config.embedding_dim,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.191" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.191.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.191.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p191" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p191.1" class="ltx_p">            hidden_dim=config.hidden_size,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.192" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.192.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.192.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p192" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p192.1" class="ltx_p">            hidden_layers=config.hidden_layers,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.193" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.193.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.193.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p193" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p193.1" class="ltx_p">        ).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.194" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.194.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.194.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p194" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p194.1" class="ltx_p">        ema_model = EMA(model, beta=0.995, update_every=10).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.195" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.195.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.195.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.196" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.196.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.196.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.196.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.SSS2.p2.pic1.2.196.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p196" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p196.1" class="ltx_p">        noise_scheduler = NoiseScheduler(num_timesteps=config.num_timesteps, beta_schedule=config.beta_schedule)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.197" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.197.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.197.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.198" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.198.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.198.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p198" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p198.1" class="ltx_p">        optimizer = torch.optim.AdamW(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.199" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.199.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.199.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p199" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p199.1" class="ltx_p">            model.parameters(),</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.200" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.200.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.200.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p200" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p200.1" class="ltx_p">            lr=config.learning_rate,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.201" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.201.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.201.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p201" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p201.1" class="ltx_p">        )</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.202" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.202.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.202.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p202" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p202.1" class="ltx_p">        scheduler = CosineAnnealingLR(optimizer, T_max=config.num_train_steps)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.203" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.203.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.203.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p203" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p203.1" class="ltx_p">        train_losses = []</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.204" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.204.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.204.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p204" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p204.1" class="ltx_p">        print(&quot;Training model...&quot;)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.205" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.205.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.205.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.206" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.206.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.206.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p206" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p206.1" class="ltx_p">        model.train()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.207" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.207.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.207.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p207" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p207.1" class="ltx_p">        global_step = 0</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.208" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.208.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.208.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p208" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p208.1" class="ltx_p">        progress_bar = tqdm(total=config.num_train_steps, mininterval=10, disable=True)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.209" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.209.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.209.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p209" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p209.1" class="ltx_p">        progress_bar.set_description(&quot;Training&quot;)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.210" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.210.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.210.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.211" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.211.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.211.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p211" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p211.1" class="ltx_p">        start_time = time.time()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.212" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.212.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.212.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p212" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p212.1" class="ltx_p">        while global_step &lt; config.num_train_steps:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.213" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.213.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.213.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p213" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p213.1" class="ltx_p">            for batch in dataloader:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.214" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.214.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.214.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p214" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p214.1" class="ltx_p">                if global_step &gt;= config.num_train_steps:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.215" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.215.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.215.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p215" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p215.1" class="ltx_p">                    break</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.216" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.216.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.216.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p216" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p216.1" class="ltx_p">                batch = batch[0].to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.217" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.217.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.217.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p217" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p217.1" class="ltx_p">                noise = torch.randn(batch.shape).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.218" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.218.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.218.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p218" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p218.1" class="ltx_p">                timesteps = torch.randint(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.219" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.219.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.219.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p219" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p219.1" class="ltx_p">                    0, noise_scheduler.num_timesteps, (batch.shape[0],)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.220" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.220.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.220.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p220" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p220.1" class="ltx_p">                ).long().to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.221" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.221.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.221.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.222" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.222.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.222.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p222" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p222.1" class="ltx_p">                noisy = noise_scheduler.add_noise(batch, noise, timesteps)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.223" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.223.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.223.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p223" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p223.1" class="ltx_p">                noise_pred = model(noisy, timesteps)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.224" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.224.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.224.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p224" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p224.1" class="ltx_p">                loss = F.mse_loss(noise_pred, noise)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.225" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.225.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.225.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p225" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p225.1" class="ltx_p">                loss.backward()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.226" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.226.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.226.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.227" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.227.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.227.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p227" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p227.1" class="ltx_p">                nn.utils.clip_grad_norm_(model.parameters(), 0.5)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.228" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.228.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.228.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p228" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p228.1" class="ltx_p">                optimizer.step()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.229" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.229.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.229.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p229" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p229.1" class="ltx_p">                optimizer.zero_grad()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.230" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.230.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.230.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p230" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p230.1" class="ltx_p">                ema_model.update()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.231" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.231.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.231.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.232" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.232.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.232.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p232" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p232.1" class="ltx_p">                scheduler.step()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.233" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.233.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.233.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p233" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p233.1" class="ltx_p">                progress_bar.update(1)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.234" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.234.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.234.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p234" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p234.1" class="ltx_p">                logs = {&quot;loss&quot;: loss.detach().item()}</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.235" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.235.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.235.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p235" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p235.1" class="ltx_p">                train_losses.append(loss.detach().item())</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.236" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.236.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.236.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p236" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p236.1" class="ltx_p">                progress_bar.set_postfix(**logs)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.237" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.237.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.237.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p237" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p237.1" class="ltx_p">                global_step += 1</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.238" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.238.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.238.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.239" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.239.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.239.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p239" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p239.1" class="ltx_p">        progress_bar.close()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.240" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.240.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.240.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p240" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p240.1" class="ltx_p">        end_time = time.time()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.241" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.241.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.241.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p241" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p241.1" class="ltx_p">        training_time = end_time - start_time</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.242" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.242.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.242.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.243" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.243.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.243.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p243" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p243.1" class="ltx_p">        # Eval loss</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.244" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.244.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.244.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p244" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p244.1" class="ltx_p">        model.eval()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.245" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.245.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.245.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p245" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p245.1" class="ltx_p">        eval_losses = []</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.246" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.246.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.246.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p246" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p246.1" class="ltx_p">        for batch in dataloader:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.247" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.247.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.247.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p247" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p247.1" class="ltx_p">            batch = batch[0].to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.248" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.248.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.248.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p248" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p248.1" class="ltx_p">            noise = torch.randn(batch.shape).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.249" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.249.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.249.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p249" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p249.1" class="ltx_p">            timesteps = torch.randint(</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.250" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.250.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.250.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p250" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p250.1" class="ltx_p">                0, noise_scheduler.num_timesteps, (batch.shape[0],)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.251" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.251.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.251.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p251" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p251.1" class="ltx_p">            ).long().to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.252" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.252.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.252.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p252" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p252.1" class="ltx_p">            noisy = noise_scheduler.add_noise(batch, noise, timesteps)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.253" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.253.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.253.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p253" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p253.1" class="ltx_p">            noise_pred = model(noisy, timesteps)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.254" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.254.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.254.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p254" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p254.1" class="ltx_p">            loss = F.mse_loss(noise_pred, noise)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.255" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.255.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.255.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p255" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p255.1" class="ltx_p">            eval_losses.append(loss.detach().item())</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.256" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.256.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.256.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p256" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p256.1" class="ltx_p">        eval_loss = np.mean(eval_losses)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.257" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.257.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.257.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.258" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.258.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.258.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p258" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p258.1" class="ltx_p">        # Eval image saving</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.259" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.259.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.259.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p259" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p259.1" class="ltx_p">        ema_model.eval()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.260" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.260.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.260.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p260" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p260.1" class="ltx_p">        sample = torch.randn(config.eval_batch_size, 2).to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.261" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.261.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.261.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p261" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p261.1" class="ltx_p">        timesteps = list(range(len(noise_scheduler)))[::-1]</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.262" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.262.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.262.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p262" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p262.1" class="ltx_p">        inference_start_time = time.time()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.263" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.263.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.263.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p263" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p263.1" class="ltx_p">        for t in timesteps:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.264" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.264.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.264.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p264" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p264.1" class="ltx_p">            t = torch.from_numpy(np.repeat(t, config.eval_batch_size)).long().to(device)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.265" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.265.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.265.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p265" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p265.1" class="ltx_p">            with torch.no_grad():</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.266" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.266.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.266.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p266" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p266.1" class="ltx_p">                residual = ema_model(sample, t)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.267" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.267.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.267.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p267" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p267.1" class="ltx_p">            sample = noise_scheduler.step(residual, t[0], sample)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.268" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.268.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.268.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p268" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p268.1" class="ltx_p">        sample = sample.cpu().numpy()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.269" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.269.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.269.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p269" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p269.1" class="ltx_p">        inference_end_time = time.time()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.270" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.270.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.270.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p270" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p270.1" class="ltx_p">        inference_time = inference_end_time - inference_start_time</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.271" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.271.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.271.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.272" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.272.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.272.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p272" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p272.1" class="ltx_p">        # Eval estimated KL</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.273" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.273.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.273.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p273" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p273.1" class="ltx_p">        real_data = dataset.tensors[0].numpy()</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.274" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.274.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.274.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p274" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p274.1" class="ltx_p">        kl_divergence = ee.kldiv(real_data, sample, k=5)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.275" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.275.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.275.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.276" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.276.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.276.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p276" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p276.1" class="ltx_p">        final_infos[dataset_name] = {</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.277" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.277.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.277.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p277" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p277.1" class="ltx_p">            &quot;means&quot;: {</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.278" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.278.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.278.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p278" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p278.1" class="ltx_p">                &quot;training_time&quot;: training_time,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.279" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.279.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.279.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p279" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p279.1" class="ltx_p">                &quot;eval_loss&quot;: eval_loss,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.280" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.280.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.280.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p280" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p280.1" class="ltx_p">                &quot;inference_time&quot;: inference_time,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.281" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.281.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.281.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p281" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p281.1" class="ltx_p">                &quot;kl_divergence&quot;: kl_divergence,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.282" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.282.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.282.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p282" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p282.1" class="ltx_p">            }</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.283" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.283.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.283.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p283" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p283.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.284" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.284.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.284.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.285" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.285.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.285.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p285" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p285.1" class="ltx_p">        all_results[dataset_name] = {</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.286" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.286.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.286.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p286" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p286.1" class="ltx_p">            &quot;train_losses&quot;: train_losses,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.287" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.287.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.287.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p287" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p287.1" class="ltx_p">            &quot;images&quot;: sample,</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.288" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.288.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.288.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p288" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p288.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.289" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.289.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.289.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.290" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.290.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.290.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p290" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p290.1" class="ltx_p">    with open(osp.join(config.out_dir, &quot;final_info.json&quot;), &quot;w&quot;) as f:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.291" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.291.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.291.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p291" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p291.1" class="ltx_p">        json.dump(final_infos, f)</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.292" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.292.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.292.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.293" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.293.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.293.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p293" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p293.1" class="ltx_p">    with open(osp.join(config.out_dir, &quot;all_results.pkl&quot;), &quot;wb&quot;) as f:</span>
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p2.pic1.2.294" class="ltx_p" style="width:457.8pt;"><span id="A1.SS1.SSS2.p2.pic1.2.294.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS1.SSS2.p2.pic1.2.294.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS1.SSS2.p2.pic1.p294" class="ltx_para ltx_noindent">
+<span id="A1.SS1.SSS2.p2.pic1.p294.1" class="ltx_p">        pickle.dump(all_results, f)</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

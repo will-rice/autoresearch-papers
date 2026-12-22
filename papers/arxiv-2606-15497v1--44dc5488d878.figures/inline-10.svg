@@ -1,0 +1,389 @@
+<svg id="A1.SS2.SSS6.p5.pic1" class="ltx_picture" height="1670.71" overflow="visible" version="1.1" viewbox="0 0 676.77 1670.71" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1670.71) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CC6600;" fill="#CC6600" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1664.8 C 0 1668.06 2.64 1670.71 5.91 1670.71 L 670.87 1670.71 C 674.13 1670.71 676.77 1668.06 676.77 1664.8 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1646.59 L 674.8 1646.59 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1655.19)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.SSS6.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS2.SSS6.p5.pic1.1.1" class="ltx_p"><span id="A1.SS2.SSS6.p5.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Initial Experiment Implementation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:48.45em;--ltx-fo-height:116.95em;--ltx-fo-depth:0.2em;font-size:10pt;" height="1621.02" overflow="visible" transform="matrix(1 0 0 -1 0 1618.26)" width="670.41"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.SSS6.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.45em;">
+<span id="A1.SS2.SSS6.p5.pic1.2.1" class="ltx_p"><span id="A1.SS2.SSS6.p5.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p1.1" class="ltx_p">Introduction:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.2" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.2.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.2.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.2.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p2.1" class="ltx_p">You are an AI researcher who is looking to publish a paper that will contribute significantly to the field.&quot;</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.3" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p3.1" class="ltx_p">Your first task is to write a python code to implement a solid baseline based on your research idea provided below, from data preparation to model training, as well as evaluation and visualization.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.4" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.4.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.4.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.4.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p4.1" class="ltx_p">Focus on getting a simple but working implementation first, before any sophisticated improvements.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.5" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p5.1" class="ltx_p">We will explore more advanced variations in later stages.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.6" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.7" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p7.1" class="ltx_p">Research idea:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.8" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p8.1" class="ltx_p">{research_idea}</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.9" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.10" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p10.1" class="ltx_p">Memory:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.11" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p11.1" class="ltx_p">{memory_summary}</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.12" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.8pt;"></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.13" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p13.1" class="ltx_p">Instructions:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.14" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p14.1" class="ltx_p">Response format:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.15" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.15.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.15.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.15.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p15.1" class="ltx_p">    Your response should be a brief outline/sketch of your proposed solution in natural language (7-10 sentences), followed by a single markdown code block (using the format ```python ... ```) which implements this solution and prints out the evaluation metric(s) if applicable. There should be no additional headings or text in your response. Just natural language text followed by a newline and then the markdown code block. Make sure to write concise code.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.16" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p16.1" class="ltx_p">Experiment design sketch guideline:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.17" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.17.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.17.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.17.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p17.1" class="ltx_p">    This first experiment design should be relatively simple, without extensive hyper-parameter optimization.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.18" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p18.1" class="ltx_p">    Take the Memory section into consideration when proposing the design.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.19" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p19.1" class="ltx_p">    The solution sketch should be 6-10 sentences.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.20" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p20.1" class="ltx_p">    Don’t suggest to do EDA.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.21" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p21.1" class="ltx_p">    Make sure to create synthetic data if needed.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.22" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p22.1" class="ltx_p">Evaluation Metric(s):</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.23" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p23.1" class="ltx_p">    {eval_metrics}</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.24" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p24.1" class="ltx_p">---Prompt-Implementation-Guidelines-Begin---</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.25" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p25.1" class="ltx_p">CRITICAL GPU REQUIREMENTS - Your code MUST include ALL of these:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.26" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p26.1" class="ltx_p">  - At the start of your code, add these lines to handle GPU/CPU:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.27" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p27.1" class="ltx_p">    ```python</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.28" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p28.1" class="ltx_p">    device = torch.device(’cuda’ if torch.cuda.is_available() else ’cpu’)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.29" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p29.1" class="ltx_p">    print(f’Using device: {device}’)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.30" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p30.1" class="ltx_p">    ```</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.31" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p31.1" class="ltx_p">  - ALWAYS move models to device using the `.to(device)` method</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.32" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p32.1" class="ltx_p">  - ALWAYS move input tensors to device using the `.to(device)` method</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.33" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p33.1" class="ltx_p">  - ALWAYS move model related tensors to device using the `.to(device)` method</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.34" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p34.1" class="ltx_p">  - For optimizers, create them AFTER moving model to device</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.35" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.35.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.35.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.35.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p35.1" class="ltx_p">  - When using DataLoader, move batch tensors to device in training loop: `batch = {k: v.to(device) for k, v in batch.items() if isinstance(v, torch.Tensor)}`</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.36" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p36.1" class="ltx_p">CRITICAL MODEL INPUT GUIDELINES:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.37" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p37.1" class="ltx_p">  - Always pay extra attention to the input to the model being properly normalized,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.38" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.38.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.38.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.38.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p38.1" class="ltx_p">  - This is extremely important because the input to the model’s forward pass directly affects the output, and the loss function is computed based on the output,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.39" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p39.1" class="ltx_p">For generative modeling tasks, you must:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.40" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p40.1" class="ltx_p">  - Generate a set of samples from your model</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.41" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p41.1" class="ltx_p">  - Compare these samples with ground truth data using appropriate visualizations</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.42" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.42.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.42.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.42.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p42.1" class="ltx_p">  - When saving plots, always use the ’working_dir’ variable that will be defined at the start of the script</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.43" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.43.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.43.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.43.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p43.1" class="ltx_p">  - Make sure to give each figure a unique and appropriate name based on the dataset it represents, rather than reusing the same filename.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.44" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p44.1" class="ltx_p">Important code structure requirements:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.45" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p45.1" class="ltx_p">  - Do NOT put any execution code inside ’if __name__ == \&quot;__main__\&quot;:’ block</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.46" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p46.1" class="ltx_p">  - All code should be at the global scope or in functions that are called from the global scope</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.47" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p47.1" class="ltx_p">  - The script should execute immediately when run, without requiring any special entry point</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.48" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p48.1" class="ltx_p">The code should start with:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.49" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p49.1" class="ltx_p">  import os</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.50" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p50.1" class="ltx_p">  working_dir = os.path.join(os.getcwd(), ’working’)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.51" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p51.1" class="ltx_p">  os.makedirs(working_dir, exist_ok=True)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.52" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.52.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.52.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.52.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p52.1" class="ltx_p">The code should be a single-file python program that is self-contained and can be executed as-is.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.53" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.53.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.53.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.53.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p53.1" class="ltx_p">No parts of the code should be skipped, don’t terminate the code execution before finishing the script.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.54" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p54.1" class="ltx_p">Your response should only contain a single code block.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.55" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p55.1" class="ltx_p">Be aware of the running time of the code, it should complete within {exec_timeout}.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.56" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.56.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.56.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.56.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p56.1" class="ltx_p">You can also use the &quot;./working&quot; directory to store any temporary files that your code needs to create.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.57" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p57.1" class="ltx_p">Data saving requirements:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.58" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p58.1" class="ltx_p">- Save all plottable data (metrics, losses, predictions, etc.) as numpy arrays using np.save()</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.59" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p59.1" class="ltx_p">- Use the following naming convention for saved files:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.60" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p60.1" class="ltx_p">```python&quot;,</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.61" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p61.1" class="ltx_p"># At the start of your code</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.62" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p62.1" class="ltx_p">experiment_data = {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.63" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p63.1" class="ltx_p">  ’dataset_name_1’: {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.64" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p64.1" class="ltx_p">      ’metrics’: {’train’: [], ’val’: []},</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.65" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p65.1" class="ltx_p">      ’losses’: {’train’: [], ’val’: []},</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.66" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p66.1" class="ltx_p">      ’predictions’: [],</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.67" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p67.1" class="ltx_p">      ’ground_truth’: [],</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.68" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p68.1" class="ltx_p">      # Add other relevant data</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.69" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p69.1" class="ltx_p">  },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.70" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p70.1" class="ltx_p">  # Add additional datasets as needed:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.71" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p71.1" class="ltx_p">  ’dataset_name_2’: {</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.72" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p72.1" class="ltx_p">      ’metrics’: {’train’: [], ’val’: []},</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.73" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p73.1" class="ltx_p">      ’losses’: {’train’: [], ’val’: []},</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.74" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p74.1" class="ltx_p">      ’predictions’: [],</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.75" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p75.1" class="ltx_p">      ’ground_truth’: [],</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.76" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p76.1" class="ltx_p">      # Add other relevant data</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.77" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p77.1" class="ltx_p">  },</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.78" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p78.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.79" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p79.1" class="ltx_p"># During training/evaluation:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.80" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p80.1" class="ltx_p">experiment_data[’dataset_name_1’][’metrics’][’train’].append(train_metric)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.81" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p81.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.82" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p82.1" class="ltx_p">- Include timestamps or epochs with the saved metrics</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.83" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p83.1" class="ltx_p">- For large datasets, consider saving in chunks or using np.savez_compressed()</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.84" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p84.1" class="ltx_p">CRITICAL EVALUATION REQUIREMENTS - Your code MUST include ALL of these:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.85" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p85.1" class="ltx_p">  1. Track and print validation loss at each epoch or at suitable intervals:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.86" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p86.1" class="ltx_p">     ```python</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.87" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p87.1" class="ltx_p">     print(f’Epoch {{epoch}}: validation_loss = {{val_loss:.4f}}’)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.88" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p88.1" class="ltx_p">     ```</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.89" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p89.1" class="ltx_p">  2. Track and update ALL these additional metrics:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.90" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p90.1" class="ltx_p"> str(self.evaluation_metrics),</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.91" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p91.1" class="ltx_p">  3. Update metrics at EACH epoch:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.92" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p92.1" class="ltx_p">  4. Save ALL metrics at the end:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.93" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p93.1" class="ltx_p">     ```python</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.94" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p94.1" class="ltx_p">     np.save(os.path.join(working_dir, ’experiment_data.npy’), experiment_data)</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.95" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.95.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p95.1" class="ltx_p">     ```</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.96" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p96.1" class="ltx_p">Installed Packages:</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.97" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.97.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.97.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS2.SSS6.p5.pic1.2.97.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p97.1" class="ltx_p">Your solution can use any relevant machine learning packages such as: {pkg_str}. Feel free to use any other packages too (all packages are already installed!). For neural networks we suggest using PyTorch rather than TensorFlow.</span>
+</span></span></span></span>
+<span id="A1.SS2.SSS6.p5.pic1.2.98" class="ltx_p" style="width:457.8pt;"><span id="A1.SS2.SSS6.p5.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:457.8pt;--ltx-fg-color:#000000;"><span id="A1.SS2.SSS6.p5.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.8pt;">
+<span id="A1.SS2.SSS6.p5.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A1.SS2.SSS6.p5.pic1.p98.1" class="ltx_p">---Prompt-Implementation-Guidelines-END---</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
