@@ -1,0 +1,117 @@
+<svg id="A11.SS1.SSS3.p1.pic1" class="ltx_picture" height="590.82" overflow="visible" version="1.1" viewbox="0 0 550 590.82" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,590.82) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 17.13 L 0 573.69 C 0 583.15 7.67 590.82 17.13 590.82 L 532.87 590.82 C 542.33 590.82 550 583.15 550 573.69 L 550 17.13 C 550 7.67 542.33 0 532.87 0 L 17.13 0 C 7.67 0 0 7.67 0 17.13 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 17.13 L 1.38 567.88 L 548.62 567.88 L 548.62 17.13 C 548.62 8.43 541.57 1.38 532.87 1.38 L 17.13 1.38 C 8.43 1.38 1.38 8.43 1.38 17.13 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.07 575.89)"><foreignobject style="--ltx-fo-width:31.91em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="441.54"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.SS1.SSS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.91em;">
+<span id="A11.SS1.SSS3.p1.pic1.1.1" class="ltx_p"><span id="A11.SS1.SSS3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Relation Coverage Repair Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.07 16.27)"><foreignobject style="--ltx-fo-width:34.95em;--ltx-fo-height:39.01em;--ltx-fo-depth:0.22em;font-size:10pt;" height="542.88" overflow="visible" transform="matrix(1 0 0 -1 0 539.8)" width="483.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.SS1.SSS3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.95em;">
+<span id="A11.SS1.SSS3.p1.pic1.2.1" class="ltx_p"><span id="A11.SS1.SSS3.p1.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p1.1" class="ltx_p">I need to repair relation coverage for one extracted scientific knowledge graph.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.2" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.3" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p3.1" class="ltx_p">Paper: {paper_title}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.4" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.5" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.5.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.5.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.5.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p5.1" class="ltx_p">The extraction already has good entities, but some non-paper nodes are isolated from non-paper scientific relations. Add only relations that are directly supported by the paper text implied by the entity summaries. Do not add new entities. Do not repeat existing relations.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.6" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.7" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p7.1" class="ltx_p">All available entities:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.8" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p8.1" class="ltx_p">{entity_lines}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.9" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.10" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p10.1" class="ltx_p">Currently isolated nodes that need relation coverage:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.11" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p11.1" class="ltx_p">{isolated_lines}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.12" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.13" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p13.1" class="ltx_p">Existing relations:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.14" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p14.1" class="ltx_p">{existing_relation_lines}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.15" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.16" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p16.1" class="ltx_p">Return only valid JSON with this structure:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.17" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p17.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.18" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p18.1" class="ltx_p">  &quot;relations&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.19" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p19.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.20" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p20.1" class="ltx_p">      &quot;subject&quot;: &quot;existing entity name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.21" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p21.1" class="ltx_p">      &quot;object&quot;: &quot;existing entity name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.22" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p22.1" class="ltx_p">      &quot;relation&quot;: &quot;short precise relation phrase&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.23" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.23.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.23.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.23.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p23.1" class="ltx_p">      &quot;description&quot;: &quot;specific explanation of how and why the relation holds in this paper&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.24" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p24.1" class="ltx_p">    }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.25" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p25.1" class="ltx_p">  ]</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.26" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p26.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.27" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.28" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p28.1" class="ltx_p">Requirements:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.29" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.29.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.29.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.29.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p29.1" class="ltx_p">- Use only exact entity names from the available entity list. Do not append the entity type as a parenthetical suffix (e.g., write &quot;X&quot; not &quot;X (claim)&quot; or &quot;X (formula)&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.30" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p30.1" class="ltx_p">- Prefer relations involving the isolated nodes.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.31" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.31.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p31.1" class="ltx_p">- Use concise, domain-specific relation labels. Choose from taxonomic (e.g., &quot;is variant of&quot;), compositional (e.g., &quot;contains component&quot;), mechanistic (e.g., &quot;causes&quot;, &quot;constrains&quot;, &quot;inhibits&quot;), methodological (e.g., &quot;trains on&quot;, &quot;evaluates on&quot;, &quot;defines metric&quot;), evidential (e.g., &quot;supports claim&quot;, &quot;contradicts claim&quot;), or evaluative (e.g., &quot;outperforms&quot;, &quot;fails under&quot;) types. Use domain-native terms when more accurate.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.32" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.32.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.32.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS3.p1.pic1.2.32.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p32.1" class="ltx_p">- Do not use vague labels such as &quot;uses&quot;, &quot;solves&quot;, &quot;produces&quot;, &quot;based on&quot;, or &quot;related to&quot;.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS3.p1.pic1.2.33" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS3.p1.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS3.p1.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS3.p1.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS3.p1.pic1.p33.1" class="ltx_p">- Return [] if no supported relation can be added.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

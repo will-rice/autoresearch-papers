@@ -1,0 +1,531 @@
+<svg id="A11.SS1.SSS2.p1.pic1" class="ltx_picture" height="2284.85" overflow="visible" version="1.1" viewbox="0 0 550 2284.85" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2284.85) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 17.13 L 0 2267.72 C 0 2277.18 7.67 2284.85 17.13 2284.85 L 532.87 2284.85 C 542.33 2284.85 550 2277.18 550 2267.72 L 550 17.13 C 550 7.67 542.33 0 532.87 0 L 17.13 0 C 7.67 0 0 7.67 0 17.13 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 17.13 L 1.38 2261.91 L 548.62 2261.91 L 548.62 17.13 C 548.62 8.43 541.57 1.38 532.87 1.38 L 17.13 1.38 C 8.43 1.38 1.38 8.43 1.38 17.13 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.07 2269.92)"><foreignobject style="--ltx-fo-width:31.91em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="441.54"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.SS1.SSS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.91em;">
+<span id="A11.SS1.SSS2.p1.pic1.1.1" class="ltx_p"><span id="A11.SS1.SSS2.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Knowledge Extraction Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.07 16.65)"><foreignobject style="--ltx-fo-width:34.95em;--ltx-fo-height:161.41em;--ltx-fo-depth:0.25em;font-size:10pt;" height="2236.93" overflow="visible" transform="matrix(1 0 0 -1 0 2233.47)" width="483.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A11.SS1.SSS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.95em;">
+<span id="A11.SS1.SSS2.p1.pic1.2.1" class="ltx_p"><span id="A11.SS1.SSS2.p1.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p1.1" class="ltx_p">I want to extract structured, detailed scientific knowledge from the full text of a scientific paper.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.2" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.3" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p3.1" class="ltx_p">Your output will populate a knowledge graph with scientific units, concepts, and relations. Extract the technically important scientific units, concepts, and relations with high coverage, while avoiding generic background mentions that do not help connect the graph.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.4" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.5" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p5.1" class="ltx_p">WORKFLOW:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.6" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p6.1" class="ltx_p">1. Scientific Units Extraction:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.7" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.7.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p7.1" class="ltx_p">    - Paper: A dense, technical summary of the paper’s core contributions (2-3 paragraphs). This paper node will act as the anchor for knowledge extracted from this paper. The graph builder will connect it to the paper’s extracted problems, methods, experiments, results, claims, limitations, and formulas, while entity-entity relations may also connect those nodes directly.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.8" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.8.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p8.1" class="ltx_p">    - Problems: Specific challenges, limitations of prior work, or research gaps addressed.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.9" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.9.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.9.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.9.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p9.1" class="ltx_p">    - Methods: Exact names of novel algorithms, architectures, protocols, or methodologies proposed or substantially modified by this paper. Do not put baselines, prior work, off-the-shelf architectures, standard preprocessing steps, optimizers, or calibration procedures here; put them in the &quot;concepts&quot; list with type &quot;method&quot;.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.10" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.10.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.10.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.10.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p10.1" class="ltx_p">        - Put a technique in top-level &quot;methods&quot; only if the paper proposes it, substantially modifies it, or treats it as a named component of its contribution. Put prior architectures, baselines, standard preprocessing steps, optimizers, metrics, datasets, and off-the-shelf calibration procedures in &quot;concepts&quot; with the most specific type.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.11" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.11.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.11.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.11.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p11.1" class="ltx_p">    - Experiments: Specific evaluation protocols, benchmark settings, ablation studies, simulation studies, lab assays, user studies, or analysis procedures conducted by the paper. An experiment is the setup/procedure, not the measured outcome.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.12" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p12.1" class="ltx_p">    - Results: Concrete empirical findings or observations, preferably with metrics, datasets, conditions, confidence intervals, comparisons, or qualitative observations. A result is evidence, not the broad claim it supports.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.13" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.13.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p13.1" class="ltx_p">    - Claims: Declarative scientific assertions made by the paper, usually supported by results. A claim states what the authors argue is true; it is not a raw metric result.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.14" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.14.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.14.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.14.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p14.1" class="ltx_p">    - Limitations: Explicitly stated weaknesses, failure modes, assumptions, boundary conditions, threats to validity, negative findings, or future-work gaps.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.15" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p15.1" class="ltx_p">2. Mathematical Formulas Extraction:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.16" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.16.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.16.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.16.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p16.1" class="ltx_p">    - Extract crucial formulas (in LaTeX) that define the methods or problems.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.17" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p17.1" class="ltx_p">    - Provide a summary and TeX for each formula.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.18" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p18.1" class="ltx_p">3. Scientific Concepts Extraction:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.19" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.19.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.19.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.19.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p19.1" class="ltx_p">    - Method: A prior algorithm, baseline model, experimental protocol, or technique (e.g., &quot;diffusion model&quot;, &quot;crispr-cas9&quot;, &quot;x-ray crystallography&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.20" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.20.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.20.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.20.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p20.1" class="ltx_p">    - Metric: A quantitative measure of performance or property (e.g., &quot;fid score&quot;, &quot;binding affinity&quot;, &quot;tensile strength&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.21" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.21.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.21.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.21.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p21.1" class="ltx_p">    - Task: The specific application or problem being addressed (e.g., &quot;image generation&quot;, &quot;protein folding&quot;, &quot;alloy synthesis&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.22" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.22.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.22.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.22.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p22.1" class="ltx_p">    - Material: A dataset, software library, biological sample, or physical resource (e.g., &quot;cifar-10&quot;, &quot;escherichia coli&quot;, &quot;graphene&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.23" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.23.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.23.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.23.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p23.1" class="ltx_p">    - Assumption: Theoretical preconditions, data assumptions, or simplifications (e.g., &quot;i.i.d. data&quot;, &quot;ideal gas&quot;, &quot;incompressible fluid&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.24" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.24.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.24.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.24.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p24.1" class="ltx_p">    - Hyperparameter: Key implementation parameters or constants (e.g., &quot;learning rate&quot;, &quot;annealing temperature&quot;, &quot;catalyst concentration&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.25" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.25.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.25.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.25.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p25.1" class="ltx_p">    - Implementation Detail: Specific engineering choices or procedural tweaks (e.g., &quot;layer normalization&quot;, &quot;centrifugation speed&quot;, &quot;quenching rate&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.26" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.26.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.26.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.26.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p26.1" class="ltx_p">    - Concept: General scientific terms, mechanisms, artifacts, failure modes, or theoretical constructs that don’t fit the above (e.g., &quot;entropy&quot;, &quot;homeostasis&quot;, &quot;manifold&quot;)</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.27" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p27.1" class="ltx_p">4. Scientific Relations Extraction:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.28" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.28.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.28.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.28.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p28.1" class="ltx_p">    - IMPORTANT: Link the Problems, Methods, Experiments, Results, Claims, Limitations, Concepts, and Formulas to one another using relations.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.29" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.29.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.29.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.29.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p29.1" class="ltx_p">    - Relation coverage requirement: every important non-paper scientific unit or concept should participate in at least one non-paper relation. Prefer unit-concept, unit-unit, and concept-concept edges over paper-to-concept scaffolding.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.30" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.30.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.30.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.30.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p30.1" class="ltx_p">    - If a formula is important enough to extract, include at least one explicit relation connecting the formula to the method, metric, problem, concept, experiment, result, claim, or limitation it defines, formalizes, models, computes, optimizes, constrains, or evaluates.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.31" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.31.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p31.1" class="ltx_p">    - Prioritize relations that connect methods to problems, experiments to methods/datasets/metrics, results to experiments/claims, claims to evidence, limitations to affected methods/settings, and concepts to the mechanisms or assumptions they influence.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.32" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.32.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.32.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.32.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p32.1" class="ltx_p">    - Define the relation name precisely and concisely, and provide a detailed relation description. Explain how and why they are related in detail.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.33" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.33.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.33.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.33.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p33.1" class="ltx_p">    - Account for 6 types of relations when they are supported by the paper:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.34" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.34.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.34.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.34.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p34.1" class="ltx_p">        taxonomic (e.g., &quot;is variant of&quot;, &quot;is subtype of&quot;, &quot;generalizes&quot;),</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.35" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p35.1" class="ltx_p">        compositional (e.g., &quot;contains component&quot;, &quot;combines with&quot;),</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.36" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.36.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.36.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.36.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p36.1" class="ltx_p">        mechanistic (e.g., &quot;causes&quot;, &quot;regularizes&quot;, &quot;constrains&quot;, &quot;formalizes&quot;, &quot;calibrates&quot;, &quot;inhibits&quot;, &quot;stabilizes&quot;, &quot;modulates&quot;),</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.37" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.37.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.37.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.37.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p37.1" class="ltx_p">        methodological (e.g., &quot;trains on&quot;, &quot;optimizes&quot;, &quot;evaluates on&quot;, &quot;defines metric&quot;, &quot;applies to&quot;),</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.38" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.38.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.38.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.38.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p38.1" class="ltx_p">        evidential (e.g., &quot;supports claim&quot;, &quot;contradicts claim&quot;, &quot;qualifies claim&quot;),</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.39" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.39.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.39.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.39.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p39.1" class="ltx_p">        and evaluative (e.g., &quot;outperforms&quot;, &quot;improves metric&quot;, &quot;fails under&quot;, &quot;compares against&quot;).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.40" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.40.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.40.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.40.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p40.1" class="ltx_p">      Use the domain-appropriate label that most precisely describes the scientific relationship. These examples are illustrative, not exhaustive — use domain-native terms (e.g., &quot;degrades&quot;, &quot;binds to&quot;, &quot;encodes&quot;) when they are more accurate.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.41" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.41.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.41.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.41.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p41.1" class="ltx_p">    - Avoid overly generic labels such as &quot;uses&quot;, &quot;solves&quot;, &quot;produces&quot;, &quot;based on&quot;, or &quot;related to&quot; when a more specific label exists.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.42" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.42.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.42.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.42.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p42.1" class="ltx_p">    - For example, link a Method to the Problem it addresses, or a Result to the Method that achieved it via &quot;outperforms&quot; or &quot;improves metric&quot;.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.43" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.44" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p44.1" class="ltx_p">GENERAL GUIDELINES:</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.45" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.45.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.45.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.45.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p45.1" class="ltx_p">- Return only a valid JSON object. Do not include markdown fences, comments, prose, trailing commas, or ellipses.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.46" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.46.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p46.1" class="ltx_p">- Use exactly these top-level keys: &quot;paper&quot;, &quot;problems&quot;, &quot;methods&quot;, &quot;experiments&quot;, &quot;results&quot;, &quot;claims&quot;, &quot;limitations&quot;, &quot;formulas&quot;, &quot;concepts&quot;, &quot;relations&quot;.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.47" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.47.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.47.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.47.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p47.1" class="ltx_p">- All top-level list fields must be arrays. If nothing is found for a field, return [].</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.48" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.48.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.48.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.48.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p48.1" class="ltx_p">- Be thorough but selective. Aim for high coverage of technically important information, not exhaustive extraction of every mentioned term.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.49" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.49.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.49.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.49.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p49.1" class="ltx_p">- Extract enough concepts and relations to represent the paper’s scientific structure.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.50" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.50.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.50.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.50.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p50.1" class="ltx_p">- Extract enough non-paper relations for the graph to be dominated by scientific structure rather than document provenance.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.51" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.51.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.51.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.51.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p51.1" class="ltx_p">- Avoid isolated concepts. Only extract a standalone concept if it has a specific technical summary and either participates in at least one non-paper relation or is necessary context for understanding a formula, method, experiment, result, claim, or limitation.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.52" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.52.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.52.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.52.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p52.1" class="ltx_p">- Do not extract generic background concepts merely because they are mentioned.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.53" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.53.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.53.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.53.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p53.1" class="ltx_p">- Ensure all extracted scientific knowledge is accurately represented.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.54" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.54.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.54.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.54.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p54.1" class="ltx_p">- Provide accurate and technical details in the entity summaries and relation descriptions.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.55" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p55.1" class="ltx_p">- Ensure mathematical precision for formulas (use LaTeX if needed).</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.56" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.56.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.56.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.56.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p56.1" class="ltx_p">- Entity and relation names must be concise, atomic phrases (1-5 words) and in lowercase to prevent duplicates. Do NOT use full sentences as entity names. Put detailed explanations in the ’summary’ field.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.57" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.57.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.57.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.57.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p57.1" class="ltx_p">- Do not duplicate the same scientific object across multiple top-level lists. Use the most specific unit type: proposed contributions go in methods, prior/background methods go in concepts, empirical procedures go in experiments, measurements go in results, and interpretations go in claims.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.58" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p58.1" class="ltx_p">- Ensure all keys are present even if lists are empty.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.59" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.59.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.59.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.59.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p59.1" class="ltx_p">- Extract specific values for hyperparameters and specific implementation choices as context for relations.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.60" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.60.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.60.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.60.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p60.1" class="ltx_p">- Before returning, internally check that proposed methods are linked to the problems, claims, experiments, or limitations they address; experiments are linked to the methods, datasets/materials, metrics, and results they evaluate; results are linked to the experiments that produced them and the claims they support or qualify; claims are linked to supporting results or reasoning; limitations are linked to affected methods, experiments, datasets/materials, assumptions, or claims; important concepts are linked through supported taxonomic, compositional, mechanistic, methodological, evidential, or evaluative relations; and generic concepts that remain isolated are removed.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.61" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.62" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.62.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.62.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.62.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p62.1" class="ltx_p">I have retrieved the following content from the paper ’{paper title}’: {content}</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.63" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:367.0pt;"></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.64" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.64.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.64.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.64.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p64.1" class="ltx_p">Please return a valid JSON object with the following structure. Each array may contain zero, one, or many objects of the shown form. The single object shown in each array is only a template; include as many objects as are supported by the paper.</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.65" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p65.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.66" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p66.1" class="ltx_p">    &quot;paper&quot;: {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.67" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p67.1" class="ltx_p">        &quot;name&quot;: &quot;{paper title}&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.68" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p68.1" class="ltx_p">        &quot;summary&quot;: &quot;detailed summary text&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.69" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p69.1" class="ltx_p">    },</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.70" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p70.1" class="ltx_p">    &quot;problems&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.71" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p71.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.72" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p72.1" class="ltx_p">            &quot;name&quot;: &quot;specific problem statement&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.73" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.73.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.73.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.73.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p73.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed problem description (MUST include specific context, datasets, values, or conditional parameters)&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.74" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.74.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.74.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.74.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p74.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of how the paper frames, motivates, or operationalizes this problem, including the task setting, failure of prior work, or research gap when available&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.75" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p75.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.76" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p76.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.77" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p77.1" class="ltx_p">    &quot;methods&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.78" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p78.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.79" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p79.1" class="ltx_p">            &quot;name&quot;: &quot;method name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.80" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.80.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.80.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.80.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p80.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed method description (MUST include specific context, datasets, values, or conditional parameters)&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.81" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.81.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.81.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.81.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p81.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of what the paper newly proposes or modifies in this method, and which problem, claim, experiment, or limitation it is meant to address&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.82" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p82.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.83" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p83.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.84" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p84.1" class="ltx_p">    &quot;experiments&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.85" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p85.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.86" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.86.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.86.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.86.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p86.1" class="ltx_p">            &quot;name&quot;: &quot;specific experiment, evaluation, ablation, assay, simulation, or analysis name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.87" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.87.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.87.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.87.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p87.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed experiment setup/procedure description (MUST include specific datasets, baselines, metrics, controls, conditions, sample sizes, or implementation settings when available)&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.88" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.88.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.88.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.88.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p88.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of the setup/procedure run by the paper and what method, dataset, metric, claim, or hypothesis it evaluates&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.89" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p89.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.90" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p90.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.91" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p91.1" class="ltx_p">    &quot;results&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.92" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p92.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.93" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p93.1" class="ltx_p">            &quot;name&quot;: &quot;quantitative or qualitative result&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.94" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.94.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.94.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.94.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p94.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed result description (MUST include specific context, datasets, values, or conditional parameters)&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.95" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.95.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.95.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.95.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p95.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of the measurement or observation reported, the condition under which it was obtained, and what claim, method, or comparison it supports or contradicts&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.96" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p96.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.97" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p97.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.98" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p98.1" class="ltx_p">    &quot;claims&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.99" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p99.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.100" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p100.1" class="ltx_p">            &quot;name&quot;: &quot;declarative scientific claim&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.101" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.101.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.101.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.101.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p101.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed claim description, including what the paper asserts and the conditions or scope under which the claim is meant to hold&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.102" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.102.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.102.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.102.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p102.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of the evidence, reasoning, experiment, or result in the paper that supports this assertion&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.103" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p103.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.104" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p104" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p104.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.105" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p105.1" class="ltx_p">    &quot;limitations&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.106" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p106" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p106.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.107" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.107.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.107.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.107.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p107.1" class="ltx_p">            &quot;name&quot;: &quot;specific limitation, failure mode, assumption, or open gap&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.108" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.108.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.108.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.108.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p108.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed limitation description, including affected methods, datasets, settings, assumptions, or boundary conditions when available&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.109" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.109.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.109.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.109.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p109" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p109.1" class="ltx_p">            &quot;relation_description&quot;: &quot;edge-specific explanation of the assumption, failure case, missing evidence, scope boundary, or unresolved gap that makes this a limitation&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.110" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.110.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p110.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.111" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.111.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p111.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.112" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p112.1" class="ltx_p">    &quot;formulas&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.113" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p113" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p113.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.114" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p114.1" class="ltx_p">            &quot;name&quot;: &quot;formula name or label&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.115" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.115.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p115.1" class="ltx_p">            &quot;summary&quot;: &quot;what does this formula represent&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.116" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p116.1" class="ltx_p">            &quot;tex&quot;: &quot;latex string&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.117" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.117.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p117.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.118" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p118.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.119" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p119.1" class="ltx_p">    &quot;concepts&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.120" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p120.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.121" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.121.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p121.1" class="ltx_p">            &quot;name&quot;: &quot;concept name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.122" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p122" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p122.1" class="ltx_p">            &quot;type&quot;: &quot;method|metric|task|material|assumption|</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.123" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p123.1" class="ltx_p">            hyperparameter|implementation_detail|concept&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.124" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.124.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.124.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.124.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p124.1" class="ltx_p">            &quot;summary&quot;: &quot;detailed definition, value, or description of the concept (MUST include specific context, datasets, values, or conditional parameters)&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.125" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p125.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.126" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p126.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.127" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p127.1" class="ltx_p">    &quot;relations&quot;: [</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.128" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p128" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p128.1" class="ltx_p">        {</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.129" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p129.1" class="ltx_p">            &quot;subject&quot;: &quot;entity name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.130" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p130" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p130.1" class="ltx_p">            &quot;object&quot;: &quot;entity name&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.131" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.131.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.131.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.131.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p131.1" class="ltx_p">            &quot;relation&quot;: &quot;concise, domain-specific relation label (not generic like ’uses’ or ’related to’)&quot;,</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.132" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.132.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.132.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A11.SS1.SSS2.p1.pic1.2.132.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p132.1" class="ltx_p">            &quot;description&quot;: &quot;edge-specific technical explanation of exactly how and why the subject relates to the object in this paper (MUST include specific context, datasets, values, or conditional parameters)&quot;</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.133" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p133.1" class="ltx_p">        }</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.134" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p134" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p134.1" class="ltx_p">    ]</span>
+</span></span></span></span>
+<span id="A11.SS1.SSS2.p1.pic1.2.135" class="ltx_p" style="width:367.0pt;"><span id="A11.SS1.SSS2.p1.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:367.0pt;--ltx-fg-color:#000000;"><span id="A11.SS1.SSS2.p1.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:367.0pt;">
+<span id="A11.SS1.SSS2.p1.pic1.p135" class="ltx_para ltx_noindent">
+<span id="A11.SS1.SSS2.p1.pic1.p135.1" class="ltx_p">}</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

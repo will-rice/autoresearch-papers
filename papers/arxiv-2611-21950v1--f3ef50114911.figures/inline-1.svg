@@ -1,0 +1,27 @@
+<svg id="p2.pic1" class="ltx_picture" color="#202A32" height="510" overflow="visible" version="1.1" viewbox="0 0 718 510" width="718"><g style="--ltx-stroke-color:#202A32;--ltx-fill-color:#202A32;" fill="#202A32" stroke="#202A32" stroke-width="0.4pt" transform="translate(0,510) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#F0F5F0;" fill="#F0F5F0" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.81 L 0 498.19 C 0 504.72 5.29 510 11.81 510 L 706.19 510 C 712.71 510 718 504.72 718 498.19 L 718 11.81 C 718 5.29 712.71 0 706.19 0 L 11.81 0 C 5.29 0 0 5.29 0 11.81 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 24.69 358.16)"><foreignobject style="--ltx-fo-width:48.32em;--ltx-fo-height:9.09em;--ltx-fo-depth:24em;font-size:10pt;" height="457.86" overflow="visible" transform="matrix(1 0 0 -1 0 125.76)" width="668.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="p2.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.32em;">
+<span id="p2.pic1.p2" class="ltx_para">
+<span id="p2.pic1.p2.1" class="ltx_p ltx_align_left"><span id="p2.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#426755;">DiscoveryAgent: A Framework for Scientist-centric Agentic AI</span></span>
+<span id="p2.pic1.p2.2" class="ltx_p ltx_align_left"><span id="p2.pic1.p2.2.1" class="ltx_text ltx_font_sansserif">Owen Queen<sup id="p2.pic1.p2.2.1.1" class="ltx_sup">1</sup></span><span id="p2.pic1.p2.2.2" class="ltx_text ltx_font_sansserif">,
+<span id="p2.pic1.p2.2.2.1" class="ltx_text">Ioana Ciucă<sup id="p2.pic1.p2.2.2.1.1" class="ltx_sup">1,2,*</sup></span>,
+<span id="p2.pic1.p2.2.2.2" class="ltx_text">Emma Dann<sup id="p2.pic1.p2.2.2.2.1" class="ltx_sup">1,3,*</sup></span>,
+<span id="p2.pic1.p2.2.2.3" class="ltx_text">Jean Somalwar<sup id="p2.pic1.p2.2.2.3.1" class="ltx_sup">1,2,4,*</sup></span>,
+<span id="p2.pic1.p2.2.2.4" class="ltx_text">Carine You<sup id="p2.pic1.p2.2.2.4.1" class="ltx_sup">1,*</sup></span>,
+<span id="p2.pic1.p2.2.2.5" class="ltx_text">Steven Dillmann<sup id="p2.pic1.p2.2.2.5.1" class="ltx_sup">1,2</sup></span>,
+<span id="p2.pic1.p2.2.2.6" class="ltx_text">Viraj Manwadkar<sup id="p2.pic1.p2.2.2.6.1" class="ltx_sup">1,2</sup></span>,
+<span id="p2.pic1.p2.2.2.7" class="ltx_text">Evan Gorrell<sup id="p2.pic1.p2.2.2.7.1" class="ltx_sup">5</sup></span>,
+<span id="p2.pic1.p2.2.2.8" class="ltx_text">Harrison G. Zhang<sup id="p2.pic1.p2.2.2.8.1" class="ltx_sup">1</sup></span>,
+<span id="p2.pic1.p2.2.2.9" class="ltx_text">Jonathan K Pritchard<sup id="p2.pic1.p2.2.2.9.1" class="ltx_sup">1</sup></span>,
+<span id="p2.pic1.p2.2.2.10" class="ltx_text">Risa H Wechsler<sup id="p2.pic1.p2.2.2.10.1" class="ltx_sup">1,2,6</sup></span>,
+<span id="p2.pic1.p2.2.2.11" class="ltx_text">James Zou<sup id="p2.pic1.p2.2.2.11.1" class="ltx_sup">1</sup></span></span></span>
+<span id="p2.pic1.p2.3" class="ltx_p"><span id="p2.pic1.p2.3.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#426755;">ABSTRACT</span></span>
+</span>
+<span id="p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="p2.pic1.p1.1" class="ltx_p">AI agents can assist scientific research, but balancing autonomous investigation with scientists’ ability to inspect and redirect ongoing work remains a central design challenge.
+We present <span id="p2.pic1.p1.1.1" class="ltx_text ltx_font_smallcaps">DiscoveryAgent</span>, a domain-agnostic, scientist-centric system that combines autonomous investigation with scientist-directed hypothesis steering.
+Scientists select, refine, or replace hypotheses between research rounds, while audit agents interrogate checkpointed records to trace claims, reproduce analyses, and inform subsequent decisions.
+Across two predictive modeling tasks, <span id="p2.pic1.p1.1.2" class="ltx_text ltx_font_smallcaps">DiscoveryAgent</span> produced the best variable-star classifier among evaluated baselines and, with scientist steering, a protein variant-effect predictor surpassed by only one of 106 ProteinGym baselines.
+We develop a rigorous checkpointing system that enables highly capable audit agents, a scalable form of oversight for agentic research.
+Audit agents autonomously identify errors at higher rates than previous AI scientist agents, and scientists collaborating with audit agents identify 14x more valid errors versus scientists performing manual review.
+In three case studies led by domain experts across physical science, social science, and life science, we developed a multimodal photometric-redshift estimator that resolves complementary failures of images and photometry, achieving 0.971 AUROC for low-redshift classification; documented an 83% rise in Florida homeowners-insurance premiums from 2013 to 2023, with a growing, regressive burden; and identified CD4<sup id="p2.pic1.p1.1.3" class="ltx_sup"><span id="p2.pic1.p1.1.3.1" class="ltx_text ltx_font_italic">+</span></sup> T-cell relay genes, which both receive and exert broad transcriptional regulation, enriched for autoimmune disease associations.
+Together, these results show how autonomous research can expand scientists’ empirical reach while centering their authority over research direction and their ability to understand and challenge the evidence.</span>
+</span></span></span></span></foreignobject></g></g></svg>
