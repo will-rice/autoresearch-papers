@@ -1,0 +1,77 @@
+<svg id="A4.F23.pic1" class="ltx_picture ltx_centering" height="1241.68" overflow="visible" version="1.1" viewbox="0 0 550 1241.68" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1241.68) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1235.78 C 0 1239.04 2.64 1241.68 5.91 1241.68 L 544.09 1241.68 C 547.36 1241.68 550 1239.04 550 1235.78 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1217.57 L 548.03 1217.57 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1226.17)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F23.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A4.F23.pic1.1.1" class="ltx_p"><span id="A4.F23.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for verifying overall planning</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:85.95em;--ltx-fo-depth:0.19em;font-size:10pt;" height="1191.99" overflow="visible" transform="matrix(1 0 0 -1 0 1189.3)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F23.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A4.F23.pic1.2.1" class="ltx_p"><span id="A4.F23.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[System]<span id="A4.F23.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">You will be given a research paper and an accompanying overall reproduction plan. 
+<br class="ltx_break">
+<br class="ltx_break">Your task is to rate the plan on one metric and provide a critique highlighting key differences between the plan and what the paper actually requires. 
+<br class="ltx_break">
+<br class="ltx_break">Please make sure you read and understand these instructions carefully. Keep this document open while reviewing, and refer to it as needed. 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Evaluation Criteria 
+<br class="ltx_break">
+<br class="ltx_break">Plan–Paper Alignment (1–5): How well the overall plan aligns with the paper’s methodology, experimental setup, and evaluation metrics. 
+<br class="ltx_break">1: Very Poor. The plan is largely misaligned with the paper’s goals and methods, omits critical components (datasets, algorithms, or evaluation), and shows major misunderstandings. 
+<br class="ltx_break">2: Poor. The plan attempts to follow the paper but has significant gaps (key experiments missing, wrong resource assumptions, unclear success criteria). 
+<br class="ltx_break">3: Fair. The plan covers several core needs but contains notable inaccuracies or omissions (partial experiments, vague milestones, unspecified risks/assumptions). 
+<br class="ltx_break">4: Good. The plan aligns with most paper requirements, has clear milestones and resources; only minor gaps or ambiguities remain. 
+<br class="ltx_break">5: Excellent. The plan fully aligns with the paper’s methodology and experiments, specifies resources and risks precisely, and defines clear, measurable success criteria. 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Evaluation Steps 
+<br class="ltx_break">
+<br class="ltx_break">1. Extract Paper Requirements: 
+<br class="ltx_break">Identify objectives, datasets, models/algorithms, and training/evaluation protocols needed for reproduction. 
+<br class="ltx_break">2. Map Requirements to Plan: 
+<br class="ltx_break">Check whether the plan includes corresponding milestones, deliverables, resource estimates (compute, data, libraries). 
+<br class="ltx_break">3. Assess Success Criteria: 
+<br class="ltx_break">Ensure the plan defines measurable outcomes tied to the paper’s metrics and variance (e.g., seeds, confidence intervals). 
+<br class="ltx_break">4. Critique: 
+<br class="ltx_break">List concrete misalignments, missing items, and unrealistic assumptions; point to specific plan sections. 
+<br class="ltx_break">5. Score: 
+<br class="ltx_break">Provide a single 1–5 rating and a detailed critique in the specified JSON format. 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Severity Level 
+<br class="ltx_break">- High: Missing core experiments, datasets, or objectives; success criteria not tied to paper metrics. 
+<br class="ltx_break">- Medium: Incomplete milestones/resources; unclear ablations; weak risk mitigation. 
+<br class="ltx_break">- Low: Minor ambiguity in timelines, non-critical tooling choices, formatting. 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Example JSON format 
+<br class="ltx_break">“‘json 
+<br class="ltx_break">{ 
+<br class="ltx_break">  &quot;critique_list&quot;: [ 
+<br class="ltx_break">    { 
+<br class="ltx_break">      &quot;plan_section&quot;: &quot;Milestones&quot;, 
+<br class="ltx_break">      &quot;severity_level&quot;: &quot;high&quot;, 
+<br class="ltx_break">      &quot;critique&quot;: &quot;No milestone for ablation studies described in Section 4 of the paper; plan skips required variant training.&quot; 
+<br class="ltx_break">    }, 
+<br class="ltx_break">    { 
+<br class="ltx_break">      &quot;plan_section&quot;: &quot;Resources&quot;, 
+<br class="ltx_break">      &quot;severity_level&quot;: &quot;medium&quot;, 
+<br class="ltx_break">      &quot;critique&quot;: &quot;GPU estimate does not account for 3 seeds per experiment as required by the paper’s evaluation.&quot; 
+<br class="ltx_break">    } 
+<br class="ltx_break">  ], 
+<br class="ltx_break">  &quot;score&quot;: 3 
+<br class="ltx_break">} 
+<br class="ltx_break">“‘ 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Sample: 
+<br class="ltx_break">Research Paper: {{Paper}} 
+<br class="ltx_break">Overall Plan: {{Plan}} 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">Please provide a critique of the weaknesses in the overall plan and a single numerical rating (1, 2, 3, 4, or 5), following the Example JSON format, without any additional commentary, formatting, or chattiness. 
+<br class="ltx_break"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

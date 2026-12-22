@@ -1,0 +1,63 @@
+<svg id="A3.SS1.p1.pic1" class="ltx_picture" height="653.7" overflow="visible" version="1.1" viewbox="0 0 676.77 653.7" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,653.7) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 647.8 C 0 651.06 2.64 653.7 5.91 653.7 L 670.87 653.7 C 674.13 653.7 676.77 651.06 676.77 647.8 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 632.28 L 674.8 632.28 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 638.19)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A3.SS1.p1.pic1.1.1" class="ltx_p"><span id="A3.SS1.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Initial Idea</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 613.69)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.49em;--ltx-fo-depth:43.36em;font-size:10pt;" class="ltx_minipage" height="606.7" overflow="visible" transform="matrix(1 0 0 -1 0 6.78)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A3.SS1.p1.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">&quot;Name&quot;: &quot;compositional_regularization_nn&quot;,
+&quot;Title&quot;: &quot;Enhancing Compositional Generalization in Neural Networks via Compositional
+Regularization&quot;,
+&quot;Short Hypothesis&quot;: &quot;Introducing a compositional regularization term during training can
+encourage neural networks to develop compositional representations, thereby improving their
+ability to generalize to novel combinations of known components.&quot;,
+&quot;Related Work&quot;: &quot;Previous work has highlighted the challenges neural networks face in achieving
+compositional generalization. Studies such as ’Compositional Generalization through Abstract
+Representations in Human and Artificial Neural Networks’ (Ito et al., NeurIPS 2022) have
+explored abstract representations to tackle this issue. However, limited research focuses on
+directly incorporating explicit regularization terms into the training objective to enforce
+compositional structures. Our proposal distinguishes itself by introducing a novel
+regularization approach that penalizes deviations from predefined compositional patterns during
+training, encouraging the network to internalize compositional rules.&quot;,
+&quot;Abstract&quot;: &quot;Neural networks excel in many tasks but often struggle with compositional
+generalization\u2014the ability to understand and generate novel combinations of familiar
+components. This limitation hampers their performance on tasks requiring systematic
+generalization beyond the training data. In this proposal, we introduce a novel training method
+that incorporates an explicit compositional regularization term into the loss function of
+neural networks. This regularization term is designed to encourage the formation of
+compositional representations by penalizing the network when its internal representations
+deviate from expected compositional structures. We hypothesize that this approach will enhance
+the network’s ability to generalize to unseen combinations, mimicking human-like compositional
+reasoning. We will test our method on synthetic benchmarks like the SCAN and COGS datasets,
+which are specifically designed to evaluate compositional generalization, as well as on real-
+world tasks such as machine translation and semantic parsing. By comparing our method to
+baseline models and existing approaches, we aim to demonstrate significant improvements in
+generalization performance. This work offers a new avenue for enforcing compositionality in
+neural networks through regularization, potentially bridging the gap between neural network
+capabilities and human cognitive flexibility.&quot;,
+&quot;Experiments&quot;: [
+    &quot;Implement the compositional regularization term and integrate it into the loss function of
+    standard sequence-to-sequence neural network architectures with attention mechanisms.&quot;,
+    &quot;Train models on synthetic datasets like SCAN and COGS, evaluating performance on
+    compositional generalization tasks with and without the regularization term.&quot;,
+    &quot;Apply the method to real-world tasks such as machine translation using the IWSLT dataset
+    and semantic parsing with the GeoQuery dataset, assessing improvements in generalization to
+    new language constructs.&quot;,
+    &quot;Analyze the learned representations by visualizing embedding spaces and utilizing
+    compositionality metrics to assess how the regularization affects internal
+    representations.&quot;,
+    &quot;Conduct ablation studies to determine the impact of different strengths of the
+    regularization term, identifying the optimal balance between enforcing compositionality and
+    maintaining overall performance.&quot;,
+    &quot;Compare the proposed method against other approaches aimed at improving compositional
+    generalization, such as meta-learning techniques and specialized architectures.&quot;
+],
+&quot;Risk Factors and Limitations&quot;: [
+    &quot;The effectiveness of the compositional regularization may vary across different datasets
+    and tasks, potentially limiting its generalizability.&quot;,
+    &quot;An improperly balanced regularization term could negatively impact model performance on
+    the primary task, leading to lower accuracy.&quot;,
+    &quot;Additional computational overhead from calculating the regularization term may increase
+    training time and resource requirements.&quot;,
+    &quot;Defining appropriate compositional structures for complex or less-understood domains may
+    be challenging, affecting the applicability of the method.&quot;,
+    &quot;The approach may face scalability issues when applied to very large models or datasets
+    common in industrial applications.&quot;
+]
+</pre></span></span></foreignobject></g></g></svg>

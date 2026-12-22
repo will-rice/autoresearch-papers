@@ -1,0 +1,34 @@
+<svg id="A4.F17.pic1" class="ltx_picture ltx_centering" height="444.67" overflow="visible" version="1.1" viewbox="0 0 550 444.67" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,444.67) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 438.76 C 0 442.03 2.64 444.67 5.91 444.67 L 544.09 444.67 C 547.36 444.67 550 442.03 550 438.76 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 420.56 L 548.03 420.56 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 429.16)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F17.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A4.F17.pic1.1.1" class="ltx_p"><span id="A4.F17.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for generating the configuration file in the planning stage</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:28.35em;--ltx-fo-depth:0.19em;font-size:10pt;" height="394.97" overflow="visible" transform="matrix(1 0 0 -1 0 392.28)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F17.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A4.F17.pic1.2.1" class="ltx_p"><span id="A4.F17.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[User]<span id="A4.F17.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">You write elegant, modular, and maintainable code. Adhere to Google-style guidelines. 
+<br class="ltx_break"></span></span></span>
+<span id="A4.F17.pic1.2.2" class="ltx_p"><span id="A4.F17.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on the paper, plan, design specified previously, follow the &quot;Format Example&quot; and generate the code. 
+<br class="ltx_break">Extract the training details from the above paper (e.g., learning rate, batch size, epochs, etc.), follow the &quot;Format example&quot; and generate the code.
+DO NOT FABRICATE DETAILS — only use what the paper provides.
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.3" class="ltx_p"><span id="A4.F17.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">You must write ‘config.yaml‘.
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.4" class="ltx_p"><span id="A4.F17.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">ATTENTION: Use ’##’ to SPLIT SECTIONS, not ’#’. Your output format must follow the example below exactly.
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.5" class="ltx_p"><span id="A4.F17.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">—–
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.6" class="ltx_p"><span id="A4.F17.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;"># Format Example
+<br class="ltx_break">## Code: config.yaml
+<br class="ltx_break">“‘yaml
+<br class="ltx_break">## config.yaml
+<br class="ltx_break">training:
+<br class="ltx_break">  learning_rate: …
+<br class="ltx_break">  batch_size: …
+<br class="ltx_break">  epochs: …
+<br class="ltx_break">…
+<br class="ltx_break">“‘
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.7" class="ltx_p"><span id="A4.F17.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">—–
+<br class="ltx_break"></span></span>
+<span id="A4.F17.pic1.2.8" class="ltx_p"><span id="A4.F17.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Code: config.yaml
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

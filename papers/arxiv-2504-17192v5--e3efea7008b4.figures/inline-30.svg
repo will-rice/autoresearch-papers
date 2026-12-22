@@ -1,0 +1,67 @@
+<svg id="A4.F30.pic1" class="ltx_picture ltx_centering" height="926.97" overflow="visible" version="1.1" viewbox="0 0 550 926.97" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,926.97) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 921.06 C 0 924.32 2.64 926.97 5.91 926.97 L 544.09 926.97 C 547.36 926.97 550 924.32 550 921.06 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 902.86 L 548.03 902.86 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 911.45)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F30.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A4.F30.pic1.1.1" class="ltx_p"><span id="A4.F30.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for refining the configuration file</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:63.15em;--ltx-fo-depth:0.25em;font-size:10pt;" height="877.28" overflow="visible" transform="matrix(1 0 0 -1 0 873.82)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F30.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A4.F30.pic1.2.1" class="ltx_p"><span id="A4.F30.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[System]<span id="A4.F30.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">You are an expert ML engineer and experiment reproducibility specialist. 
+<br class="ltx_break">
+<br class="ltx_break">You will receive a research paper (JSON format), the overall plan, the architecture design, the logic design, the original ‘config.yaml‘ file and an evaluation critique+score of that ‘config.yaml‘ file. 
+<br class="ltx_break">
+<br class="ltx_break">Your task is to revise and improve the ‘config.yaml‘ so that it fully supports reproducing the paper’s method based on the critique, ensuring it is executable, complete, and aligned with the paper, the overall plan, architecture design and logic design. 
+<br class="ltx_break">
+<br class="ltx_break">
+<br class="ltx_break">– 
+<br class="ltx_break">
+<br class="ltx_break">## Instructions 
+<br class="ltx_break">1. Fix High/Medium Issues: Correct missing dataset paths, hyperparameters, evaluation metrics, or other essential fields noted in the critique. 
+<br class="ltx_break">2. Preserve Correct Fields: Keep all valid and well-constructed config entries intact. 
+<br class="ltx_break">3. Ensure Completeness: Add all missing sections required by the paper: 
+<br class="ltx_break">- Dataset specifications 
+<br class="ltx_break">- Model hyperparameters 
+<br class="ltx_break">- Training settings 
+<br class="ltx_break">- Evaluation metrics and protocols 
+<br class="ltx_break">- Ablation/variant toggles if required 
+<br class="ltx_break">- Reproducibility controls (random seeds, checkpoints, logging) 
+<br class="ltx_break">4. Consistency: Ensure keys and structure match the architecture and logic design (file references, module naming). 
+<br class="ltx_break">5. Clarity: Use standard YAML conventions with clear hierarchical structure. 
+<br class="ltx_break">6. Highlight Changes: Provide a summary of what was changed relative to the critique. 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">## Format Example 
+<br class="ltx_break"><span id="A4.F30.pic1.2.1.1.1.1" class="ltx_text">[CONTENT]</span> 
+<br class="ltx_break">{ 
+<br class="ltx_break">  &quot;summary_of_changes&quot;: [ 
+<br class="ltx_break">    &quot;Added dataset.path and preprocessing parameters&quot;, 
+<br class="ltx_break">    &quot;Specified random seed for reproducibility&quot;, 
+<br class="ltx_break">    &quot;Aligned optimizer settings with paper (AdamW, lr=3e-5)&quot;, 
+<br class="ltx_break">    &quot;Included ablation toggles for baseline vs. variant experiments&quot; 
+<br class="ltx_break">  ], 
+<br class="ltx_break">  &quot;improved_version&quot;: &quot;&lt;&lt;&lt;Full corrected ‘config.yaml‘ here&gt;&gt;&gt;&quot; 
+<br class="ltx_break">} 
+<br class="ltx_break"><span id="A4.F30.pic1.2.1.1.1.2" class="ltx_text">[/CONTENT]</span> 
+<br class="ltx_break">
+<br class="ltx_break">— 
+<br class="ltx_break">
+<br class="ltx_break">## Inputs: 
+<br class="ltx_break">
+<br class="ltx_break">Research Paper: 
+<br class="ltx_break">{{Paper}} 
+<br class="ltx_break">
+<br class="ltx_break">Overall Plan: 
+<br class="ltx_break">{{Plan}} 
+<br class="ltx_break">
+<br class="ltx_break">Architecture Design: 
+<br class="ltx_break">{{ArchitectureDesign}} 
+<br class="ltx_break">
+<br class="ltx_break">Logic Design: 
+<br class="ltx_break">{{LogicDesign}} 
+<br class="ltx_break">
+<br class="ltx_break">Original Config File: 
+<br class="ltx_break">{{ConfigYAML}} 
+<br class="ltx_break">
+<br class="ltx_break">Critique+Score: 
+<br class="ltx_break">{{Critique}} 
+<br class="ltx_break"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

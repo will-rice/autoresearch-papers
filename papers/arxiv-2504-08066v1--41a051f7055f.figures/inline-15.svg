@@ -1,0 +1,46 @@
+<svg id="A3.SS3.SSS1.p1.pic1" class="ltx_picture" height="471.05" overflow="visible" version="1.1" viewbox="0 0 676.77 471.05" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,471.05) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 465.15 C 0 468.41 2.64 471.05 5.91 471.05 L 670.87 471.05 C 674.13 471.05 676.77 468.41 676.77 465.15 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 449.63 L 674.8 449.63 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 455.54)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.SSS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A3.SS3.SSS1.p1.pic1.1.1" class="ltx_p"><span id="A3.SS3.SSS1.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Idea</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 431.04)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.49em;--ltx-fo-depth:30.16em;font-size:10pt;" class="ltx_minipage" height="424.05" overflow="visible" transform="matrix(1 0 0 -1 0 6.78)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A3.SS3.SSS1.p1.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">&quot;Name&quot;: &quot;real_world_pest_detection&quot;,
+&quot;Title&quot;: &quot;Real-World Challenges in Pest Detection Using Deep Learning: An Investigation into
+Failures and Solutions&quot;,
+&quot;Short Hypothesis&quot;: &quot;Deep learning models for pest detection often fail to generalize in real-
+world agricultural settings due to data quality issues, environmental variability, and model
+limitations. Investigating these failures can lead to more robust solutions.&quot;,
+&quot;Related Work&quot;: &quot;Several studies, such as those by Agarwal et al. (2023) and Dong et al.
+(2024), have explored deep learning for pest detection in agriculture. These studies generally
+report high accuracy in controlled settings but often do not address real-world deployment
+challenges. Our proposal distinguishes itself by focusing on the negative outcomes and the
+underlying reasons behind these failures.&quot;,
+&quot;Abstract&quot;: &quot;Accurate pest detection is vital for protecting crops and ensuring food security.
+While deep learning models have shown promise in controlled environments, their performance
+often degrades in real-world applications. This proposal aims to investigate the reasons behind
+these failures. We hypothesize that data quality issues, environmental variability, and model
+limitations are significant factors. By conducting a series of experiments, we will explore
+these challenges in depth and propose robust solutions to improve the generalizability of deep
+learning models for pest detection. Our research will provide valuable insights for the
+agricultural community and contribute to the development of more reliable AI tools for
+precision farming.&quot;,
+&quot;Experiments&quot;: [
+    &quot;1. **Data Quality Analysis**: Collect a diverse dataset of pest images from different
+    agricultural environments and analyze its quality. Identify common issues such as label
+    noise, class imbalance, and distribution shift.&quot;,
+    &quot;2. **Model Robustness Testing**: Train state-of-the-art deep learning models (e.g.,
+    YOLOv8, EfficientNetB3) on the collected dataset and evaluate their performance in
+    controlled vs. real-world settings. Metrics: Mean Average Precision (mAP), F1 Score.&quot;,
+    &quot;3. **Environmental Variability Study**: Evaluate model performance under different
+    environmental conditions (e.g., lighting, weather). Identify which conditions most
+    significantly impact model accuracy.&quot;,
+    &quot;4. **Failure Mode Analysis**: Conduct a detailed analysis of misclassifications to
+    identify common patterns and potential causes (e.g., feature overlap between pests and
+    background).&quot;,
+    &quot;5. **Improvement Strategies**: Implement and test various strategies to mitigate
+    identified challenges, such as data augmentation, domain adaptation, and model ensembling.
+    Evaluate their effectiveness in improving model robustness.&quot;
+],
+&quot;Risk Factors and Limitations&quot;: &quot;Potential risks include the availability and quality of real-
+world data, the computational demands of training and testing multiple deep learning models,
+and the generalizability of the findings to different types of pests and crops. Additionally,
+environmental factors may introduce variability that is challenging to control.&quot;,
+&quot;Code&quot;: &quot;from datasets import ...&quot;
+</pre></span></span></foreignobject></g></g></svg>

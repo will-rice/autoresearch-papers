@@ -1,0 +1,51 @@
+<svg id="Sx1.SS1.p2.pic1" class="ltx_picture" height="2035.23" overflow="visible" version="1.1" viewbox="0 0 226.76 2035.23" width="226.76"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2035.23) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 9.84 L 0 2025.39 C 0 2030.83 4.41 2035.23 9.84 2035.23 L 216.91 2035.23 C 222.35 2035.23 226.76 2030.83 226.76 2025.39 L 226.76 9.84 C 226.76 4.41 222.35 0 216.91 0 L 9.84 0 C 4.41 0 0 4.41 0 9.84 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 9.84 L 1.97 1997.21 L 224.79 1997.21 L 224.79 9.84 C 224.79 5.49 221.26 1.97 216.91 1.97 L 9.84 1.97 C 5.49 1.97 1.97 5.49 1.97 9.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 2019.72)"><foreignobject style="--ltx-fo-width:11.53em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.2em;font-size:10pt;" height="26.21" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="159.54"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="Sx1.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:11.53em;">
+<span id="Sx1.SS1.p2.pic1.1.1" class="ltx_p"><span id="Sx1.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Example prompt for AI scientist in BAIS-SD</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1975.79)"><foreignobject style="--ltx-fo-width:13.26em;--ltx-fo-height:0.69em;--ltx-fo-depth:141.8em;font-size:10pt;" height="1971.64" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="183.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="Sx1.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:13.26em;">
+<span id="Sx1.SS1.p2.pic1.2.1" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">I am a bioinformatician and I am doing research on newly measured single-cell transcriptomic data. I now give you the data file (in h5ad format) and the background information about the dataset and my research. I need you to finish the following multiple-choice questions. You need to analyze the data based on the question and give the right option. The answer can be derived from data (some of them may need some extra knowledge, but most are derived mainly from data analysis). The necessary metadata is stored in adata.obs, you can read them and choose the useful ones. Here is the information and the question:
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.2" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Background<span id="Sx1.SS1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium">:</span></span></span>
+<span id="Sx1.SS1.p2.pic1.2.3" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Lung development is a highly complex process involving a diverse array of cell types, yet our understanding of late-stage human lung development remains incomplete. Animal models have provided critical insights, but translating these findings to human biology is challenging due to species differences. To address this gap, we used single-cell RNA sequencing (scRNA-seq) to create a molecular atlas of newborn human lung cells. This allows us to define distinct cellular populations and their gene signatures, offering new insights into the structural and functional maturation of the human lung at birth.
+Sample Source: Two one-day-old newborn human lungs were obtained through organ donation. One was from a full-term infant (38 weeks gestational age), and the other was preterm (31 weeks gestational age).
+Cell Isolation &amp; Processing: Lungs were enzymatically digested to obtain single-cell suspensions, which were frozen and later used for sequencing.
+Sequencing Platform: Chromium 10X Genomics system (v2 chemistry), sequenced on a HiSeq4000.
+Final Dataset: 5,499 high-quality cells, including epithelial, endothelial, mesenchymal, and immune cells.
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.4" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question<span id="Sx1.SS1.p2.pic1.2.4.1.1" class="ltx_text ltx_font_medium">:</span></span></span>
+<span id="Sx1.SS1.p2.pic1.2.5" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Which major cell type was found to be the most abundant in the newborn human lung based on single-cell transcriptome data?</span></span>
+<span id="Sx1.SS1.p2.pic1.2.6" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">A) Endothelial cells</span></span>
+<span id="Sx1.SS1.p2.pic1.2.7" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">B) Epithelial cells</span></span>
+<span id="Sx1.SS1.p2.pic1.2.8" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">C) Mesenchymal cells</span></span>
+<span id="Sx1.SS1.p2.pic1.2.9" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">D) Immune cells
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.10" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">Which of the following markers was specifically associated with immature matrix fibroblasts in the newborn lung?</span></span>
+<span id="Sx1.SS1.p2.pic1.2.11" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">A) SFTPB</span></span>
+<span id="Sx1.SS1.p2.pic1.2.12" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">B) HES1</span></span>
+<span id="Sx1.SS1.p2.pic1.2.13" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">C) CDH5</span></span>
+<span id="Sx1.SS1.p2.pic1.2.14" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">D) PTPRC
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.15" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on single-cell transcriptomic data, what was a key characteristic of immune cells in the newborn human lung?</span></span>
+<span id="Sx1.SS1.p2.pic1.2.16" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">A) They were only detected in one of the two donors.</span></span>
+<span id="Sx1.SS1.p2.pic1.2.17" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">B) They were exclusively macrophages.</span></span>
+<span id="Sx1.SS1.p2.pic1.2.18" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">C) They included T cells, B cells, and macrophages with donor-to-donor variation.</span></span>
+<span id="Sx1.SS1.p2.pic1.2.19" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">D) They showed no expression of leukocyte markers.
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.20" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">The estimated developmental state of human newborn lung cells, based on murine postnatal development, was closest to which range of murine postnatal days?</span></span>
+<span id="Sx1.SS1.p2.pic1.2.21" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.21.1" class="ltx_text" style="--ltx-fg-color:#000000;">A) 1–3 days</span></span>
+<span id="Sx1.SS1.p2.pic1.2.22" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">B) 4–9 days</span></span>
+<span id="Sx1.SS1.p2.pic1.2.23" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">C) 10–15 days</span></span>
+<span id="Sx1.SS1.p2.pic1.2.24" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.24.1" class="ltx_text" style="--ltx-fg-color:#000000;">D) 16–20 days
+
+<br class="ltx_break"></span></span>
+<span id="Sx1.SS1.p2.pic1.2.25" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.25.1" class="ltx_text" style="--ltx-fg-color:#000000;">What evidence supports the presence of two distinct matrix fibroblast populations in the newborn lung?</span></span>
+<span id="Sx1.SS1.p2.pic1.2.26" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.26.1" class="ltx_text" style="--ltx-fg-color:#000000;">A) Differential expression of EPCAM and PECAM1</span></span>
+<span id="Sx1.SS1.p2.pic1.2.27" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.27.1" class="ltx_text" style="--ltx-fg-color:#000000;">B) Separation of cells based on mitochondrial gene content</span></span>
+<span id="Sx1.SS1.p2.pic1.2.28" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.28.1" class="ltx_text" style="--ltx-fg-color:#000000;">C) Identification of distinct gene expression profiles, including COL6A3 and TCF21</span></span>
+<span id="Sx1.SS1.p2.pic1.2.29" class="ltx_p"><span id="Sx1.SS1.p2.pic1.2.29.1" class="ltx_text" style="--ltx-fg-color:#000000;">D) Complete absence of mesenchymal markers in one fibroblast population</span></span>
+</span></span></span></foreignobject></g></g></svg>

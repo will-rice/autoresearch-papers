@@ -1,0 +1,60 @@
+<svg id="A3.SSx8.SSS4.p1.pic1" class="ltx_picture" height="519.04" overflow="visible" version="1.1" viewbox="0 0 676.77 519.04" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,519.04) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00BF00;" fill="#00BF00" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 513.14 C 0 516.4 2.64 519.04 5.91 519.04 L 670.87 519.04 C 674.13 519.04 676.77 516.4 676.77 513.14 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 481.98 L 674.8 481.98 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 487.89)"><foreignobject style="--ltx-fo-width:49.49em;--ltx-fo-height:1.83em;--ltx-fo-depth:0em;font-size:10pt;" height="25.25" overflow="visible" transform="matrix(1 0 0 -1 0 25.25)" width="684.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SSx8.SSS4.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:49.49em;">
+<span id="A3.SSx8.SSS4.p1.pic1.1.1" class="ltx_p"><span id="A3.SSx8.SSS4.p1.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Reviewer #1: Review of Real-World Challenges in Pest Detection Using Deep Learning: An Investigation into Failures and Solutions.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 464.25)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.43em;--ltx-fo-depth:32.56em;font-size:10pt;" class="ltx_minipage" height="456.4" overflow="visible" transform="matrix(1 0 0 -1 0 5.92)" width="45.78em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A3.SSx8.SSS4.p1.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Summary
+This paper studies deep learning methods in pest detection applications. It highlights the need
+for more research and attempts to perform first experiments in this area.
+
+Results
+The paper performs experiments on an image classifier, a ResNet-18 trained on ImageNet, fine-
+tuned on the Crop Pest and Disease dataset. It uses various data augmentations to emulate the
+real-world conditions and further trains the model using &quot;multi-dataset training&quot;. The model
+performance is measured in accuracy, loss, and Environmental Robustness Score (ERS). The first
+experiment investigates the effect tuning the learning rate has on training. The paper claims
+that a lower learning rate leads to a higher generalisation. The second experiment investigates
+the model’s generalisation across different datasets. The paper claims that training the model on
+EuroSAT and CIFAR-10 datasets leads to better generalisation.
+
+Strengths
+The paper’s background, motivation, and related work are well written. The motivation to study
+generalisation of deep learning methods in real-world agricultural applications is good.
+
+Weaknesses
+- The experiments are unmotivated and unclear.
+- It is unclear how the choice of augmentation methods are related to &quot;real-world environmental
+variability.&quot;
+- The choice of ERS is unmotivated and no intuition on the score is given in the paper.
+- The learning rate experiment conclusion that the model’s generalization and robustness to real-
+world setting seems misleading since only 5 learning rates are used and the models are only
+trained for 10 epochs. Furthermore, the model was not tested in a real-world deployment.
+It is unclear what the paper means by &quot;multi-dataset training&quot; especially since the datasets have
+a different number of classes. Thus, the results of this experiment are unclear.
+- The paper claims to have studied &quot;deploying deep learning models for pest detection in real-
+world agricultural settings&quot;, however, the paper does not test the trained model in a real-world
+setting. Thus, the paper’s conclusions are misleading.
+
+General Remarks
+- In the introduction, the difference between &quot;controlled environment&quot; and &quot;real-world
+agricultural settings&quot; should be explained since the experiments are not performed in a real-
+world deployment.
+- Plots are small and difficult to read. Increasing the font size would help as well.
+- In Figure 1, it would be helpful if the Train and Validation lines for the same learning rate
+were the same colour.
+- In Figure 1, it is unclear whether the ERS scores are evaluated on the train or validation
+dataset.
+- Unclear why the results in Figure 4 are pushed to the appendix and not combined with Figure 2
+similar to Figure 1.
+- References to the datasets are missing, e.g., the Crop Pest and Disease dataset.
+
+Concluding Remarks
+Overall, the paper addresses an interesting real-world problem. However, the lack of detail in
+the experiment section limits the strength of the conclusions, as the experimental results are
+not sufficiently supported by evidence. In its current state, it is of the reviewer’s opinion
+that the paper does not meet the standard for publication. The authors are encouraged to further
+develop this research and consider deploying the model in a real-world setting to strengthen the
+validity of their findings.
+
+Rating: 3: Clear rejection
+Award: No Award
+Confidence: 4: The reviewer is confident but not absolutely certain that the evaluation is correct
+</pre></span></span></foreignobject></g></g></svg>

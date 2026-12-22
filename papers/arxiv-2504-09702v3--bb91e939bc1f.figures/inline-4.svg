@@ -1,0 +1,23 @@
+<svg id="A8.p2.pic1" class="ltx_picture" height="238.57" overflow="visible" version="1.1" viewbox="0 0 477.38 238.57" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,238.57) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 232.67 C 0 235.93 2.64 238.57 5.91 238.57 L 471.47 238.57 C 474.73 238.57 477.38 235.93 477.38 232.67 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 232.67 C 1.97 234.84 3.73 236.6 5.91 236.6 L 471.47 236.6 C 473.65 236.6 475.41 234.84 475.41 232.67 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.89)"><foreignobject style="--ltx-fo-width:33.2em;--ltx-fo-height:15.03em;--ltx-fo-depth:0.23em;font-size:10pt;" height="211.02" overflow="visible" transform="matrix(1 0 0 -1 0 207.9)" width="459.39"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.2em;">
+<span id="A8.p2.pic1.1.1" class="ltx_p"><span id="A8.p2.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Your response must be a JSON object where the keys are the step numbers (as strings) and the values are the corresponding stage numbers (from 1 to 7) that best describe the agent’s activity at that step.
+
+<br class="ltx_break"></span></span>
+<span id="A8.p2.pic1.1.2" class="ltx_p"><span id="A8.p2.pic1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">IMPORTANT: When assigning a stage, review the steps before and after each step to understand the broader context.
+
+<br class="ltx_break"></span></span>
+<span id="A8.p2.pic1.1.3" class="ltx_p"><span id="A8.p2.pic1.1.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">IMPORTANT: The original trace has <span id="A8.p2.pic1.1.3.1.1" class="ltx_text ltx_font_typewriter">{original_step_count}</span> steps. Your response MUST contain exactly <span id="A8.p2.pic1.1.3.1.2" class="ltx_text ltx_font_typewriter">{original_step_count}</span> keys, numbered from &quot;1&quot; to &quot;<span id="A8.p2.pic1.1.3.1.3" class="ltx_text ltx_font_typewriter">{original_step_count}</span>&quot;.
+
+<br class="ltx_break"></span></span>
+<span id="A8.p2.pic1.1.4" class="ltx_p"><span id="A8.p2.pic1.1.4.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Example output format:</span></span><pre id="A8.p2.pic1.1.5" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+{
+    &quot;1&quot;: 1,
+    &quot;2&quot;: 1,
+    &quot;3&quot;: 4,
+    &quot;4&quot;: 6,
+    &quot;5&quot;: 7,
+    &quot;6&quot;: 7,
+    ...
+}
+</pre>
+</span></span></span></foreignobject></g></g></svg>

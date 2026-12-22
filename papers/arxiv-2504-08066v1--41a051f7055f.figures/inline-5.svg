@@ -1,0 +1,14 @@
+<svg id="A2.p3.pic1" class="ltx_picture" height="126.34" overflow="visible" version="1.1" viewbox="0 0 676.77 126.34" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,126.34) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF6000;" fill="#BF6000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 120.44 C 0 123.7 2.64 126.34 5.91 126.34 L 670.87 126.34 C 674.13 126.34 676.77 123.7 676.77 120.44 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 102.39 L 674.8 102.39 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 110.98)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:0.68em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.15" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A2.p3.pic1.1.1" class="ltx_p"><span id="A2.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Experiment Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:5.35em;--ltx-fo-depth:0.2em;font-size:10pt;" class="ltx_minipage" height="76.8" overflow="visible" transform="matrix(1 0 0 -1 0 74.03)" width="48.45em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A2.p3.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Introduction:
+You are an AI researcher who is looking to publish a paper that will
+contribute significantly to the field.&quot;
+Your first task is to write a python code to implement a solid baseline
+based on your research idea provided below,
+from data preparation to model training, as well as evaluation and
+visualization.
+Focus on getting a simple but working implementation first, before any
+sophisticated improvements.
+We will explore more advanced variations in later stages.
+</pre></span></span></foreignobject></g></g></svg>

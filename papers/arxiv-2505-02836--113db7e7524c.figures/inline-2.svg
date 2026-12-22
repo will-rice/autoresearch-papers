@@ -1,0 +1,166 @@
+<svg id="S7.SS2.p1.pic1" class="ltx_picture" height="1633.35" overflow="visible" version="1.1" viewbox="0 0 687.5 1633.35" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1633.35) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF8F8F;" fill="#BF8F8F" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1627.44 C 0 1630.7 2.64 1633.35 5.91 1633.35 L 681.59 1633.35 C 684.86 1633.35 687.5 1630.7 687.5 1627.44 L 687.5 5.91 C 687.5 2.64 684.86 0 681.59 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFCFC;" fill="#FFFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1609.24 L 685.53 1609.24 L 685.53 5.91 C 685.53 3.73 683.77 1.97 681.59 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1617.83)"><foreignobject style="--ltx-fo-width:40.49em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="560.27"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S7.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.49em;">
+<span id="S7.SS2.p1.pic1.1.1" class="ltx_p"><span id="S7.SS2.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Coarse Scene Planning Output Example</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1560.29)"><foreignobject style="--ltx-fo-width:46.56em;--ltx-fo-height:2.68em;--ltx-fo-depth:111.77em;font-size:10pt;" height="1583.66" overflow="visible" transform="matrix(1 0 0 -1 0 37.13)" width="644.26"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S7.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.56em;">
+<span id="S7.SS2.p1.pic1.2.1" class="ltx_p"><span id="S7.SS2.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User input: a gym room
+<br class="ltx_break"></span></span>
+<span id="S7.I2" class="ltx_enumerate" style="--ltx-enum-leftmargin:3.5em;">
+<span id="S7.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i1.1" class="ltx_text ltx_font_bold">Step 1:</span></span> 
+<span id="S7.I2.i1.p1" class="ltx_para">
+<span id="S7.I2.i1.p1.1" class="ltx_p"><span id="S7.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reviewing Object Categories for Gym-Related Items</span><span id="S7.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+</span>
+<br class="ltx_break"><span id="S7.I2.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">From the provided list, here are the relevant categories typically found in a gym setting:</span></span>
+<span id="S7.I2.i1.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="S7.I2.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i1.I1.i1.p1" class="ltx_para">
+<span id="S7.I2.i1.I1.i1.p1.1" class="ltx_p"><span id="S7.I2.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Exercise equipment: dumbbell, treadmill, weight, barbell</span></span>
+</span></span>
+<span id="S7.I2.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i1.I1.i2.p1" class="ltx_para">
+<span id="S7.I2.i1.I1.i2.p1.1" class="ltx_p"><span id="S7.I2.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Furniture or storage items: bench, shelf, cabinet</span></span>
+</span></span>
+<span id="S7.I2.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i1.I1.i3.p1" class="ltx_para">
+<span id="S7.I2.i1.I1.i3.p1.1" class="ltx_p"><span id="S7.I2.i1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Accessories and smaller items: towel, water bottle, yoga mat, scale, bag</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i2.1" class="ltx_text ltx_font_bold">Step 2:</span></span> 
+<span id="S7.I2.i2.p1" class="ltx_para">
+<span id="S7.I2.i2.p1.1" class="ltx_p"><span id="S7.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scene Interpretation</span><span id="S7.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+</span>
+<br class="ltx_break"><span id="S7.I2.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">The scene is a gym room, so the primary objects would focus on equipment for strength and cardio exercises, along with supportive items like shelves for organization and accessories like towels and water bottles for hydration.</span></span>
+</span></span>
+<span id="S7.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i3.1" class="ltx_text ltx_font_bold">Step 3:</span></span> 
+<span id="S7.I2.i3.p1" class="ltx_para">
+<span id="S7.I2.i3.p1.1" class="ltx_p"><span id="S7.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scene Layout and Object Selection</span></span>
+<span id="S7.I2.i3.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="S7.I2.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i3.I1.i1.p1" class="ltx_para">
+<span id="S7.I2.i3.I1.i1.p1.1" class="ltx_p"><span id="S7.I2.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Anchor object: Treadmill (as the main focus of cardio equipment)</span></span>
+</span></span>
+<span id="S7.I2.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i3.I1.i2.p1" class="ltx_para">
+<span id="S7.I2.i3.I1.i2.p1.1" class="ltx_p"><span id="S7.I2.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Other common objects: Dumbbell, Barbell,Bench, Shelf, Water bottle, Towel, Weight, Bag, Mat, Scale, Cabinet, Exercise ball, Fan, Mirror</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i4.1" class="ltx_text ltx_font_bold">Step 4:</span></span> 
+<span id="S7.I2.i4.p1" class="ltx_para">
+<span id="S7.I2.i4.p1.1" class="ltx_p"><span id="S7.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Object cross-check</span></span>
+<span id="S7.I2.i4.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="S7.I2.i4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i1.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i1.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Treadmill - 
+</span><span id="S7.I2.i4.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”treadmill”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i2.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i2.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Dumbbell - 
+</span><span id="S7.I2.i4.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”dumbbell”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i3.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i3.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Barbell – 
+</span><span id="S7.I2.i4.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”barbell”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i4.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i4.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Bench - 
+</span><span id="S7.I2.i4.I1.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”bench”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i5.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i5.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Shelf - 
+</span><span id="S7.I2.i4.I1.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i5.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”shelf”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i6.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i6.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Water bottle – 
+</span><span id="S7.I2.i4.I1.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i6.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”water bottle”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i7.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i7.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Towel – 
+</span><span id="S7.I2.i4.I1.i7.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i7.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”towel rack”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i8.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i8.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i8.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Weight – 
+</span><span id="S7.I2.i4.I1.i8.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i8.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”weight”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i9.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i9.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i9.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Bag – 
+</span><span id="S7.I2.i4.I1.i9.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i9.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”bag”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i10.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i10.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i10.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Mat – Not explicitly listed, but a close alternative like ”place mat”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i11" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i11.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i11.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i11.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Scale – 
+</span><span id="S7.I2.i4.I1.i11.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i11.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”scale (measuring instrument)”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i12" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i12.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i12.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i12.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Cabinet – 
+</span><span id="S7.I2.i4.I1.i12.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i12.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”cabinet”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i13" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i13.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i13.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i13.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Exercise ball – Not explicitly listed, but a close alternative like by ”ball”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i14" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i14.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i14.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i14.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Fan – 
+</span><span id="S7.I2.i4.I1.i14.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i14.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”fan”</span></span>
+</span></span>
+<span id="S7.I2.i4.I1.i15" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i4.I1.i15.p1" class="ltx_para">
+<span id="S7.I2.i4.I1.i15.p1.1" class="ltx_p"><span id="S7.I2.i4.I1.i15.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Mirror – 
+</span><span id="S7.I2.i4.I1.i15.p1.1.2" class="ltx_text" style="--ltx-fg-color:#00FF00;">✓</span><span id="S7.I2.i4.I1.i15.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+Available as ”mirror”</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i5.1" class="ltx_text ltx_font_bold">Step 5:</span></span> 
+<span id="S7.I2.i5.p1" class="ltx_para">
+<span id="S7.I2.i5.p1.1" class="ltx_p"><span id="S7.I2.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Plan Scene with Selected Objects</span></span>
+<span id="S7.I2.i5.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="S7.I2.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i5.I1.i1.p1" class="ltx_para">
+<span id="S7.I2.i5.I1.i1.p1.1" class="ltx_p"><span id="S7.I2.i5.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Background: Shelf and cabinet are placed to the side or back corner of the room for organization, holding smaller items. Mirror mounted on the back wall for checking exercise form. They serves as supportive equipments…It enhances depth and makes the room feel more spacious…</span></span>
+</span></span>
+<span id="S7.I2.i5.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i5.I1.i2.p1" class="ltx_para">
+<span id="S7.I2.i5.I1.i2.p1.1" class="ltx_p"><span id="S7.I2.i5.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Middle Ground: Treadmill is the primary cardio equipment and anchor object, anchoring the scene. Other objects such as bench and barbell are placed around the treadmill, allowing access from multiple directions for various exercises. They provide visual weight to the scene and represent strength-focused equipment…</span></span>
+</span></span>
+<span id="S7.I2.i5.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S7.I2.i5.I1.i3.p1" class="ltx_para">
+<span id="S7.I2.i5.I1.i3.p1.1" class="ltx_p"><span id="S7.I2.i5.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Foreground: Dumbbell, water bottle and other objects set closer to the viewer, easily accessible for hand-held exercises. It introduces a smaller, more detailed object in the front. They placed nearby, adding another layer of exercise options for core stability…</span></span>
+</span></span>
+</span>
+<span id="S7.I2.i5.p1.2" class="ltx_p"><span id="S7.I2.i5.p1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">This hierarchy ensures a balanced layout, where larger and bulkier items form the background… The middle ground includes the treadmill and training equipment, while smaller and accessible items like dumbbells occupy the foreground… This setup provides a clear layout for practical use and visual depth in the gym scene…</span></span>
+</span></span>
+<span id="S7.I2.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I2.i6.1" class="ltx_text ltx_font_bold">Step 6:</span></span> 
+<span id="S7.I2.i6.p1" class="ltx_para">
+<span id="S7.I2.i6.p1.1" class="ltx_p"><span id="S7.I2.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format</span><span id="S7.I2.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+A json file that include the available objects and a txt file that describe the scene planning.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

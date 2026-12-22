@@ -1,0 +1,130 @@
+<svg id="S7.SS1.p1.pic1" class="ltx_picture" height="1207.01" overflow="visible" version="1.1" viewbox="0 0 687.5 1207.01" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1207.01) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF8F8F;" fill="#BF8F8F" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1201.11 C 0 1204.37 2.64 1207.01 5.91 1207.01 L 681.59 1207.01 C 684.86 1207.01 687.5 1204.37 687.5 1201.11 L 687.5 5.91 C 687.5 2.64 684.86 0 681.59 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFCFC;" fill="#FFFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1182.9 L 685.53 1182.9 L 685.53 5.91 C 685.53 3.73 683.77 1.97 681.59 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1191.5)"><foreignobject style="--ltx-fo-width:40.49em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="560.27"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S7.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.49em;">
+<span id="S7.SS1.p1.pic1.1.1" class="ltx_p"><span id="S7.SS1.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Coarse Scene Planning Instruction Prompts</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1084.15)"><foreignobject style="--ltx-fo-width:46.56em;--ltx-fo-height:6.28em;--ltx-fo-depth:77.36em;font-size:10pt;" height="1157.33" overflow="visible" transform="matrix(1 0 0 -1 0 86.94)" width="644.26"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S7.SS1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.56em;">
+<span id="S7.SS1.p1.pic1.2.1" class="ltx_p"><span id="S7.SS1.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Description:
+<br class="ltx_break"><span id="S7.SS1.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium">You are responsible for generating a set of common objects and planning a scene based on these common objects. You will be given a list that includes all available object categories and a text prompt to describe a scene. This is a hard task, please think deeply and write down your analysis in following steps:</span></span></span>
+<span id="S7.I1" class="ltx_enumerate" style="--ltx-enum-leftmargin:3.5em;">
+<span id="S7.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i1.1" class="ltx_text ltx_font_bold">Step 1:</span></span> 
+<span id="S7.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Review All Categories</span></span>
+<span id="S7.I1.i1.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i1.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i1.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Begin by thoroughly reviewing the categories in the provided list.</span></span>
+</span></span>
+<span id="S7.I1.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">b.</span> 
+<span id="S7.I1.i1.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i1.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify potential groups or clusters of objects within this list that are commonly found in similar environments (e.g., furniture, electronics, household items, etc.).</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i2.1" class="ltx_text ltx_font_bold">Step 2:</span></span> 
+<span id="S7.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Interpret Input Prompt</span></span>
+<span id="S7.I1.i2.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i2.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i2.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Carefully read the input prompt. Understand the theme, primary activities, or the setting it describes, as these will guide your object selection. </span><em id="S7.I1.i2.I1.i1.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i2.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i2.I1.i1.p1.1.4" class="ltx_text"></span><span id="S7.I1.i2.I1.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> if the prompt gives: </span><span id="S7.I1.i2.I1.i1.p1.1.6" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">children playing room</span><span id="S7.I1.i2.I1.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">, then you may think of objects like tent, toy, bear, ball, chair, etc.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i3.1" class="ltx_text ltx_font_bold">Step 3:</span></span> 
+<span id="S7.I1.i3.p1" class="ltx_para">
+<span id="S7.I1.i3.p1.1" class="ltx_p"><span id="S7.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Object Selection</span></span>
+<span id="S7.I1.i3.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i3.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on the description, select at least 15 object categories from the list that match the scene.</span></span>
+</span></span>
+<span id="S7.I1.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">b.</span> 
+<span id="S7.I1.i3.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Determine the anchor object:</span></span>
+<span id="S7.I1.i3.I1.i2.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i3.I1.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">i.</span> 
+<span id="S7.I1.i3.I1.i2.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i2.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify the anchor object among the selected objects. Consider the following factors:</span></span>
+<span id="S7.I1.i3.I1.i2.I1.i1.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">A large object directly on the ground (</span><em id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1.4" class="ltx_text"></span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> floor, table, or shelf).</span></span>
+</span></span>
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">An object that influences where other objects are placed (</span><em id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1.4" class="ltx_text"></span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> a table in a dining room, and there are cups and fruits on the table).</span></span>
+</span></span>
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1" class="ltx_para">
+<span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1" class="ltx_p"><span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The object should logically anchor the scene and often defines the scene’s layout orientation. </span><em id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1.4" class="ltx_text"></span><span id="S7.I1.i3.I1.i2.I1.i1.I1.i3.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> the sofa in a front-facing view in the scene.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i4.1" class="ltx_text ltx_font_bold">Step 4:</span></span> 
+<span id="S7.I1.i4.p1" class="ltx_para">
+<span id="S7.I1.i4.p1.1" class="ltx_p"><span id="S7.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Object Cross-check</span></span>
+<span id="S7.I1.i4.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i4.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i4.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i4.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">I will give you $100 tips if you can cross-check whether objects in the scene can be found in the given category list or its relevant categories. </span><em id="S7.I1.i4.I1.i1.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i4.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i4.I1.i1.p1.1.4" class="ltx_text"></span><span id="S7.I1.i4.I1.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">, if there is a bookshelf in your planned scene, the bookshelf should also be found in the given list, or bookcase can be found in the list if bookshelf is not covered by the category. Otherwise, re-plan the scene.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i5.1" class="ltx_text ltx_font_bold">Step 5:</span></span> 
+<span id="S7.I1.i5.p1" class="ltx_para">
+<span id="S7.I1.i5.p1.1" class="ltx_p"><span id="S7.I1.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Plan Scene with Selected Objects</span></span>
+<span id="S7.I1.i5.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i5.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on the description and selected objects, plan the scene, keeping these aspects in mind:</span></span>
+<span id="S7.I1.i5.I1.i1.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i5.I1.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">i.</span> 
+<span id="S7.I1.i5.I1.i1.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Functionality</span><span id="S7.I1.i5.I1.i1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Choose objects that are contextually relevant to the scene (e.g., selecting a table, chair, flower vase, and utensils for a dining room), but do not generate any wall décor objects.</span></span>
+</span></span>
+<span id="S7.I1.i5.I1.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">ii.</span> 
+<span id="S7.I1.i5.I1.i1.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Spatial Hierarchy</span><span id="S7.I1.i5.I1.i1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:</span></span>
+<span id="S7.I1.i5.I1.i1.I1.i2.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please have a depth effect in the layout. For the depth effect, the scene should have some objects placed on the ground as the background, central, and in the front, resulting in a depth layout. </span><em id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1.4" class="ltx_text"></span><span id="S7.I1.i5.I1.i1.I1.i2.I1.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> the sofa and bookshelf are the background of the table and chair set in the living room.</span></span>
+</span></span>
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please have a supportive item in the layout. </span><em id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1.2" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1.4" class="ltx_text"></span><span id="S7.I1.i5.I1.i1.I1.i2.I1.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> the shoes, bag, and hat are in the display shelf in a clothes store, where the display shelf is a supportive item.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i5.I1.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">iii.</span> 
+<span id="S7.I1.i5.I1.i1.I1.i3.p1" class="ltx_para">
+<span id="S7.I1.i5.I1.i1.I1.i3.p1.1" class="ltx_p"><span id="S7.I1.i5.I1.i1.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Balance</span><span id="S7.I1.i5.I1.i1.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Ensure a mix of large and small objects to avoid overcrowding or under-populating the scene. </span><em id="S7.I1.i5.I1.i1.I1.i3.p1.1.3" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">i.e</em><span id="S7.I1.i5.I1.i1.I1.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">.</span><span id="S7.I1.i5.I1.i1.I1.i3.p1.1.5" class="ltx_text"></span><span id="S7.I1.i5.I1.i1.I1.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> taking the table as the center, there are flower vases, fruits, and cups on the table, and chairs are on the sides.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S7.I1.i6.1" class="ltx_text ltx_font_bold">Step 6:</span></span> 
+<span id="S7.I1.i6.p1" class="ltx_para">
+<span id="S7.I1.i6.p1.1" class="ltx_p"><span id="S7.I1.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format:</span></span>
+<span id="S7.I1.i6.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S7.I1.i6.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">a.</span> 
+<span id="S7.I1.i6.I1.i1.p1" class="ltx_para">
+<span id="S7.I1.i6.I1.i1.p1.1" class="ltx_p"><span id="S7.I1.i6.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Save the selected objects as a json file follow the output format:</span></span>
+<span id="S7.I1.i6.I1.i1.p1.2" class="ltx_quote">
+<span id="S7.I1.i6.I1.i1.p1.2.1" class="ltx_p"><span id="S7.I1.i6.I1.i1.p1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Anchor object</span><span id="S7.I1.i6.I1.i1.p1.2.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: </span>
+<br class="ltx_break"><span id="S7.I1.i6.I1.i1.p1.2.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Other common objects</span><span id="S7.I1.i6.I1.i1.p1.2.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">:</span></span>
+</span>
+</span></span>
+<span id="S7.I1.i6.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">b.</span> 
+<span id="S7.I1.i6.I1.i2.p1" class="ltx_para">
+<span id="S7.I1.i6.I1.i2.p1.1" class="ltx_p"><span id="S7.I1.i6.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Save scene planning as txt file.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
