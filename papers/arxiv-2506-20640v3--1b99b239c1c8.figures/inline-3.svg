@@ -1,0 +1,57 @@
+<svg id="A9.SS2.p1.pic1" class="ltx_picture" height="375.18" overflow="visible" version="1.1" viewbox="0 0 550 375.18" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,375.18) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF0000;" fill="#BF0000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 369.27 C 0 372.53 2.64 375.18 5.91 375.18 L 544.09 375.18 C 547.36 375.18 550 372.53 550 369.27 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF2F2;" fill="#FFF2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 351.07 L 548.03 351.07 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 359.66)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A9.SS2.p1.pic1.1.1" class="ltx_p"><span id="A9.SS2.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Strategy Distilation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:23.27em;--ltx-fo-depth:0.25em;font-size:10pt;" height="325.48" overflow="visible" transform="matrix(1 0 0 -1 0 322.02)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A9.SS2.p1.pic1.2" class="ltx_inline-sectional-block ltx_minipage">
+                    
+<section id="A9.SS2.SSS0.Px1" class="ltx_paragraph">
+<h5 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Introduction</h5>
+
+<span id="A9.SS2.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS2.SSS0.Px1.p1.1" class="ltx_p"><span id="A9.SS2.SSS0.Px1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert machine learning researcher preparing for the Kaggle competition described below.</span></span>
+</span>
+</section>
+                    
+<section id="A9.SS2.SSS0.Px2" class="ltx_paragraph">
+<h5 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Task Description</h5>
+
+<span id="A9.SS2.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS2.SSS0.Px2.p1.1" class="ltx_p"><span id="A9.SS2.SSS0.Px2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A9.SS2.SSS0.Px2.p1.1.2" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">description of the specified task</span><span id="A9.SS2.SSS0.Px2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+</span>
+</section>
+                    
+<section id="A9.SS2.SSS0.Px3" class="ltx_paragraph">
+<h5 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Goals</h5>
+
+<span id="A9.SS2.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS2.SSS0.Px3.p1.1" class="ltx_p"><span id="A9.SS2.SSS0.Px3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">These are top-ranked public scripts during the competition. Your job is to:</span></span>
+</span>
+<span id="A9.SS2.SSS0.Px3.p2" class="ltx_para ltx_noindent">
+<span id="A9.I2" class="ltx_enumerate">
+<span id="A9.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A9.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A9.I2.i1.p1.1" class="ltx_p"><span id="A9.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Carefully read the following scripts.</span></span>
+</span></span>
+<span id="A9.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A9.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="A9.I2.i2.p1.1" class="ltx_p"><span id="A9.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For each script, if it’s self-contained, i.e., including model architecture (if there’s a model), training strategies, evaluation, etc., then summarize its pipeline.</span></span>
+</span></span>
+<span id="A9.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A9.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="A9.I2.i3.p1.1" class="ltx_p"><span id="A9.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the pipeline contains technical details, such as extensive feature engineering, hyperparameter tuning, etc., then list them in full detail.</span></span>
+</span></span>
+<span id="A9.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A9.I2.i4.p1" class="ltx_para">
+<span id="A9.I2.i4.p1.1" class="ltx_p"><span id="A9.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Select a representative code segment for each pipeline. You must include dataset reading / submission generation parts. If task-specific details such as feature engineering are included, the code segment should contain them as well.</span></span>
+</span></span>
+</span>
+</span>
+</section>
+                    
+<section id="A9.SS2.SSS0.Px4" class="ltx_paragraph">
+<h5 class="ltx_title ltx_title_paragraph" style="--ltx-fg-color:#000000;">Public Kernels</h5>
+
+<span id="A9.SS2.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS2.SSS0.Px4.p1.1" class="ltx_p"><span id="A9.SS2.SSS0.Px4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">{</span><span id="A9.SS2.SSS0.Px4.p1.1.2" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">contents of public kernels</span><span id="A9.SS2.SSS0.Px4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">}</span></span>
+</span>
+</section>
+                  </span></span></span></foreignobject></g></g></svg>

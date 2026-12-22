@@ -1,0 +1,69 @@
+<svg id="A1.SS1.SSS0.Px3.p2.pic1" class="ltx_picture" height="823.5" overflow="visible" version="1.1" viewbox="0 0 477.38 823.5" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,823.5) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#7700B7;" fill="#7700B7" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.53 L 0 817.96 C 0 821.02 2.48 823.5 5.53 823.5 L 471.84 823.5 C 474.9 823.5 477.38 821.02 477.38 817.96 L 477.38 5.53 C 477.38 2.48 474.9 0 471.84 0 L 5.53 0 C 2.48 0 0 2.48 0 5.53 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 5.53 L 1.38 786.64 L 475.99 786.64 L 475.99 5.53 C 475.99 3.24 474.13 1.38 471.84 1.38 L 5.53 1.38 C 3.24 1.38 1.38 3.24 1.38 5.53 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 788.03 L 1.38 817.96 C 1.38 820.25 3.24 822.11 5.53 822.11 L 471.84 822.11 C 474.13 822.11 475.99 820.25 475.99 817.96 L 475.99 788.03 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.19 791.96)"><foreignobject style="--ltx-fo-width:28.34em;--ltx-fo-height:1.89em;--ltx-fo-depth:0em;font-size:10pt;" height="26.21" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="392.15"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS0.Px3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:28.34em;">
+<span id="A1.SS1.SSS0.Px3.p2.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">AuthorAblation - Instructions for Annotators</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.19 352.07)"><foreignobject style="--ltx-fo-width:35.23em;--ltx-fo-height:30.84em;--ltx-fo-depth:24.78em;font-size:10pt;" height="769.52" overflow="visible" transform="matrix(1 0 0 -1 0 426.7)" width="487.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:35.23em;">
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">We are building a new benchmark to evaluate the scientific research capabilities of language models (LLMs). Our current focus is on asking LLM agents to plan the ablation study of a paper, given its method section.</span></span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.2" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Your task is to identify and record ablation studies from a research paper.</span></span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.3" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Please follow the exact instructions to make our ground-truth exact and valid.</span></span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.4" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.4.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Please do NOT use any GenAI for the task.<span id="A1.SS1.SSS0.Px3.p2.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.5" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">What to include:<span id="A1.SS1.SSS0.Px3.p2.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I1" class="ltx_itemize">
+<span id="A1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i1.p1" class="ltx_para">
+<span id="A1.I1.i1.p1.1" class="ltx_p"><span id="A1.I1.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Extract only experiments that are explicitly described by the authors as ablation studies.</span></span>
+</span></span>
+<span id="A1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.p1" class="ltx_para">
+<span id="A1.I1.i2.p1.1" class="ltx_p"><span id="A1.I1.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">The paper must use the term “ablation” to describe the experiment.</span></span>
+</span></span>
+<span id="A1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i3.p1" class="ltx_para">
+<span id="A1.I1.i3.p1.1" class="ltx_p"><span id="A1.I1.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Ablation studies may appear anywhere in the paper, including the appendix.</span></span>
+</span></span>
+</span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.6" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.6.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">What to exclude:<span id="A1.SS1.SSS0.Px3.p2.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I2" class="ltx_itemize">
+<span id="A1.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i1.p1" class="ltx_para">
+<span id="A1.I2.i1.p1.1" class="ltx_p"><span id="A1.I2.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do not include experiments that are not labeled as ablations by the authors, even if they look similar.</span></span>
+</span></span>
+<span id="A1.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i2.p1" class="ltx_para">
+<span id="A1.I2.i2.p1.1" class="ltx_p"><span id="A1.I2.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Specifically exclude:</span></span>
+</span>
+<span id="A1.I2.i2.p2" class="ltx_para">
+<span id="A1.I2.i2.p2.1" class="ltx_p"><span id="A1.I2.i2.p2.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Hyperparameter tuning experiments.</span></span>
+</span>
+<span id="A1.I2.i2.p3" class="ltx_para">
+<span id="A1.I2.i2.p3.1" class="ltx_p"><span id="A1.I2.i2.p3.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Baseline or model comparisons.</span></span>
+</span>
+<span id="A1.I2.i2.p4" class="ltx_para">
+<span id="A1.I2.i2.p4.1" class="ltx_p"><span id="A1.I2.i2.p4.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Any experiment not explicitly called an ablation.</span></span>
+</span></span>
+</span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.7" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.7.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">How to record each ablation:<span id="A1.SS1.SSS0.Px3.p2.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A1.SS1.SSS0.Px3.p2.pic1.2.8" class="ltx_p"><span id="A1.SS1.SSS0.Px3.p2.pic1.2.8.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">For each ablation study, create a JSON entry with the following fields:</span></span>
+<span id="A1.I3" class="ltx_enumerate">
+<span id="A1.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I3.i1.p1" class="ltx_para">
+<span id="A1.I3.i1.p1.1" class="ltx_p"><span id="A1.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">name</span><span id="A1.I3.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: an indicative name provided by the authors.</span></span>
+</span></span>
+<span id="A1.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I3.i2.p1" class="ltx_para">
+<span id="A1.I3.i2.p1.1" class="ltx_p"><span id="A1.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">ablated_part</span><span id="A1.I3.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: the component being ablated.</span></span>
+</span></span>
+<span id="A1.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I3.i3.p1" class="ltx_para">
+<span id="A1.I3.i3.p1.1" class="ltx_p"><span id="A1.I3.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">action</span><span id="A1.I3.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: one of </span><span id="A1.I3.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">REMOVE</span><span id="A1.I3.i3.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, </span><span id="A1.I3.i3.p1.1.5" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">REPLACE</span><span id="A1.I3.i3.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, or </span><span id="A1.I3.i3.p1.1.7" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">ADD</span><span id="A1.I3.i3.p1.1.8" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, indicating the modification applied to the component.</span></span>
+</span></span>
+<span id="A1.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I3.i4.p1" class="ltx_para">
+<span id="A1.I3.i4.p1.1" class="ltx_p"><span id="A1.I3.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">replacement</span><span id="A1.I3.i4.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a list of components used as substitutes when the action is </span><span id="A1.I3.i4.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">REPLACE</span><span id="A1.I3.i4.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> or </span><span id="A1.I3.i4.p1.1.5" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">ADD</span><span id="A1.I3.i4.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A1.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A1.I3.i5.p1" class="ltx_para">
+<span id="A1.I3.i5.p1.1" class="ltx_p"><span id="A1.I3.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">metrics</span><span id="A1.I3.i5.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: a list of evaluation metrics reported for the ablation experiment.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
