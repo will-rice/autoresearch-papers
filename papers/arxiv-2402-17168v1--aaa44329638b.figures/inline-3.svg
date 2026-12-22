@@ -1,0 +1,47 @@
+<svg id="A5.SS4.p7.pic1" class="ltx_picture" height="832.72" overflow="visible" version="1.1" viewbox="0 0 653.15 832.72" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,832.72) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 826.82 C 0 830.08 2.64 832.72 5.91 832.72 L 647.24 832.72 C 650.51 832.72 653.15 830.08 653.15 826.82 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 808.61 L 651.18 808.61 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 817.21)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS4.p7.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS4.p7.pic1.1.1" class="ltx_p"><span id="A5.SS4.p7.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Full Problemset Writing Instruction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 637.75)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:11.49em;--ltx-fo-depth:45.09em;font-size:10pt;" height="783.03" overflow="visible" transform="matrix(1 0 0 -1 0 159.05)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS4.p7.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS4.p7.pic1.2.1" class="ltx_p"><span id="A5.SS4.p7.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to help a teacher design a problemset for an examination. The problemset is to test the students’ ability to write Python code to solve data science problems (using numpy and pandas). In particular, you are to write a full problemset based on a scratch.</span></span>
+<span id="A5.SS4.p7.pic1.2.2" class="ltx_p"><span id="A5.SS4.p7.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">The desired format is a Python file with multiple cells separated with “<span id="A5.SS4.p7.pic1.2.2.1.1" class="ltx_text ltx_font_typewriter"># %%</span>”. The first cell is some preparation code (e.g., import libraries like pandas), and the rest are the tasks. Each task consists of a docstring (containing question and validator) and a code block (containing the reference solution). The docstring is written in YAML, and the code block is written in Python.</span></span>
+<span id="A5.SS4.p7.pic1.2.3" class="ltx_p"><span id="A5.SS4.p7.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Some extra instructions:</span></span>
+<span id="A5.I3" class="ltx_itemize" style="--ltx-enum-leftmargin:4mm;">
+<span id="A5.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i1.p1" class="ltx_para">
+<span id="A5.I3.i1.p1.1" class="ltx_p"><span id="A5.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Data files used in the problems are located under </span><span id="A5.I3.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">inputs/</span><span id="A5.I3.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. You can use them in your problemset.</span></span>
+</span></span>
+<span id="A5.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i2.p1" class="ltx_para">
+<span id="A5.I3.i2.p1.1" class="ltx_p"><span id="A5.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the sketch contains problems that are ambiguous or do not make sense, you can refine them. You can also add more problems to the problemset.</span></span>
+</span></span>
+<span id="A5.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i3.p1" class="ltx_para">
+<span id="A5.I3.i3.p1.1" class="ltx_p"><span id="A5.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">When the sketch gives problem examples like “such as”, “e.g.”, “for example”, etc., you can think of your own problem based on the given data. You don’t need to follow the exact concrete problems given in the sketch.</span></span>
+</span></span>
+<span id="A5.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i4.p1" class="ltx_para">
+<span id="A5.I3.i4.p1.1" class="ltx_p"><span id="A5.I3.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">When using external data, you should use your knowledge to find the right URL on the Internet. You should write a separate question to read the data from online, and then use the data in the following questions.</span></span>
+</span></span>
+<span id="A5.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i5.p1" class="ltx_para">
+<span id="A5.I3.i5.p1.1" class="ltx_p"><span id="A5.I3.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The result of each subproblem’s reference code should ideally be a single value (e.g., a number, a string, a list, a dictionary, a dataframe, etc.). When students submit their code, the result of their code will be compared with the result of the reference code. If the results are the same, the student’s code is considered correct. Otherwise, the student’s code is considered incorrect.</span></span>
+</span></span>
+<span id="A5.I3.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i6.p1" class="ltx_para">
+<span id="A5.I3.i6.p1.1" class="ltx_p"><span id="A5.I3.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">When manipulating the data and creating the features, try to adhere to the style and content of original data. For example, if the data columns are named in camel case, you should also name new columns in camel case. If the data only contains values between 0 and 1, you should not create a new feature that categorizes the data into 0-10, 10-20, etc.</span></span>
+</span></span>
+<span id="A5.I3.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i7.p1" class="ltx_para">
+<span id="A5.I3.i7.p1.1" class="ltx_p"><span id="A5.I3.i7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">To make the comparison above possible, the result of the reference code should be the one and only possible answer to the question. Therefore, the question should be specific enough to have only one possible answer. For example, instead of asking “Provide a summary of the dataset”, you should ask “What is the mean, std of the temperature anomalies of </span><span id="A5.I3.i7.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dataset_a</span><span id="A5.I3.i7.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">? Put them in a tuple”, or “return the results in a dataframe with columns </span><span id="A5.I3.i7.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">mean</span><span id="A5.I3.i7.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="A5.I3.i7.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">std</span><span id="A5.I3.i7.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">”, or “show the first 5 rows of the dataframe”, etc. If the question is clear enough, please omit this.</span></span>
+</span></span>
+<span id="A5.I3.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i8.p1" class="ltx_para">
+<span id="A5.I3.i8.p1.1" class="ltx_p"><span id="A5.I3.i8.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use the validator only when necessary. For when and how to use the vaildators, please refer to the examples.</span></span>
+</span></span>
+<span id="A5.I3.i9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i9.p1" class="ltx_para">
+<span id="A5.I3.i9.p1.1" class="ltx_p"><span id="A5.I3.i9.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Some problemset references are provided below. They are real-world problemsets that are used in data science courses. However, they are not the best examples of problemsets. You are encouraged to write better problemsets than them.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
