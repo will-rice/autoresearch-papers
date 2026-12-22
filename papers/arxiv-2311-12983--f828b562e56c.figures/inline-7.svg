@@ -1,0 +1,35 @@
+<svg id="A4.F10.pic1" class="ltx_picture ltx_centering" height="522.7" overflow="visible" version="1.1" viewbox="0 0 653.15 522.7" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,522.7) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4169E1;" fill="#4169E1" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 516.8 C 0 520.06 2.64 522.7 5.91 522.7 L 647.24 522.7 C 650.51 522.7 653.15 520.06 653.15 516.8 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 516.8 C 1.97 518.97 3.73 520.74 5.91 520.74 L 647.24 520.74 C 649.42 520.74 651.18 518.97 651.18 516.8 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:47.64em;--ltx-fo-height:38.69em;--ltx-fo-depth:0em;font-size:9.25pt;" height="495.15" overflow="visible" transform="matrix(1 0 0 -1 0 495.15)" width="609.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A4.F10.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:47.64em;">
+<span id="A4.F10.pic1.p2" class="ltx_para">
+<span id="A4.F10.pic1.p2.1" class="ltx_p"><span id="A4.F10.pic1.p2.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">System prompt:<span id="A4.F10.pic1.p2.1.1.1" class="ltx_text ltx_font_medium"> You are a general AI assistant. I will ask you a question. Report your thoughts, and finish your answer with the following template: FINAL ANSWER: [YOUR FINAL ANSWER]. 
+<br class="ltx_break">YOUR FINAL ANSWER should be a number OR as few words as possible OR a comma separated list of numbers and/or strings. 
+<br class="ltx_break">If you are asked for a number, don’t use comma to write your number neither use units such as $ or percent sign unless specified otherwise. 
+<br class="ltx_break">If you are asked for a string, don’t use articles, neither abbreviations (e.g. for cities), and write the digits in plain text unless specified otherwise. 
+<br class="ltx_break">If you are asked for a comma separated list, apply the above rules depending of whether the element to be put in the list is a number or a string.
+
+<br class="ltx_break">
+<br class="ltx_break"></span><span id="A4.F10.pic1.p2.1.1.2" class="ltx_text ltx_font_smallcaps">GAIA</span> Question:<span id="A4.F10.pic1.p2.1.1.3" class="ltx_text ltx_font_medium"> In the film Goldfinger, what color was the object that James Bond concealed himself and his companion Pussy Galore at the end of the film? If there are multiple colors, put them in a comma-separated list in alphabetical order.
+
+<br class="ltx_break">
+<br class="ltx_break"></span>GPT4 (Web browsing):<span id="A4.F10.pic1.p2.1.1.4" class="ltx_text ltx_font_medium">
+
+<br class="ltx_break">
+<br class="ltx_break">Browsing Bing:</span></span></span>
+</span>
+<span id="A4.F10.pic1.p1" class="ltx_para ltx_noindent"><span class="ltx_inline-block"><svg id="A4.F10.pic1.p1.pic1" class="ltx_picture" color="#000000" height="121.65" overflow="visible" version="1.1" viewbox="0 0 609.84 121.65" width="609.84"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,121.65) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4169E1;" fill="#4169E1" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 115.75 C 0 119.01 2.64 121.65 5.91 121.65 L 603.94 121.65 C 607.2 121.65 609.84 119.01 609.84 115.75 L 609.84 5.91 C 609.84 2.64 607.2 0 603.94 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 115.75 C 1.97 117.92 3.73 119.68 5.91 119.68 L 603.94 119.68 C 606.11 119.68 607.87 117.92 607.87 115.75 L 607.87 5.91 C 607.87 3.73 606.11 1.97 603.94 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.2)"><foreignobject style="--ltx-fo-width:44.26em;--ltx-fo-height:7.16em;--ltx-fo-depth:0.19em;font-size:9.25pt;" height="94.09" overflow="visible" transform="matrix(1 0 0 -1 0 91.67)" width="566.5"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F10.pic1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.26em;">
+<span id="A4.F10.pic1.p1.pic1.1.1" class="ltx_inline-block fa fa-search" aria-hidden="true">
+</span>
+<span id="A4.F10.pic1.p1.pic1.1.2" class="ltx_p"><span id="A4.F10.pic1.p1.pic1.1.2.1" class="ltx_text" style="font-size:90%;">“Goldfinger ending scene object color”</span></span>
+<span id="A4.F10.pic1.p1.pic1.1.3" class="ltx_inline-block fa fa-mouse-pointer" aria-hidden="true">
+</span>
+<span id="A4.F10.pic1.p1.pic1.1.4" class="ltx_p"><span id="A4.F10.pic1.p1.pic1.1.4.1" class="ltx_text" style="font-size:90%;">Goldfinger (1964) ending / spoiler</span></span>
+<span id="A4.F10.pic1.p1.pic1.1.5" class="ltx_inline-block fa fa-navicon" aria-hidden="true">
+</span>
+<span id="A4.F10.pic1.p1.pic1.1.6" class="ltx_p"><span id="A4.F10.pic1.p1.pic1.1.6.1" class="ltx_text" style="font-size:90%;">Reading content</span></span>
+<span id="A4.F10.pic1.p1.pic1.1.7" class="ltx_inline-block fa fa-search" aria-hidden="true">
+</span>
+<span id="A4.F10.pic1.p1.pic1.1.8" class="ltx_p"><span id="A4.F10.pic1.p1.pic1.1.8.1" class="ltx_text" style="font-size:90%;">“Goldfinger ending scene parachute color”</span></span>
+<span id="A4.F10.pic1.p1.pic1.1.9" class="ltx_inline-block fa fa-navicon" aria-hidden="true">
+</span>
+<span id="A4.F10.pic1.p1.pic1.1.10" class="ltx_p"><span id="A4.F10.pic1.p1.pic1.1.10.1" class="ltx_text" style="font-size:90%;">Reading content</span></span>
+</span></span></span></foreignobject></g></g></svg>
