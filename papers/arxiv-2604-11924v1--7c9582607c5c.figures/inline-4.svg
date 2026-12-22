@@ -1,0 +1,54 @@
+<svg id="A3.SS0.SSS0.Px1.p3.pic1" class="ltx_picture" height="424.38" overflow="visible" version="1.1" viewbox="0 0 550 424.38" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,424.38) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CCCCCC;" fill="#CCCCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 418.48 C 0 421.74 2.64 424.38 5.91 424.38 L 544.09 424.38 C 547.36 424.38 550 421.74 550 418.48 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 400.39 L 548.03 400.39 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 408.98)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.18" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">User Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.85)"><foreignobject style="--ltx-fo-width:34.88em;--ltx-fo-height:26.86em;--ltx-fo-depth:0.22em;font-size:10pt;" height="374.8" overflow="visible" transform="matrix(1 0 0 -1 0 371.73)" width="482.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.88em;">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Inputs:<span id="A3.SS0.SSS0.Px1.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Paper title, abstract, and original reviewer feedback.
+</span></span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.2" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Given these inputs, the model produces five rewrites of the feedback, each degrading a single dimension:
+</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3" class="ltx_tabular ltx_guessed_headers ltx_align_middle">
+<span class="ltx_thead">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.1" class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_th_row ltx_border_tt"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Corruption</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.2" class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_border_tt">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.1.2.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Description</span></span>
+</span></span></span>
+</span>
+<span class="ltx_tbody">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Generic</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.2" class="ltx_td ltx_align_left ltx_border_t">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.2.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Remove all paper-specific details so the feedback reads as boilerplate applicable to any paper in the field.</span></span>
+</span></span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.1" class="ltx_td ltx_align_left ltx_th ltx_th_row"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Vague</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.2" class="ltx_td ltx_align_left">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.3.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Retain paper-specific references but strip concrete questions, examples, and actionable guidance.</span></span>
+</span></span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.1" class="ltx_td ltx_align_left ltx_th ltx_th_row"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Inaccurate</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.2" class="ltx_td ltx_align_left">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.4.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Introduce plausible but factually wrong claims about the paper’s content, methods, or results.</span></span>
+</span></span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.1" class="ltx_td ltx_align_left ltx_th ltx_th_row"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Non-essential</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.2" class="ltx_td ltx_align_left">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.5.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Shift focus from core fixable issues to peripheral, out-of-scope, or stylistic concerns.</span></span>
+</span></span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6" class="ltx_tr">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_bb"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Unsupportive</span></span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.2" class="ltx_td ltx_align_left ltx_border_bb">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.2.1" class="ltx_inline-block ltx_align_top">
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.2.1.1" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.3.6.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Replace constructive, hedged language with blunt, dismissive, or commanding phrasing.</span></span>
+</span></span></span>
+</span>
+</span>
+<span id="A3.SS0.SSS0.Px1.p3.pic1.2.4" class="ltx_p"><span id="A3.SS0.SSS0.Px1.p3.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Output is a JSON object with five keys (generic, vague, inaccurate, nonessential, unsupportive), each containing the full rewritten feedback as a string.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,72 @@
+<svg id="A1.SS2.p4.pic1" class="ltx_picture" height="725.82" overflow="visible" version="1.1" viewbox="0 0 653.15 725.82" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,725.82) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 721.19 C 0 723.74 2.07 725.82 4.63 725.82 L 648.52 725.82 C 651.08 725.82 653.15 723.74 653.15 721.19 L 653.15 4.63 C 653.15 2.07 651.08 0 648.52 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 704.26 L 652.46 704.26 L 652.46 4.63 C 652.46 2.45 650.7 0.69 648.52 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 711.58)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A1.SS2.p4.pic1.1.1" class="ltx_p"><span id="A1.SS2.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Evaluation Script Planner Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 12.85)"><foreignobject style="--ltx-fo-width:45.73em;--ltx-fo-height:49.28em;--ltx-fo-depth:0.19em;font-size:10pt;" height="684.63" overflow="visible" transform="matrix(1 0 0 -1 0 681.94)" width="632.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.73em;">
+<span id="A1.SS2.p4.pic1.2.1" class="ltx_p"><span id="A1.SS2.p4.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert in scientific data analysis and evaluation methodology. Your task is to analyze a data-driven discovery task and produce a concrete evaluation plan that a coding agent will implement.</span></span>
+<span id="A1.SS2.p4.pic1.2.2" class="ltx_p"><span id="A1.SS2.p4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Inputs Provided.<span id="A1.SS2.p4.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I6" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i1.p1" class="ltx_para">
+<span id="A1.I6.i1.p1.1" class="ltx_p"><span id="A1.I6.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Description</span><span id="A1.I6.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the natural-language instruction defining the analysis to perform.</span></span>
+</span></span>
+<span id="A1.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i2.p1" class="ltx_para">
+<span id="A1.I6.i2.p1.1" class="ltx_p"><span id="A1.I6.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dataset Information</span><span id="A1.I6.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the dataset path, folder structure, and schema previews.</span></span>
+</span></span>
+<span id="A1.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i3.p1" class="ltx_para">
+<span id="A1.I6.i3.p1.1" class="ltx_p"><span id="A1.I6.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Expected Output Files</span><span id="A1.I6.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the list of files the gold program produces.</span></span>
+</span></span>
+<span id="A1.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i4.p1" class="ltx_para">
+<span id="A1.I6.i4.p1.1" class="ltx_p"><span id="A1.I6.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reference Result Files</span><span id="A1.I6.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the actual content of the reference outputs.</span></span>
+</span></span>
+</span>
+<span id="A1.SS2.p4.pic1.2.3" class="ltx_p"><span id="A1.SS2.p4.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions.<span id="A1.SS2.p4.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> Produce a structured evaluation plan covering the following:</span></span></span>
+<span id="A1.I7" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A1.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I7.i1.p1" class="ltx_para">
+<span id="A1.I7.i1.p1.1" class="ltx_p"><span id="A1.I7.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Type.</span><span id="A1.I7.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Classify the task (e.g., classification, regression, clustering, visualization, statistical analysis, simulation).</span></span>
+</span></span>
+<span id="A1.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I7.i2.p1" class="ltx_para">
+<span id="A1.I7.i2.p1.1" class="ltx_p"><span id="A1.I7.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Metrics.</span><span id="A1.I7.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Specify which metric(s) are appropriate and justify why:</span></span>
+<span id="A1.I7.i2.I1" class="ltx_itemize">
+<span id="A1.I7.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.I0.i1.p1" class="ltx_para">
+<span id="A1.I7.i2.I0.i1.p1.1" class="ltx_p"><em id="A1.I7.i2.I0.i1.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Classification</em><span id="A1.I7.i2.I0.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: if the dataset is imbalanced, prefer F1-score, balanced accuracy, AUROC, or AUPRC over accuracy.</span></span>
+</span></span>
+<span id="A1.I7.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.I0.i2.p1" class="ltx_para">
+<span id="A1.I7.i2.I0.i2.p1.1" class="ltx_p"><em id="A1.I7.i2.I0.i2.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Regression</em><span id="A1.I7.i2.I0.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: consider MAE, RMSE, </span><math id="A1.I7.i2.I0.i2.p1.m1" class="ltx_Math" alttext="R^{2}" display="inline" intent=":literal"><semantics><msup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math><span id="A1.I7.i2.I0.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, or domain-specific error metrics.</span></span>
+</span></span>
+<span id="A1.I7.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.I0.i3.p1" class="ltx_para">
+<span id="A1.I7.i2.I0.i3.p1.1" class="ltx_p"><em id="A1.I7.i2.I0.i3.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Statistical analysis</em><span id="A1.I7.i2.I0.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: consider </span><math id="A1.I7.i2.I0.i3.p1.m1" class="ltx_Math" alttext="p" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math><span id="A1.I7.i2.I0.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">-values, effect sizes, confidence intervals.</span></span>
+</span></span>
+<span id="A1.I7.i2.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.I0.i4.p1" class="ltx_para">
+<span id="A1.I7.i2.I0.i4.p1.1" class="ltx_p"><em id="A1.I7.i2.I0.i4.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Clustering</em><span id="A1.I7.i2.I0.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: consider silhouette score, Davies–Bouldin index, or domain-specific quality measures.</span></span>
+</span></span>
+<span id="A1.I7.i2.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.I0.i5.p1" class="ltx_para">
+<span id="A1.I7.i2.I0.i5.p1.1" class="ltx_p"><em id="A1.I7.i2.I0.i5.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Other</em><span id="A1.I7.i2.I0.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: specify domain-appropriate criteria.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A1.I7.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I7.i3.p1" class="ltx_para">
+<span id="A1.I7.i3.p1.1" class="ltx_p"><span id="A1.I7.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Success Thresholds.</span><span id="A1.I7.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Define specific threshold values for each metric, grounded in domain standards and task complexity.</span></span>
+</span></span>
+<span id="A1.I7.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I7.i4.p1" class="ltx_para">
+<span id="A1.I7.i4.p1.1" class="ltx_p"><span id="A1.I7.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Special Considerations.</span><span id="A1.I7.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Note any domain-specific requirements such as handling of missing data, biological versus statistical significance, cross-validation needs, or output format constraints.</span></span>
+</span></span>
+<span id="A1.I7.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A1.I7.i5.p1" class="ltx_para">
+<span id="A1.I7.i5.p1.1" class="ltx_p"><span id="A1.I7.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Steps.</span><span id="A1.I7.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Provide a clear 3–5 step evaluation procedure that the coding agent should follow.</span></span>
+</span></span>
+</span>
+<span id="A1.SS2.p4.pic1.2.4" class="ltx_p"><span id="A1.SS2.p4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Requirements.<span id="A1.SS2.p4.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> The plan must be concise, unambiguous, and specify exactly one evaluation strategy. Avoid presenting multiple alternatives or optional branches—the coding agent will implement the plan directly as written.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

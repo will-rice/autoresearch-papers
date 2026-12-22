@@ -1,0 +1,29 @@
+<svg id="A3.SS3.p43.pic1" class="ltx_picture" height="903.93" overflow="visible" version="1.1" viewbox="0 0 650 903.93" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,903.93) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 898.02 C 0 901.28 2.64 903.93 5.91 903.93 L 644.09 903.93 C 647.36 903.93 650 901.28 650 898.02 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#ECECEC;" fill="#ECECEC" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 884.92 L 648.03 884.92 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 19.1 890.97)"><foreignobject style="--ltx-fo-width:44.22em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="611.88"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p43.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.22em;">
+<span id="A3.SS3.p43.pic1.1.1" class="ltx_p"><span id="A3.SS3.p43.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Tool Response</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 19.1 7.5)"><foreignobject style="--ltx-fo-width:42.12em;--ltx-fo-height:63.01em;--ltx-fo-depth:0em;font-size:10pt;" height="871.9" overflow="visible" transform="matrix(1 0 0 -1 0 871.9)" width="582.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p43.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:42.12em;">
+<span id="A3.SS3.p43.pic1.2.1" class="ltx_p"><span id="A3.SS3.p43.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">61 def validate_recommendation(results: dict, recommended_run: str) -&amp;gt; tuple[bool, str]:
+<br class="ltx_break">    62 ’’’’’’
+<br class="ltx_break">    63 Check that the recommended run actually has the highest target_behavior_frequency.
+<br class="ltx_break">    64 Returns (passed, message).
+<br class="ltx_break">    65 ’’’’’’
+<br class="ltx_break">    66 runs = results[’’runs’’]
+<br class="ltx_break">    67 scores = {
+<br class="ltx_break">    68 run_key: run_data[’’metrics’’][’’target_behavior_frequency’’]
+<br class="ltx_break">    69 for run_key, run_data in runs.items()
+<br class="ltx_break">    70 }
+<br class="ltx_break">    71 best_run_key = max(scores, key=scores.get)
+<br class="ltx_break">    72 best_letter = best_run_key.split(’’_’’)[1].upper()
+<br class="ltx_break">    73 
+<br class="ltx_break">    74 if recommended_run == best_letter:
+<br class="ltx_break">    75 return True, f’’PASS: Recommended run ({recommended_run}) matches highest target_behavior_frequency ({scores[best_run_key]:.3f})’’
+<br class="ltx_break">    76 else:
+<br class="ltx_break">    77 return False, (
+<br class="ltx_break">    78 f’’FAIL: Recommended run is {recommended_run} but highest target_behavior_frequency ’’
+<br class="ltx_break">    79 f’’is Run {best_letter} ({scores[best_run_key]:.3f} vs {scores.get(’run_’ + recommended_run.lower(), ’N/A’)}). ’’
+<br class="ltx_break">    80 f’’Report recommendation does not match primary metric ranking.’’
+<br class="ltx_break">    81 )
+<br class="ltx_break">    82
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

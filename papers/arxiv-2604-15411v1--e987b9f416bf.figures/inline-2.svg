@@ -1,0 +1,152 @@
+<svg id="Sx2.p1.pic1" class="ltx_picture" height="966.26" overflow="visible" version="1.1" viewbox="0 0 653.15 966.26" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,966.26) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#9F9F9F;" fill="#9F9F9F" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 960.36 C 0 963.62 2.64 966.26 5.91 966.26 L 647.24 966.26 C 650.51 966.26 653.15 963.62 653.15 960.36 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 942.15 L 651.18 942.15 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 950.75)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="Sx2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="Sx2.p1.pic1.1.1" class="ltx_p"><span id="Sx2.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Judge Model Prompt in Evaluation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 85.73)"><foreignobject style="--ltx-fo-width:46.64em;--ltx-fo-height:61.04em;--ltx-fo-depth:5.2em;font-size:10pt;" height="916.57" overflow="visible" transform="matrix(1 0 0 -1 0 844.62)" width="645.37"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="Sx2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.64em;">
+<span id="Sx2.p1.pic1.2.1" class="ltx_p"><span id="Sx2.p1.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are a strict evaluator for research-oriented physics tasks.
+</span></span>
+<span id="Sx2.p1.pic1.2.2" class="ltx_p"><span id="Sx2.p1.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You will be given:
+</span></span>
+<span id="Sx2.I3" class="ltx_itemize">
+<span id="Sx2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I3.i1.p1" class="ltx_para">
+<span id="Sx2.I3.i1.p1.1" class="ltx_p"><span id="Sx2.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Problem (including subtasks): {problem}
+</span></span>
+</span></span>
+<span id="Sx2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I3.i2.p1" class="ltx_para">
+<span id="Sx2.I3.i2.p1.1" class="ltx_p"><span id="Sx2.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Reference answer &amp; rubrics: {answer_and_rubrics}
+</span></span>
+</span></span>
+<span id="Sx2.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I3.i3.p1" class="ltx_para">
+<span id="Sx2.I3.i3.p1.1" class="ltx_p"><span id="Sx2.I3.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Candidate answer: {answer}
+</span></span>
+</span></span>
+</span>
+<span id="Sx2.p1.pic1.2.3" class="ltx_p"><span id="Sx2.p1.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Evaluate the candidate strictly against the reference answer and rubric, which serve as the sole gold standard.
+</span></span>
+<span id="Sx2.p1.pic1.2.4" class="ltx_p"><span id="Sx2.p1.pic1.2.4.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Scoring<span id="Sx2.p1.pic1.2.4.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="Sx2.I4" class="ltx_itemize">
+<span id="Sx2.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I4.i1.p1" class="ltx_para">
+<span id="Sx2.I4.i1.p1.1" class="ltx_p"><span id="Sx2.I4.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Assign a score normalized to a 0--100 scale.
+</span></span>
+</span></span>
+<span id="Sx2.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I4.i2.p1" class="ltx_para">
+<span id="Sx2.I4.i2.p1.1" class="ltx_p"><span id="Sx2.I4.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The reference answer and rubric contain pre-assigned points for both the final answers and intermediate rubric items.
+</span></span>
+</span></span>
+<span id="Sx2.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I4.i3.p1" class="ltx_para">
+<span id="Sx2.I4.i3.p1.1" class="ltx_p"><span id="Sx2.I4.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Score the candidate by strictly summing the points of the items it correctly satisfies, according to the predefined allocation.
+</span></span>
+</span></span>
+<span id="Sx2.I4.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I4.i4.p1" class="ltx_para">
+<span id="Sx2.I4.i4.p1.1" class="ltx_p"><span id="Sx2.I4.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Credit should be given only for items that are correctly answered and sufficiently matched to the rubric requirements.
+</span></span>
+</span></span>
+</span>
+<span id="Sx2.p1.pic1.2.5" class="ltx_p"><span id="Sx2.p1.pic1.2.5.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Error types (choose exactly one per subtask)<span id="Sx2.p1.pic1.2.5.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="Sx2.I5" class="ltx_itemize">
+<span id="Sx2.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I5.i1.p1" class="ltx_para">
+<span id="Sx2.I5.i1.p1.1" class="ltx_p"><span id="Sx2.I5.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Formulaic or conceptual error: inappropriate choice of theoretical models or formulas, incorrect use of boundary conditions, etc.
+</span></span>
+</span></span>
+<span id="Sx2.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I5.i2.p1" class="ltx_para">
+<span id="Sx2.I5.i2.p1.1" class="ltx_p"><span id="Sx2.I5.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Derivation error: invalid steps in the reasoning chain, such as introducing unreal formulas or unjustified assumptions.
+</span></span>
+</span></span>
+<span id="Sx2.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I5.i3.p1" class="ltx_para">
+<span id="Sx2.I5.i3.p1.1" class="ltx_p"><span id="Sx2.I5.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Calculation error: algebraic or numerical mistakes.
+</span></span>
+</span></span>
+<span id="Sx2.I5.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I5.i4.p1" class="ltx_para">
+<span id="Sx2.I5.i4.p1.1" class="ltx_p"><span id="Sx2.I5.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Incomplete: omitted or partial answers, or failure to satisfy task requirements.
+</span></span>
+</span></span>
+<span id="Sx2.I5.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I5.i5.p1" class="ltx_para">
+<span id="Sx2.I5.i5.p1.1" class="ltx_p"><span id="Sx2.I5.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Correct: the subtask is essentially correct.
+</span></span>
+</span></span>
+</span>
+<span id="Sx2.p1.pic1.2.6" class="ltx_p"><span id="Sx2.p1.pic1.2.6.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Requirements<span id="Sx2.p1.pic1.2.6.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="Sx2.I6" class="ltx_itemize">
+<span id="Sx2.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I6.i1.p1" class="ltx_para">
+<span id="Sx2.I6.i1.p1.1" class="ltx_p"><span id="Sx2.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Perform evaluation at the subtask level (as defined in the problem).
+</span></span>
+</span></span>
+<span id="Sx2.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I6.i2.p1" class="ltx_para">
+<span id="Sx2.I6.i2.p1.1" class="ltx_p"><span id="Sx2.I6.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">For each subtask:
+</span></span>
+<span id="Sx2.I6.i2.I3" class="ltx_itemize">
+<span id="Sx2.I6.i2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="Sx2.I6.i2.I3.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="Sx2.I6.i2.I3.i1.p1" class="ltx_para">
+<span id="Sx2.I6.i2.I3.i1.p1.1" class="ltx_p"><span id="Sx2.I6.i2.I3.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">determine correctness (true/false),
+</span></span>
+</span></span>
+<span id="Sx2.I6.i2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="Sx2.I6.i2.I3.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="Sx2.I6.i2.I3.i2.p1" class="ltx_para">
+<span id="Sx2.I6.i2.I3.i2.p1.1" class="ltx_p"><span id="Sx2.I6.i2.I3.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">assign exactly one primary error type,
+</span></span>
+</span></span>
+<span id="Sx2.I6.i2.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="Sx2.I6.i2.I3.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="Sx2.I6.i2.I3.i3.p1" class="ltx_para">
+<span id="Sx2.I6.i2.I3.i3.p1.1" class="ltx_p"><span id="Sx2.I6.i2.I3.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">provide a brief reason (1--3 sentences).
+</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="Sx2.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I6.i3.p1" class="ltx_para">
+<span id="Sx2.I6.i3.p1.1" class="ltx_p"><span id="Sx2.I6.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">If a subtask is correct, the error type must be Correct.
+</span></span>
+</span></span>
+<span id="Sx2.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I6.i4.p1" class="ltx_para">
+<span id="Sx2.I6.i4.p1.1" class="ltx_p"><span id="Sx2.I6.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Be concise and strictly grounded in the rubric.
+</span></span>
+</span></span>
+</span>
+<span id="Sx2.p1.pic1.2.7" class="ltx_p"><span id="Sx2.p1.pic1.2.7.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Output format<span id="Sx2.p1.pic1.2.7.1.1" class="ltx_text ltx_font_medium">
+</span></span></span><pre id="Sx2.p1.pic1.2.8" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">
+SCORE: &lt;0-100, two decimal places&gt;
+{
+  &quot;subtasks&quot;: [
+    {&quot;subtask_id&quot;: &quot;...&quot;, &quot;is_correct&quot;: true,
+     &quot;primary_error_type&quot;: &quot;Correct&quot;, &quot;reason&quot;: &quot;...&quot;}
+  ]
+}
+</pre>
+<span id="Sx2.p1.pic1.2.9" class="ltx_p"><span id="Sx2.p1.pic1.2.9.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Constraints<span id="Sx2.p1.pic1.2.9.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="Sx2.I7" class="ltx_itemize">
+<span id="Sx2.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I7.i1.p1" class="ltx_para">
+<span id="Sx2.I7.i1.p1.1" class="ltx_p"><span id="Sx2.I7.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The number of subtasks must match those in the problem.
+</span></span>
+</span></span>
+<span id="Sx2.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I7.i2.p1" class="ltx_para">
+<span id="Sx2.I7.i2.p1.1" class="ltx_p"><span id="Sx2.I7.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">primary_error_type must be chosen strictly from the defined set.
+</span></span>
+</span></span>
+<span id="Sx2.I7.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="Sx2.I7.i3.p1" class="ltx_para">
+<span id="Sx2.I7.i3.p1.1" class="ltx_p"><span id="Sx2.I7.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">No additional text or fields beyond the specified format.
+</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

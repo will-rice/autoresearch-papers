@@ -1,0 +1,84 @@
+<svg id="A2.SS1.p2.pic1" class="ltx_picture" height="887.56" overflow="visible" version="1.1" viewbox="0 0 653.15 887.56" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,887.56) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 882.93 C 0 885.48 2.07 887.56 4.63 887.56 L 648.52 887.56 C 651.08 887.56 653.15 885.48 653.15 882.93 L 653.15 4.63 C 653.15 2.07 651.08 0 648.52 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 866 L 652.46 866 L 652.46 4.63 C 652.46 2.45 650.7 0.69 648.52 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 873.32)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A2.SS1.p2.pic1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Example Task: Geographic Information Science</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 13.24)"><foreignobject style="--ltx-fo-width:45.73em;--ltx-fo-height:60.95em;--ltx-fo-depth:0.22em;font-size:10pt;" height="846.37" overflow="visible" transform="matrix(1 0 0 -1 0 843.3)" width="632.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.73em;">
+<span id="A2.SS1.p2.pic1.2.1" class="ltx_p"><span id="A2.SS1.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Instruction.<span id="A2.SS1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+Perform spatial interpolation of German temperature data using Universal Kriging with a north-south drift model.
+Use the temperature observation data from <span id="A2.SS1.p2.pic1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">temp_obs.txt</span> and German border coordinates from <span id="A2.SS1.p2.pic1.2.1.1.1.2" class="ltx_text ltx_font_typewriter">de_borders.txt</span>.
+First, estimate the empirical variogram of the temperature measurements and fit a Spherical variogram model to characterize the spatial correlation structure.
+Then apply Universal Kriging to interpolate temperature values across a regular lat-lon grid covering Germany (<math id="A2.SS1.p2.pic1.m1" class="ltx_Math" alttext="47" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">47</mn><annotation encoding="application/x-tex">47</annotation></semantics></math>–<math id="A2.SS1.p2.pic1.m2" class="ltx_Math" alttext="56.1^{\circ}" display="inline" intent=":literal"><semantics><msup><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">56.1</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∘</mo></msup><annotation encoding="application/x-tex">56.1^{\circ}</annotation></semantics></math>N, <math id="A2.SS1.p2.pic1.m3" class="ltx_Math" alttext="5" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>–<math id="A2.SS1.p2.pic1.m4" class="ltx_Math" alttext="16.1^{\circ}" display="inline" intent=":literal"><semantics><msup><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">16.1</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∘</mo></msup><annotation encoding="application/x-tex">16.1^{\circ}</annotation></semantics></math>E with <math id="A2.SS1.p2.pic1.m5" class="ltx_Math" alttext="0.1^{\circ}" display="inline" intent=":literal"><semantics><msup><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.1</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∘</mo></msup><annotation encoding="application/x-tex">0.1^{\circ}</annotation></semantics></math> resolution), incorporating a linear north-south drift function based on latitude.
+Save the fitted variogram plot, the interpolated temperature field and mean drift field as CSV files, temperature field visualizations, a north-south cross-section plot, and the variogram model parameters.</span></span></span>
+<span id="A2.SS1.p2.pic1.2.2" class="ltx_p"><span id="A2.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dataset Preview.<span id="A2.SS1.p2.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i1.p1" class="ltx_para">
+<span id="A2.I1.i1.p1.1" class="ltx_p"><span id="A2.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">temp_obs.txt</span><span id="A2.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — 73 DWD weather stations (id, latitude, longitude, temperature in </span><sup id="A2.I1.i1.p1.1.3" class="ltx_sup"><span id="A2.I1.i1.p1.1.3.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">∘</span></sup><span id="A2.I1.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">C):</span></span><pre id="A2.I1.i1.p1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  # id,  lat,      lon,     temp
+  44   52.9336   8.2370   15.70
+  73   48.6159  13.0506   13.90
+  91   50.7446   9.3450   17.00
+  96   52.9437  12.8518   21.90
+</pre>
+</span></span>
+<span id="A2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i2.p1" class="ltx_para">
+<span id="A2.I1.i2.p1.1" class="ltx_p"><span id="A2.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">de_borders.txt</span><span id="A2.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — German border as lon/lat coordinate pairs:</span></span><pre id="A2.I1.i2.p1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  9.52402  47.5242
+  9.35000  47.5989
+  9.18281  47.6707
+</pre>
+</span></span>
+</span>
+<span id="A2.SS1.p2.pic1.2.3" class="ltx_p"><span id="A2.SS1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reference Solution (excerpt).<span id="A2.SS1.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span><pre id="A2.SS1.p2.pic1.2.4" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  import gstools as gs, numpy as np
+
+  data = np.loadtxt(&quot;benchmark/.../temp_obs.txt&quot;)
+  ids, lat, lon, temp = data.T
+
+  # Empirical variogram + Spherical model fit
+  bin_center, vario = gs.vario_estimate(
+      (lat, lon), temp, latlon=True,
+      geo_scale=gs.KM_SCALE, max_dist=900)
+  model = gs.Spherical(latlon=True, geo_scale=gs.KM_SCALE)
+  model.fit_variogram(bin_center, vario, nugget=False)
+
+  # Universal Kriging with latitude drift
+  def north_south_drift(lat, lon): return lat
+  uk = gs.krige.Universal(model=model, cond_pos=(lat, lon),
+      cond_val=temp, drift_functions=north_south_drift)
+
+  g_lat = np.arange(47, 56.1, 0.1)  # 92 points
+  g_lon = np.arange(5, 16.1, 0.1)   # 112 points
+  uk.set_pos((g_lat, g_lon), mesh_type=&quot;structured&quot;)
+  uk(return_var=False, store=&quot;temp_field&quot;)
+  uk(only_mean=True, store=&quot;mean_field&quot;)
+</pre>
+<span id="A2.SS1.p2.pic1.2.5" class="ltx_p"><span id="A2.SS1.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Script (excerpt).<span id="A2.SS1.p2.pic1.2.5.1.1" class="ltx_text ltx_font_medium">
+The script validates the variogram model type and fitted parameters, computes RMSE and <math id="A2.SS1.p2.pic1.m6" class="ltx_Math" alttext="R^{2}" display="inline" intent=":literal"><semantics><msup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math> between the predicted temperature field and the gold standard, and checks physical validity of the interpolated values including the expected latitudinal temperature gradient.</span></span></span><pre id="A2.SS1.p2.pic1.2.6" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  # Grid dimensions must be exactly (92, 112)
+  expected_rows = len(np.arange(47, 56.1, 0.1))
+  expected_cols = len(np.arange(5, 16.1, 0.1))
+  assert pred_temp.shape == (expected_rows, expected_cols)
+
+  # Variogram: must be Spherical; validate fitted parameters
+  assert &quot;spherical&quot; in model_text.lower()
+  assert variance &gt; 0 and nugget &gt;= 0 and nugget &lt; variance
+  assert 10 &lt; len_scale &lt; 5000  # km (gold ˜ 596 km)
+
+  # Temperature field RMSE vs gold &lt; 1.5; Rˆ2 vs gold &gt; 0.60
+  temp_rmse = np.sqrt(np.mean((pred_temp - gold_temp)**2))
+  ss_res = np.sum((pred_temp - gold_temp)**2)
+  ss_tot = np.sum((gold_temp - np.mean(gold_temp))**2)
+  temp_r2 = 1.0 - ss_res / ss_tot
+  assert temp_rmse &lt; 1.5 and temp_r2 &gt; 0.60
+
+  # Physical plausibility: temps in [-10, 40] C
+  assert np.min(pred_temp) &gt;= -10 and np.max(pred_temp) &lt;= 40
+
+  # North-south gradient: |T_south - T_north| &gt; 0.5 C
+  south = np.mean(pred_mean[:10, :])   # lat ˜47-48
+  north = np.mean(pred_mean[-10:, :])  # lat ˜55-56
+  assert abs(south - north) &gt; 0.5
+</pre>
+</span></span></span></foreignobject></g></g></svg>

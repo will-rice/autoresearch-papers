@@ -1,0 +1,38 @@
+<svg id="A2.p3.pic1" class="ltx_picture" height="924.93" overflow="visible" version="1.1" viewbox="0 0 550 924.93" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,924.93) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CCCCCC;" fill="#CCCCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 919.02 C 0 922.29 2.64 924.93 5.91 924.93 L 544.09 924.93 C 547.36 924.93 550 922.29 550 919.02 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 900.93 L 548.03 900.93 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 909.53)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.18" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A2.p3.pic1.1.1" class="ltx_p"><span id="A2.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">User Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:34.88em;--ltx-fo-height:63.01em;--ltx-fo-depth:0.25em;font-size:10pt;" height="875.35" overflow="visible" transform="matrix(1 0 0 -1 0 871.9)" width="482.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.88em;">
+<span id="A2.p3.pic1.2.1" class="ltx_p"><span id="A2.p3.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will receive a conversation between *reviewers* and *authors* for an academic paper.
+Your task is to **parse each reviewer feedback item** into a **self-contained unit** and
+evaluate the **corresponding author response**. Ignore purely positive feedback with no
+actionable critique, question, or suggestion.
+</span></span>
+<span id="A2.p3.pic1.2.2" class="ltx_p"><span id="A2.p3.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">For **each feedback unit**, extract and annotate the following fields:
+</span></span>
+<span id="A2.p3.pic1.2.3" class="ltx_p"><span id="A2.p3.pic1.2.3.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">1. feedback_text<span id="A2.p3.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> --- Rewrite the reviewer feedback as a clear, standalone unit,
+preserving the original text as closely as possible.
+</span></span></span>
+<span id="A2.p3.pic1.2.4" class="ltx_p"><span id="A2.p3.pic1.2.4.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">2. author_response_text<span id="A2.p3.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> --- Rewrite the author response as a clear, standalone
+unit, preserving tone and first-person pronouns.
+</span></span></span>
+<span id="A2.p3.pic1.2.5" class="ltx_p"><span id="A2.p3.pic1.2.5.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">3. validity<span id="A2.p3.pic1.2.5.1.1" class="ltx_text ltx_font_medium"> --- Did the authors agree the feedback is valid?
+agreed_by_authors | rebutted_by_authors | unclear
+</span></span></span>
+<span id="A2.p3.pic1.2.6" class="ltx_p"><span id="A2.p3.pic1.2.6.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">4. author_action<span id="A2.p3.pic1.2.6.1.1" class="ltx_text ltx_font_medium"> --- What did the authors commit to do?
+will_revise | defer_future_work | point_to_existing_content
+| no_revision_accept | no_revision_contest | no_action_other
+| unclear_or_no_response
+</span></span></span>
+<span id="A2.p3.pic1.2.7" class="ltx_p"><span id="A2.p3.pic1.2.7.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">5. dimensions<span id="A2.p3.pic1.2.7.1.1" class="ltx_text ltx_font_medium"> --- Break down the feedback into three dimensions if present:
+<span id="A2.p3.pic1.2.7.1.1.1" class="ltx_text ltx_font_italic">Feed Up</span> (goal), <span id="A2.p3.pic1.2.7.1.1.2" class="ltx_text ltx_font_italic">Feed Back</span> (gap), <span id="A2.p3.pic1.2.7.1.1.3" class="ltx_text ltx_font_italic">Feed Forward</span> (next steps).
+</span></span></span>
+<span id="A2.p3.pic1.2.8" class="ltx_p"><span id="A2.p3.pic1.2.8.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">6. aspects<span id="A2.p3.pic1.2.8.1.1" class="ltx_text ltx_font_medium"> --- Identify emphasized aspects (e.g., Clarity and Presentation,
+Reproducibility, Novelty, Theoretical Soundness, <span id="A2.p3.pic1.2.8.1.1.1" class="ltx_text ltx_font_italic">etc.</span>)
+</span></span></span>
+<span id="A2.p3.pic1.2.9" class="ltx_p"><span id="A2.p3.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Return output strictly as JSON following the prescribed schema. Full decision rules,
+label definitions, and output schema are omitted here for brevity.
+</span></span>
+<span id="A2.p3.pic1.2.10" class="ltx_p"><span id="A2.p3.pic1.2.10.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Input:<span id="A2.p3.pic1.2.10.1.1" class="ltx_text ltx_font_medium"> {conversation_text}
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

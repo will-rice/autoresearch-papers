@@ -1,0 +1,86 @@
+<svg id="A1.SS2.p2.pic1" class="ltx_picture" height="1175.06" overflow="visible" version="1.1" viewbox="0 0 653.15 1175.06" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1175.06) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1170.43 C 0 1172.99 2.07 1175.06 4.63 1175.06 L 648.52 1175.06 C 651.08 1175.06 653.15 1172.99 653.15 1170.43 L 653.15 4.63 C 653.15 2.07 651.08 0 648.52 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1153.5 L 652.46 1153.5 L 652.46 4.63 C 652.46 2.45 650.7 0.69 648.52 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 1160.82)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A1.SS2.p2.pic1.1.1" class="ltx_p"><span id="A1.SS2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Task Filtering Agent Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 13.24)"><foreignobject style="--ltx-fo-width:45.73em;--ltx-fo-height:81.72em;--ltx-fo-depth:0.22em;font-size:10pt;" height="1133.88" overflow="visible" transform="matrix(1 0 0 -1 0 1130.8)" width="632.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.73em;">
+<span id="A1.SS2.p2.pic1.2.1" class="ltx_p"><span id="A1.SS2.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a coding agent with access to the local file system. You are given a candidate task consisting of a Python program (<span id="A1.SS2.p2.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter">program.py</span>) and its associated data files. Your objective is twofold: (1) determine whether this task uses only real data and real library dependencies, with no mock, stub, or simulated logic; and (2) if the task is valid, generate dataset preview files for downstream use.</span></span>
+<span id="A1.SS2.p2.pic1.2.2" class="ltx_p"><span id="A1.SS2.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Phase 1: Task Validation.<span id="A1.SS2.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> Carry out the following steps to determine task validity:</span></span></span>
+<span id="A1.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I1.i1.p1" class="ltx_para">
+<span id="A1.I1.i1.p1.1" class="ltx_p"><span id="A1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Identify Data Files.</span><span id="A1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Inspect the Python program and extract every file path that it attempts to open, read, load, or process. For each path:</span></span>
+<span id="A1.I1.i1.I1" class="ltx_itemize">
+<span id="A1.I1.i1.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i1.I0.i1.p1" class="ltx_para">
+<span id="A1.I1.i1.I0.i1.p1.1" class="ltx_p"><span id="A1.I1.i1.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Verify whether the file exists on the current file system.</span></span>
+</span></span>
+<span id="A1.I1.i1.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i1.I0.i2.p1" class="ltx_para">
+<span id="A1.I1.i1.I0.i2.p1.1" class="ltx_p"><span id="A1.I1.i1.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Read a small portion of the file to confirm it contains real, meaningful data (not empty, not placeholder, not all zeros, not constant meaningless values, not randomly generated toy content).</span></span>
+</span></span>
+</span>
+<span id="A1.I1.i1.p1.2" class="ltx_p"><span id="A1.I1.i1.p1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">If all referenced data files exist and contain valid data, set </span><span id="A1.I1.i1.p1.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dummy_data = 0</span><span id="A1.I1.i1.p1.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">; otherwise set </span><span id="A1.I1.i1.p1.2.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dummy_data = 1</span><span id="A1.I1.i1.p1.2.5" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I1.i2.p1" class="ltx_para">
+<span id="A1.I1.i2.p1.1" class="ltx_p"><span id="A1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Check for Mock or Simulated Logic.</span><span id="A1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Analyze the program for any of the following:</span></span>
+<span id="A1.I1.i2.I1" class="ltx_itemize">
+<span id="A1.I1.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i1.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i1.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Mock objects or </span><span id="A1.I1.i2.I0.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">unittest.mock</span><span id="A1.I1.i2.I0.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> usage (e.g., </span><span id="A1.I1.i2.I0.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Mock()</span><span id="A1.I1.i2.I0.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><span id="A1.I1.i2.I0.i1.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">MagicMock</span><span id="A1.I1.i2.I0.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><span id="A1.I1.i2.I0.i1.p1.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">patch</span><span id="A1.I1.i2.I0.i1.p1.1.9" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A1.I1.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i2.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i2.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Custom stub or fake class implementations replacing real libraries.</span></span>
+</span></span>
+<span id="A1.I1.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i3.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i3.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Synthetic data generation used as primary input instead of loading from files.</span></span>
+</span></span>
+<span id="A1.I1.i2.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i4.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i4.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Hardcoded dummy values pretending to be real data.</span></span>
+</span></span>
+<span id="A1.I1.i2.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i5.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i5.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">try-except</span><span id="A1.I1.i2.I0.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> blocks catching </span><span id="A1.I1.i2.I0.i5.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">ImportError</span><span id="A1.I1.i2.I0.i5.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and defining mock replacements.</span></span>
+</span></span>
+<span id="A1.I1.i2.I0.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.I0.i6.p1" class="ltx_para">
+<span id="A1.I1.i2.I0.i6.p1.1" class="ltx_p"><span id="A1.I1.i2.I0.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Any workaround for missing dependencies that bypasses the real library.</span></span>
+</span></span>
+</span>
+<span id="A1.I1.i2.p1.2" class="ltx_p"><span id="A1.I1.i2.p1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the program contains any such logic, set </span><span id="A1.I1.i2.p1.2.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">has_mock = 1</span><span id="A1.I1.i2.p1.2.3" class="ltx_text" style="--ltx-fg-color:#000000;">; otherwise set </span><span id="A1.I1.i2.p1.2.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">has_mock = 0</span><span id="A1.I1.i2.p1.2.5" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I1.i3.p1" class="ltx_para">
+<span id="A1.I1.i3.p1.1" class="ltx_p"><span id="A1.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Render Verdict.</span><span id="A1.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> If </span><span id="A1.I1.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">dummy_data == 0</span><span id="A1.I1.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="A1.I1.i3.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">has_mock == 0</span><span id="A1.I1.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">, set </span><span id="A1.I1.i3.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">valid = 1</span><span id="A1.I1.i3.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;">; otherwise set </span><span id="A1.I1.i3.p1.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">valid = 0</span><span id="A1.I1.i3.p1.1.10" class="ltx_text" style="--ltx-fg-color:#000000;">. If </span><span id="A1.I1.i3.p1.1.11" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">valid = 0</span><span id="A1.I1.i3.p1.1.12" class="ltx_text" style="--ltx-fg-color:#000000;">, skip Phase 2 and proceed directly to the output.</span></span>
+</span></span>
+</span>
+<span id="A1.SS2.p2.pic1.2.3" class="ltx_p"><span id="A1.SS2.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Phase 2: Dataset Preview Generation<span id="A1.SS2.p2.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> (only if <span id="A1.SS2.p2.pic1.2.3.1.1.1" class="ltx_text ltx_font_typewriter">valid = 1</span>).
+<br class="ltx_break">For each data file referenced by the program, generate a preview file showing only the raw data schema:</span></span></span>
+<span id="A1.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i1.p1" class="ltx_para">
+<span id="A1.I2.i1.p1.1" class="ltx_p"><span id="A1.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For CSV or tabular data: the header row plus 3–5 example rows.</span></span>
+</span></span>
+<span id="A1.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i2.p1" class="ltx_para">
+<span id="A1.I2.i2.p1.1" class="ltx_p"><span id="A1.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For JSON: a snippet showing the structure with 1–2 entries.</span></span>
+</span></span>
+<span id="A1.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i3.p1" class="ltx_para">
+<span id="A1.I2.i3.p1.1" class="ltx_p"><span id="A1.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For text files: the first few lines of raw content.</span></span>
+</span></span>
+<span id="A1.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I2.i4.p1" class="ltx_para">
+<span id="A1.I2.i4.p1.1" class="ltx_p"><span id="A1.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For binary or image files: a brief factual description (e.g., “PNG images, 224</span><math id="A1.I2.i4.p1.m1" class="ltx_Math" alttext="\times" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math><span id="A1.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">224, RGB”).</span></span>
+</span></span>
+</span>
+<span id="A1.SS2.p2.pic1.2.4" class="ltx_p"><span id="A1.SS2.p2.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each preview must follow the format:</span></span><pre id="A1.SS2.p2.pic1.2.5" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+[START Preview of &lt;file_path&gt;]
+&lt;raw data snippet&gt;
+[END Preview of &lt;file_path&gt;]
+  
+</pre>
+</span></span></span></foreignobject></g></g></svg>

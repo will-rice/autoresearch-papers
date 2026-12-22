@@ -1,0 +1,193 @@
+<svg id="A2.SS1.p3.pic1" class="ltx_picture" height="1259.77" overflow="visible" version="1.1" viewbox="0 0 653.15 1259.77" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1259.77) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1255.14 C 0 1257.7 2.07 1259.77 4.63 1259.77 L 648.52 1259.77 C 651.08 1259.77 653.15 1257.7 653.15 1255.14 L 653.15 4.63 C 653.15 2.07 651.08 0 648.52 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1238.21 L 652.46 1238.21 L 652.46 4.63 C 652.46 2.45 650.7 0.69 648.52 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 1245.53)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A2.SS1.p3.pic1.1.1" class="ltx_p"><span id="A2.SS1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Example Task: Computational Chemistry</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 13.24)"><foreignobject style="--ltx-fo-width:45.73em;--ltx-fo-height:87.85em;--ltx-fo-depth:0.22em;font-size:10pt;" height="1218.59" overflow="visible" transform="matrix(1 0 0 -1 0 1215.52)" width="632.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.73em;">
+<span id="A2.SS1.p3.pic1.2.1" class="ltx_p"><span id="A2.SS1.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Instruction.<span id="A2.SS1.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+Calculate the Madelung constants for a series of ionic crystal structures using the Ewald summation method. Process the crystal structure files <span id="A2.SS1.p3.pic1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">NaCl.vasp</span>, <span id="A2.SS1.p3.pic1.2.1.1.1.2" class="ltx_text ltx_font_typewriter">CsCl.vasp</span>, <span id="A2.SS1.p3.pic1.2.1.1.1.3" class="ltx_text ltx_font_typewriter">ZnO-Hex.vasp</span>, <span id="A2.SS1.p3.pic1.2.1.1.1.4" class="ltx_text ltx_font_typewriter">ZnO-Cub.vasp</span>, <span id="A2.SS1.p3.pic1.2.1.1.1.5" class="ltx_text ltx_font_typewriter">TiO2.vasp</span>, and <span id="A2.SS1.p3.pic1.2.1.1.1.6" class="ltx_text ltx_font_typewriter">CaF2.vasp</span> to determine the electrostatic potential at the reference atom site in each crystal lattice. The Madelung constant quantifies the electrostatic interactions in ionic crystals by summing contributions from both real space and reciprocal space using the Ewald summation technique with appropriate convergence parameters. Save the computed results to a formatted table showing the crystal name, reference atom symbol, and calculated Madelung constant value for each structure.</span></span></span>
+<span id="A2.SS1.p3.pic1.2.2" class="ltx_p"><span id="A2.SS1.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dataset Preview.<span id="A2.SS1.p3.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A2.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i1.p1" class="ltx_para">
+<span id="A2.I2.i1.p1.1" class="ltx_p"><span id="A2.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Six VASP POSCAR crystal structure files spanning different crystal symmetries:</span></span>
+</span>
+<span id="A2.I2.i1.p2" class="ltx_para">
+<span id="A2.I2.i1.p2.1" class="ltx_p"><span id="A2.I2.i1.p2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">NaCl.vasp</span><span id="A2.I2.i1.p2.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — rock salt (face-centered cubic):</span></span><pre id="A2.I2.i1.p2.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  Na Cl
+   1.0000000000000000
+       0.000000    2.820000    2.820000
+       2.820000    0.000000    2.820000
+       2.820000    2.820000    0.000000
+   Na  Cl
+     1   1
+  Cartesian
+    0.000000  0.000000  0.000000
+    2.820000  0.000000  0.000000
+</pre>
+</span>
+<span id="A2.I2.i1.p3" class="ltx_para">
+<span id="A2.I2.i1.p3.1" class="ltx_p"><span id="A2.I2.i1.p3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">TiO2.vasp</span><span id="A2.I2.i1.p3.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — rutile (tetragonal, 6 atoms):</span></span><pre id="A2.I2.i1.p3.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+  Ti O
+   1.0000000000000000
+       4.593700    0.000000    0.000000
+       0.000000    4.593700    0.000000
+       0.000000    0.000000    2.958700
+   Ti  O
+     2   4
+  Cartesian
+    0.000000  0.000000  0.000000
+    2.296850  2.296850  1.479350
+    1.400160  1.400160  0.000000
+    3.193540  3.193540  0.000000
+    3.697010  0.896690  1.479350
+    0.896690  3.697010  1.479350
+</pre>
+</span></span>
+</span>
+<span id="A2.SS1.p3.pic1.2.3" class="ltx_p"><span id="A2.SS1.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reference Solution (excerpt).<span id="A2.SS1.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.4" class="ltx_p"><span id="A2.SS1.p3.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.5" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p2.1" class="ltx_p">  from ase.io import read</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.6" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p3.1" class="ltx_p">  import numpy as np</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.7" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.8" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p5.1" class="ltx_p">  ZZ = ’Na’: 1, ’Cl’: -1, ’Cs’: 1, ’Ca’: 2, ’F’: -1,</span>
+</span>
+<span id="A2.SS1.p3.pic1.p6" class="ltx_para">
+<span id="A2.SS1.p3.pic1.p6.1" class="ltx_p">’Ti’: 4, ’Zn’: 2, ’O’: -2</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.9" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.10" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p8.1" class="ltx_p">  class EwaldSum:</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.11" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p9.1" class="ltx_p">      def __init__(self, atoms, charges):</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.12" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p10.1" class="ltx_p">          self.cell = atoms.get_cell()</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.13" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p11.1" class="ltx_p">          self.positions = atoms.get_positions()</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.14" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p12.1" class="ltx_p">          self.charges = [charges[s] for s in</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.15" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p13.1" class="ltx_p">          atoms.get_chemical_symbols()]</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.16" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.17" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p15.1" class="ltx_p">      def get_madelung(self, eta=None):</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.18" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p16.1" class="ltx_p">          # Optimal eta from cell volume</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.19" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p17.1" class="ltx_p">          volume = abs(np.linalg.det(self.cell))</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.20" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p18.1" class="ltx_p">          eta = (np.pi * len(self.atoms) / volume)**(1/3)</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.21" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p19.1" class="ltx_p">          # Sum real-space + reciprocal-space + self-correction</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.22" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p20.1" class="ltx_p">          potential = self._real_space(eta) + self._recip_space(eta)</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.23" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p21.1" class="ltx_p">          potential -= 2 * eta / np.sqrt(np.pi) * self.charges[0]</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.24" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p22.1" class="ltx_p">          return -potential / self.charges[0]</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.25" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.26" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p24.1" class="ltx_p">  for crys in [’NaCl’, ’CsCl’, ’ZnO-Hex’, ’ZnO-Cub’, ’TiO2’, ’CaF2’]:</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.27" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p25.1" class="ltx_p">      atoms = read(f&quot;benchmark/.../crys.vasp&quot;)</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.28" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p26.1" class="ltx_p">      M = EwaldSum(atoms, ZZ).get_madelung()</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.29" class="ltx_p"><span id="A2.SS1.p3.pic1.2.29.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Script (excerpt).<span id="A2.SS1.p3.pic1.2.29.1.1" class="ltx_text ltx_font_medium">
+The script compares computed Madelung constants against established literature reference values for each crystal system (e.g., NaCl <math id="A2.SS1.p3.pic1.m1" class="ltx_Math" alttext="=1.7476" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.7476</mn></mrow><annotation encoding="application/x-tex">=1.7476</annotation></semantics></math>, CsCl <math id="A2.SS1.p3.pic1.m2" class="ltx_Math" alttext="=1.7627" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.7627</mn></mrow><annotation encoding="application/x-tex">=1.7627</annotation></semantics></math>, TiO<sub id="A2.SS1.p3.pic1.2.29.1.1.1" class="ltx_sub">2</sub> <math id="A2.SS1.p3.pic1.m4" class="ltx_Math" alttext="=2.408" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2.408</mn></mrow><annotation encoding="application/x-tex">=2.408</annotation></semantics></math>), checking that all six crystals are present, values are positive, and the relative percentage error stays below 5%.</span></span></span>
+<span id="A2.SS1.p3.pic1.2.30" class="ltx_p"><span id="A2.SS1.p3.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p27.1" class="ltx_p">  # Literature reference values for each crystal system</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.31" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS1.p3.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.SS1.p3.pic1.2.31.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.SS1.p3.pic1.2.31.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:436.3pt;">
+<span id="A2.SS1.p3.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p28.1" class="ltx_p">  REFERENCE = </span>
+</span>
+<span id="A2.SS1.p3.pic1.p29" class="ltx_para">
+<span id="A2.SS1.p3.pic1.p29.1" class="ltx_p">      ’NaCl’:    ’value’: 1.7476, ’tolerance’: 0.05,</span>
+<span id="A2.SS1.p3.pic1.p29.2" class="ltx_p">      ’CsCl’:    ’value’: 1.7627, ’tolerance’: 0.05,</span>
+<span id="A2.SS1.p3.pic1.p29.3" class="ltx_p">      ’ZnO-Hex’: ’value’: 1.6413, ’tolerance’: 0.10,</span>
+<span id="A2.SS1.p3.pic1.p29.4" class="ltx_p">      ’ZnO-Cub’: ’value’: 1.6381, ’tolerance’: 0.10,</span>
+<span id="A2.SS1.p3.pic1.p29.5" class="ltx_p">      ’TiO2’:    ’value’: 2.408,  ’tolerance’: 0.15,</span>
+<span id="A2.SS1.p3.pic1.p29.6" class="ltx_p">      ’CaF2’:    ’value’: 2.5194, ’tolerance’: 0.10,</span>
+<span id="A2.SS1.p3.pic1.p29.7" class="ltx_p">  </span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.32" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.33" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p31.1" class="ltx_p">  # All 6 crystals must be present</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.34" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p32.1" class="ltx_p">  for crystal in [’NaCl’,’CsCl’,’ZnO-Hex’,’ZnO-Cub’,’TiO2’,’CaF2’]:</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.35" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p33.1" class="ltx_p">      assert crystal in pred_results</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.36" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:457.3pt;"></span></span></span>
+<span id="A2.SS1.p3.pic1.2.37" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p35.1" class="ltx_p">  # Values must be positive; RPE &lt; 5% vs literature</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.38" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p36.1" class="ltx_p">  for crystal, (atom, pred_val) in pred_results.items():</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.39" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p37.1" class="ltx_p">      assert pred_val &gt; 0</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.40" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p38.1" class="ltx_p">      ref = REFERENCE[crystal][’value’]</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.41" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p39.1" class="ltx_p">      rpe = abs(pred_val - ref) / ref * 100.0</span>
+</span></span></span></span>
+<span id="A2.SS1.p3.pic1.2.42" class="ltx_p" style="width:457.3pt;"><span id="A2.SS1.p3.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:457.3pt;--ltx-fg-color:#000000;"><span id="A2.SS1.p3.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:457.3pt;">
+<span id="A2.SS1.p3.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A2.SS1.p3.pic1.p40.1" class="ltx_p">      assert rpe &lt; 5.0</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

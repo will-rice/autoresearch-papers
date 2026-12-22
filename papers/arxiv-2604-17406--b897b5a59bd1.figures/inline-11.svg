@@ -1,0 +1,71 @@
+<svg id="Sx12.p2.pic1" class="ltx_picture" height="985.03" overflow="visible" version="1.1" viewbox="0 0 477.38 985.03" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,985.03) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8C8C8C;" fill="#8C8C8C" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.46 L 0 978.57 C 0 982.13 2.89 985.03 6.46 985.03 L 470.92 985.03 C 474.48 985.03 477.38 982.13 477.38 978.57 L 477.38 6.46 C 477.38 2.89 474.48 0 470.92 0 L 6.46 0 C 2.89 0 0 2.89 0 6.46 Z" /></g><g style="--ltx-fill-color:#E6F4EA;" fill="#E6F4EA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 6.46 L 0.55 946.37 L 476.82 946.37 L 476.82 6.46 C 476.82 3.2 474.18 0.55 470.92 0.55 L 6.46 0.55 C 3.2 0.55 0.55 3.2 0.55 6.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.24 970.93)"><foreignobject style="--ltx-fo-width:27.46em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.45em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="379.97"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="Sx12.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.46em;">
+<span id="Sx12.p2.pic1.1.1" class="ltx_p"><span id="Sx12.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Case 1: Time-Aware Text Classification (<span id="Sx12.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">random-acts-of-pizza</span>)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.24 12.36)"><foreignobject style="--ltx-fo-width:34.14em;--ltx-fo-height:66.65em;--ltx-fo-depth:0em;font-size:10pt;" height="922.21" overflow="visible" transform="matrix(1 0 0 -1 0 922.21)" width="472.4"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="Sx12.p2.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:34.14em;">
+<span id="Sx12.p2.pic1.p3" class="ltx_para">
+<span id="Sx12.p2.pic1.p3.1" class="ltx_p"><span id="Sx12.p2.pic1.p3.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Task.<span id="Sx12.p2.pic1.p3.1.1.1" class="ltx_text ltx_font_medium">
+The competition contains 5,671 textual pizza requests collected from Reddit, together with request metadata and binary outcomes indicating whether each request was fulfilled. The objective is to predict which requests are likely to receive a pizza.</span></span></span>
+</span>
+<span id="Sx12.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.p2.pic1.p1.1" class="ltx_p"><span id="Sx12.p2.pic1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Abridged self-evolving trajectory.</span></span>
+</span>
+<span id="Sx12.p2.pic1.p4" class="ltx_para">
+<span id="Sx12.I13" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="Sx12.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="Sx12.I13.i1.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.I13.i1.p1.1" class="ltx_p"><span id="Sx12.I13.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Establish a lexical baseline.</span><span id="Sx12.I13.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+EvoMaster initially formulated the task as conventional text classification. It constructed TF–IDF representations with word and character </span><math id="Sx12.I13.i1.p1.m1" class="ltx_Math" alttext="n" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math><span id="Sx12.I13.i1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">-grams and extracted request-level features such as text length, sentiment, politeness markers, subreddit participation, and user activity statistics.</span></span>
+</span>
+<span id="Sx12.I13.i1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i1.p2.1" class="ltx_p"><span id="Sx12.I13.i1.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: enrich TF--IDF with character n-grams and lexical features.</span></span>
+</span>
+<span id="Sx12.I13.i1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i1.p3.1" class="ltx_p"><span id="Sx12.I13.i1.p3.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: add sentiment, politeness, subreddit, and user-history features.</span></span>
+</span></span>
+<span id="Sx12.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="Sx12.I13.i2.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.I13.i2.p1.1" class="ltx_p"><span id="Sx12.I13.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Expand the model space after validation plateaued.</span><span id="Sx12.I13.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+As additional static features produced diminishing improvements, EvoMaster revised its research plan to explore sentence embeddings, boosted tree models, Bayesian hyperparameter optimization, and transformer fine-tuning.</span></span>
+</span>
+<span id="Sx12.I13.i2.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i2.p2.1" class="ltx_p"><span id="Sx12.I13.i2.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Observation: lexical feature additions provide only marginal gains.</span></span>
+</span>
+<span id="Sx12.I13.i2.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i2.p3.1" class="ltx_p"><span id="Sx12.I13.i2.p3.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: fine-tune a RoBERTa-base classifier.</span></span>
+</span>
+<span id="Sx12.I13.i2.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i2.p4.1" class="ltx_p"><span id="Sx12.I13.i2.p4.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: optimize LightGBM and calibrate predicted probabilities.</span></span>
+</span></span>
+<span id="Sx12.I13.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="Sx12.I13.i3.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.I13.i3.p1.1" class="ltx_p"><span id="Sx12.I13.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Reject expensive but ineffective directions.</span><span id="Sx12.I13.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+RoBERTa- and DeBERTa-based experiments increased computational cost without producing stable validation gains. Learned subreddit embeddings and feature-selection methods were also tested, but their improvements were inconsistent. EvoMaster retained the experimental observations while abandoning these implementations.</span></span>
+</span></span>
+<span id="Sx12.I13.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="Sx12.I13.i4.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.I13.i4.p1.1" class="ltx_p"><span id="Sx12.I13.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Identify missing temporal structure.</span><span id="Sx12.I13.i4.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+In the fourth research plan, EvoMaster reconsidered the assumption that all requests were independently distributed. It proposed calculating historical fulfillment rates using only requests that occurred before the current request.</span></span>
+</span>
+<span id="Sx12.I13.i4.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i4.p2.1" class="ltx_p"><span id="Sx12.I13.i4.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: compute a rolling historical success rate for each request using its timestamp.</span></span>
+</span>
+<span id="Sx12.I13.i4.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i4.p3.1" class="ltx_p"><span id="Sx12.I13.i4.p3.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Observation: request outcomes exhibit temporally varying patterns that are not captured by static text features.</span></span>
+</span></span>
+<span id="Sx12.I13.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="Sx12.I13.i5.p1" class="ltx_para ltx_noindent">
+<span id="Sx12.I13.i5.p1.1" class="ltx_p"><span id="Sx12.I13.i5.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Correct the validation protocol.</span><span id="Sx12.I13.i5.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+EvoMaster recognized that random cross-validation could leak future information into historical features. It therefore replaced the random split with time-ordered validation and recomputed all aggregate features using past data only.</span></span>
+</span>
+<span id="Sx12.I13.i5.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i5.p2.1" class="ltx_p"><span id="Sx12.I13.i5.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Improve: split the data chronologically and construct historical statistics without future outcomes.</span></span>
+</span>
+<span id="Sx12.I13.i5.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="Sx12.I13.i5.p3.1" class="ltx_p"><span id="Sx12.I13.i5.p3.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Observation: the leakage-safe temporal pipeline reaches the first medal-level result during Research Plan 4.</span></span>
+</span></span>
+</span>
+</span>
+<span id="Sx12.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="Sx12.p2.pic1.p2.1" class="ltx_p"><span id="Sx12.p2.pic1.p2.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Final answer.</span><span id="Sx12.p2.pic1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+EvoMaster generated a valid </span><span id="Sx12.p2.pic1.p2.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">submission.csv</span><span id="Sx12.p2.pic1.p2.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> using an ensemble of textual, metadata, and leakage-safe temporal features. The decisive improvement came from revising the statistical formulation of the task: fulfillment behavior changes over time and must therefore be modeled and validated chronologically. The final solution reached the MLE-Bench medal threshold.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
