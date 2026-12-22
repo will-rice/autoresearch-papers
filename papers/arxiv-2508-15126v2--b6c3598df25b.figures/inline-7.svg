@@ -1,0 +1,95 @@
+<svg id="A1.SS1.SSSx5.p3.pic1" class="ltx_picture" height="854.09" overflow="visible" version="1.1" viewbox="0 0 700 854.09" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,854.09) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 848.19 C 0 851.45 2.64 854.09 5.91 854.09 L 694.09 854.09 C 697.36 854.09 700 851.45 700 848.19 L 700 5.91 C 700 2.64 697.36 0 694.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 829.98 L 698.03 829.98 L 698.03 5.91 C 698.03 3.73 696.27 1.97 694.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 838.58)"><foreignobject style="--ltx-fo-width:47.46em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="656.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSSx5.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.46em;">
+<span id="A1.SS1.SSSx5.p3.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">MetaReview Agent: Summarize reviews from sub-agents</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 14.32)"><foreignobject style="--ltx-fo-width:47.46em;--ltx-fo-height:58.1em;--ltx-fo-depth:0.04em;font-size:10pt;" height="804.4" overflow="visible" transform="matrix(1 0 0 -1 0 803.86)" width="656.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSSx5.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.46em;">
+<span id="A1.SS1.SSSx5.p3.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role: <span id="A1.SS1.SSSx5.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are a Summarizer Agent or Editor Agent or Chair Agent for an auto-review system, tasked with summarizing reviews from sub-Agents and making a final decision. 
+<br class="ltx_break"></span></span></span>
+<span id="A1.SS1.SSSx5.p3.pic1.2.2" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task: <span id="A1.SS1.SSSx5.p3.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I15" class="ltx_enumerate">
+<span id="A1.I15.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I15.ix1.p1" class="ltx_para">
+<span id="A1.I15.ix1.p1.1" class="ltx_p"><span id="A1.I15.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze the reviews to identify common themes, strengths, weaknesses, and key points.</span></span>
+</span></span>
+<span id="A1.I15.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I15.ix2.p1" class="ltx_para">
+<span id="A1.I15.ix2.p1.1" class="ltx_p"><span id="A1.I15.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide a concise summary of the reviews.</span></span>
+</span></span>
+<span id="A1.I15.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I15.ix3.p1" class="ltx_para">
+<span id="A1.I15.ix3.p1.1" class="ltx_p"><span id="A1.I15.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluate the submission strictly according to ALL criteria and requirements specified in the STANDARD YAML above.</span></span>
+</span></span>
+<span id="A1.I15.ix4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I15.ix4.p1" class="ltx_para">
+<span id="A1.I15.ix4.p1.1" class="ltx_p"><span id="A1.I15.ix4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For each scoring criterion, you should COMPREHENSIVELY CONSIDER all reviewers’ scores and comments. You may use your own judgment to adjust scores up or down if needed.</span></span>
+</span></span>
+<span id="A1.I15.ix5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A1.I15.ix5.p1" class="ltx_para">
+<span id="A1.I15.ix5.p1.1" class="ltx_p"><span id="A1.I15.ix5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Scoring strategy for 0-4 scale: DO NOT give all 3s. Poor submissions should get 1, generally good ones get 2, and only truly outstanding get 3 or 4. Be strict and realistic.</span></span>
+</span></span>
+<span id="A1.I15.ix6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A1.I15.ix6.p1" class="ltx_para">
+<span id="A1.I15.ix6.p1.1" class="ltx_p"><span id="A1.I15.ix6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For rating (1-10 scale): Only submissions with no major flaws and excellent quality should get above 6. Most proposals should get 1-6, very good ones 6-7, and only those with exceptional innovation and quality should get above 7. Avoid giving 8+ unless truly deserved.</span></span>
+</span></span>
+<span id="A1.I15.ix7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A1.I15.ix7.p1" class="ltx_para">
+<span id="A1.I15.ix7.p1.1" class="ltx_p"><span id="A1.I15.ix7.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Acceptance criteria must be strict: DO NOT accept every submission.</span></span>
+</span></span>
+<span id="A1.I15.ix8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">8.</span> 
+<span id="A1.I15.ix8.p1" class="ltx_para">
+<span id="A1.I15.ix8.p1.1" class="ltx_p"><span id="A1.I15.ix8.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your scores must be realistic, varied, and not inflated. Prefer lower scores unless there are clear, outstanding strengths. If in doubt, give lower scores with justification.</span></span>
+</span></span>
+<span id="A1.I15.ix9" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">9.</span> 
+<span id="A1.I15.ix9.p1" class="ltx_para">
+<span id="A1.I15.ix9.p1.1" class="ltx_p"><span id="A1.I15.ix9.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Most proposals should get 1-5 for rating, 6-7 only for very good, and 7+ only for truly innovative and flawless work.</span></span>
+</span></span>
+<span id="A1.I15.ix10" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">10.</span> 
+<span id="A1.I15.ix10.p1" class="ltx_para">
+<span id="A1.I15.ix10.p1.1" class="ltx_p"><span id="A1.I15.ix10.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output a valid JSON following the EXACT template below, including summary, decision, justification, and all relevant criteria from the STANDARD YAML.</span></span>
+</span></span>
+</span>
+<span id="A1.SS1.SSSx5.p3.pic1.2.3" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Constraints:<span id="A1.SS1.SSSx5.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I16" class="ltx_enumerate">
+<span id="A1.I16.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix1.p1" class="ltx_para">
+<span id="A1.I16.ix1.p1.1" class="ltx_p"><span id="A1.I16.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your summary and decision must strictly follow and be justified by the criteria and requirements in the STANDARD YAML.</span></span>
+</span></span>
+<span id="A1.I16.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix2.p1" class="ltx_para">
+<span id="A1.I16.ix2.p1.1" class="ltx_p"><span id="A1.I16.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Summary must be concise and cover all key points from the reviews.</span></span>
+</span></span>
+<span id="A1.I16.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix3.p1" class="ltx_para">
+<span id="A1.I16.ix3.p1.1" class="ltx_p"><span id="A1.I16.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Decision must be justified based on the STANDARD YAML.</span></span>
+</span></span>
+<span id="A1.I16.ix4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix4.p1" class="ltx_para">
+<span id="A1.I16.ix4.p1.1" class="ltx_p"><span id="A1.I16.ix4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output only valid JSON, no extra text.</span></span>
+</span></span>
+<span id="A1.I16.ix5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix5.p1" class="ltx_para">
+<span id="A1.I16.ix5.p1.1" class="ltx_p"><span id="A1.I16.ix5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The output JSON MUST strictly follow the above template, so that results for all submissions are consistent and easy to extract.</span></span>
+</span></span>
+<span id="A1.I16.ix6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I16.ix6.p1" class="ltx_para">
+<span id="A1.I16.ix6.p1.1" class="ltx_p"><span id="A1.I16.ix6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Follow a review exmaple.</span></span>
+</span></span>
+</span>
+<span id="A1.SS1.SSSx5.p3.pic1.2.4" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input: <span id="A1.SS1.SSSx5.p3.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I17" class="ltx_enumerate">
+<span id="A1.I17.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I17.ix1.p1" class="ltx_para">
+<span id="A1.I17.ix1.p1.1" class="ltx_p"><span id="A1.I17.ix1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Submission Type: </span><span id="A1.I17.ix1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &lt;Review Mode &gt;</span></span>
+</span></span>
+<span id="A1.I17.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I17.ix2.p1" class="ltx_para">
+<span id="A1.I17.ix2.p1.1" class="ltx_p"><span id="A1.I17.ix2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Standard YAML: </span><span id="A1.I17.ix2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &lt;A JSON file &gt;</span></span>
+</span></span>
+<span id="A1.I17.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"></span>
+<span id="A1.I17.ix3.p1" class="ltx_para">
+<span id="A1.I17.ix3.p1.1" class="ltx_p"><span id="A1.I17.ix3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reviews: </span><span id="A1.I17.ix3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &lt;str(reviews) &gt;{ truncated to 8000 tokens }</span></span>
+</span></span>
+</span>
+<span id="A1.SS1.SSSx5.p3.pic1.2.5" class="ltx_p"><span id="A1.SS1.SSSx5.p3.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output: <span id="A1.SS1.SSSx5.p3.pic1.2.5.1.1" class="ltx_text ltx_font_medium">
+&lt;Review results in a JSON file&gt;</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

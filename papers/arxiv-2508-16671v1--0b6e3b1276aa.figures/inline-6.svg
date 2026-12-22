@@ -1,0 +1,49 @@
+<svg id="A1.F12.pic1" class="ltx_picture" height="637.7" overflow="visible" version="1.1" viewbox="0 0 700 637.7" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,637.7) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 631.79 C 0 635.05 2.64 637.7 5.91 637.7 L 694.09 637.7 C 697.36 637.7 700 635.05 700 631.79 L 700 5.91 C 700 2.64 697.36 0 694.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 613.59 L 698.03 613.59 L 698.03 5.91 C 698.03 3.73 696.27 1.97 694.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 622.18)"><foreignobject style="--ltx-fo-width:47.46em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="656.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.46em;">
+<span id="A1.F12.pic1.1.1" class="ltx_p"><span id="A1.F12.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Initial Implementation in Reflective Code Development stage. Part 1 of 2</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:47.46em;--ltx-fo-height:42.49em;--ltx-fo-depth:0em;font-size:10pt;" height="588" overflow="visible" transform="matrix(1 0 0 -1 0 588)" width="656.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.46em;">
+<span id="A1.F12.pic1.2.1" class="ltx_p"><span id="A1.F12.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a professional machine learning engineer. You will be provided with an overall workflow summary of a research paper, four detailed sections from the research paper covering Data, Model, Training, and Evaluation and supplementary information for code reproduction.</span></span>
+<span id="A1.F12.pic1.2.2" class="ltx_p"><span id="A1.F12.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to generate a code framework for implementing the methods described in the summary. The code framework should be a Python script containing only the basic structure including function definitions, class definitions and their corresponding docstrings but no actual implementation code in the function or class.</span></span>
+<span id="A1.F12.pic1.2.3" class="ltx_p"><span id="A1.F12.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">You should meet these requirements when writing the code framework:</span></span>
+<span id="A1.F12.pic1.2.4" class="ltx_p"><span id="A1.F12.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Define four classes including Data, Model, Trainer and Evaluator to organize the code framework. For each class, provide a formal class-level docstring that clearly describes the classes’s input arguments, all its methods and their purposes.</span></span>
+<span id="A1.F12.pic1.2.5" class="ltx_p"><span id="A1.F12.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Import necessary packages at the beginning of the script. If the script imports multiple libraries with overlapping or distinct roles (e.g. dgl and torch_geometric), add a brief comment on the same line after each import to clarify its specific usage scenario.</span></span>
+<span id="A1.F12.pic1.2.6" class="ltx_p"><span id="A1.F12.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Define a main() function to organize the top-level workflow.</span></span>
+<span id="A1.F12.pic1.2.7" class="ltx_p"><span id="A1.F12.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. If you include an <span id="A1.F12.pic1.2.7.1.1" class="ltx_text ltx_font_typewriter">if __name__ == &quot;__main__&quot;</span>: block, it must contain a valid function call such as <span id="A1.F12.pic1.2.7.1.2" class="ltx_text ltx_font_typewriter">main()</span>.</span></span>
+<span id="A1.F12.pic1.2.8" class="ltx_p"><span id="A1.F12.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">5. DO NOT implement any actual code inside the functions or classes. The output should solely consist of the basic structure: class definitions, function definitions, and their respective docstrings.</span></span>
+<span id="A1.F12.pic1.2.9" class="ltx_p"><span id="A1.F12.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Here is the required example format for a class and a function in the code framework:</span></span><pre id="A1.F12.pic1.2.10" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+class Data(BaseClass):
+    &quot;&quot;&quot;
+    A detailed description of what this class represents or does.
+
+    Attributes:
+        attr1 (type): Description of attr1.
+        attr2 (type): Description of attr2.
+    &quot;&quot;&quot;
+
+    def __init__(self, arg1, arg2, ...):
+        &quot;&quot;&quot;
+        A detailed description of what this function does.
+
+        Args (optional):
+            arg1 (type): Explanation of arg1.
+            arg2 (type): Explanation of arg2.
+        &quot;&quot;&quot;
+        pass
+
+    def method_name(self, arg1, arg2, ...):
+        &quot;&quot;&quot;
+        A detailed description of what this function does.
+
+        Args (optional):
+            arg1 (type): Explanation of arg1.
+            arg2 (type): Explanation of arg2.
+
+        Returns (optional):
+            result1 (type): Description of the returned result1.
+            result2 (type): Description of the returned result2.
+        &quot;&quot;&quot;
+        pass
+</pre>
+<span id="A1.F12.pic1.2.11" class="ltx_p"><span id="A1.F12.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Remember do NOT implement any actual code inside the functions or classes. Please respond with only the Python code. No explanations or extra text. The Python code should begin with <code id="A1.F12.pic1.2.11.1.1" class="ltx_verbatim ltx_font_typewriter">```python</code> and end with <code id="A1.F12.pic1.2.11.1.2" class="ltx_verbatim ltx_font_typewriter">```</code>.</span></span>
+</span></span></span></foreignobject></g></g></svg>

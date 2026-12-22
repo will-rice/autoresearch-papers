@@ -1,0 +1,157 @@
+<svg id="A4.F23.pic1" class="ltx_picture ltx_centering" height="783.75" overflow="visible" version="1.1" viewbox="0 0 550 783.75" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,783.75) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#1D4ED8;" fill="#1D4ED8" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 777.85 C 0 781.11 2.64 783.75 5.91 783.75 L 544.09 783.75 C 547.36 783.75 550 781.11 550 777.85 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#D2DCF7;" fill="#D2DCF7" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 777.85 C 1.97 780.02 3.73 781.79 5.91 781.79 L 544.09 781.79 C 546.27 781.79 548.03 780.02 548.03 777.85 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 14.32)"><foreignobject style="--ltx-fo-width:34.88em;--ltx-fo-height:54.61em;--ltx-fo-depth:0.04em;font-size:10pt;" height="756.2" overflow="visible" transform="matrix(1 0 0 -1 0 755.66)" width="482.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F23.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.88em;">
+<span id="A4.F23.pic1.1.1" class="ltx_p"><span id="A4.F23.pic1.1.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p1.1" class="ltx_p">You are an expert evaluator tasked with determining whether an answer contains detailed reasoning processes or explanations of reasons.</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.2" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.3" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p3.1" class="ltx_p">**Task**: Given a question and its corresponding answer, analyze whether the answer includes:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.4" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p4.1" class="ltx_p">- Step-by-step reasoning or logical progression</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.5" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p5.1" class="ltx_p">- Detailed explanations of why something is the case</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.6" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p6.1" class="ltx_p">- Cause-and-effect relationships</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.7" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p7.1" class="ltx_p">- Evidence or justifications for conclusions</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.8" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p8.1" class="ltx_p">- Problem-solving methodology or thought processes</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.9" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.10" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p10.1" class="ltx_p">**Instructions**:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.11" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p11.1" class="ltx_p">1. Carefully read both the question and answer</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.12" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p12.1" class="ltx_p">2. Look for explicit reasoning indicators such as:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.13" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p13.1" class="ltx_p">   - &quot;Because...&quot; / &quot;Since...&quot; / &quot;Therefore...&quot;</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.14" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p14.1" class="ltx_p">   - Sequential steps (First, Second, Then...)</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.15" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p15.1" class="ltx_p">   - Explanatory phrases (&quot;This is due to...&quot;, &quot;The reason is...&quot;)</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.16" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p16.1" class="ltx_p">   - Logical connectors and transitions</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.17" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p17.1" class="ltx_p">   - Supporting evidence or examples that explain the reasoning</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.18" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.18.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.18.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.18.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p18.1" class="ltx_p">3. Distinguish between mere factual statements and explanatory reasoning</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.19" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p19.1" class="ltx_p">4. Consider the depth and detail of any reasoning provided</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.20" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.21" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p21.1" class="ltx_p">**Output Format**:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.22" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.22.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.22.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.22.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p22.1" class="ltx_p">Analysis: [Provide your detailed analysis of whether and how the answer demonstrates reasoning or explanation]</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.23" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p23.1" class="ltx_p">Decision: [YES/NO]</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.24" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.25" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p25.1" class="ltx_p">**Examples**:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.26" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.27" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p27.1" class="ltx_p">**Example 1:**</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.28" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p28.1" class="ltx_p">Question: Why does ice float on water?</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.29" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.29.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.29.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.29.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p29.1" class="ltx_p">Answer: Ice floats because it is less dense than water. When water freezes, its molecules form a crystalline structure that takes up more space, making ice about 9% less dense than liquid water.</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.30" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.31" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.31.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p31.1" class="ltx_p">Analysis: The answer provides a clear causal explanation with scientific reasoning. It explains the mechanism (molecular structure change) and quantifies the density difference, showing detailed reasoning about why the phenomenon occurs.</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.32" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p32.1" class="ltx_p">Decision: YES</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.33" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.34" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p34.1" class="ltx_p">**Example 2:**</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.35" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p35.1" class="ltx_p">Question: What is the capital of France?</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.36" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p36.1" class="ltx_p">Answer: Paris.</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.37" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.38" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.38.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.38.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.F23.pic1.1.38.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p38.1" class="ltx_p">Analysis: This is a simple factual answer without any reasoning process or explanation. It directly states the fact but provides no reasoning about why Paris is the capital or any explanatory context.</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.39" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p39.1" class="ltx_p">Decision: NO</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.40" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.41" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p41.1" class="ltx_p">Now analyze the following:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.42" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p42.1" class="ltx_p">Question:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.43" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p43.1" class="ltx_p">`&lt;PROBLEM&gt;`</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.44" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A4.F23.pic1.1.45" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p45.1" class="ltx_p">Answer:</span>
+</span></span></span></span>
+<span id="A4.F23.pic1.1.46" class="ltx_p" style="width:366.2pt;"><span id="A4.F23.pic1.1.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A4.F23.pic1.1.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A4.F23.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A4.F23.pic1.p46.1" class="ltx_p">`&lt;ANSWER&gt;`</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
