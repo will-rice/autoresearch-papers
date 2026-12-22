@@ -1,0 +1,56 @@
+<svg id="A4.SS5.p2.pic1" class="ltx_picture" height="467.79" overflow="visible" version="1.1" viewbox="0 0 650 467.79" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,467.79) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#A6A6A6;" fill="#A6A6A6" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 461.88 C 0 465.14 2.64 467.79 5.91 467.79 L 644.09 467.79 C 647.36 467.79 650 465.14 650 461.88 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 443.68 L 648.03 443.68 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 452.27)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS5.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A4.SS5.p2.pic1.1.1" class="ltx_p"><span id="A4.SS5.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Atomic Claim Extraction Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 50.1)"><foreignobject style="--ltx-fo-width:46.4em;--ltx-fo-height:27.59em;--ltx-fo-depth:2.63em;font-size:10pt;" height="418.09" overflow="visible" transform="matrix(1 0 0 -1 0 381.77)" width="642.05"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS5.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.4em;">
+<span id="A4.SS5.p2.pic1.2.1" class="ltx_p"><span id="A4.SS5.p2.pic1.2.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You are extracting benchmark-relevant atomic factual claims from a candidate answer.</span></span>
+<span id="A4.SS5.p2.pic1.2.2" class="ltx_p"><span id="A4.SS5.p2.pic1.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Inputs:</span></span>
+<span id="A4.I2" class="ltx_itemize">
+<span id="A4.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I2.i1.p1" class="ltx_para">
+<span id="A4.I2.i1.p1.1" class="ltx_p"><span id="A4.I2.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Public task definition: </span><code id="A4.I2.i1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{PUBLIC_TASK_JSON}</code></span>
+</span></span>
+<span id="A4.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I2.i2.p1" class="ltx_para">
+<span id="A4.I2.i2.p1.1" class="ltx_p"><span id="A4.I2.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Candidate answer: </span><code id="A4.I2.i2.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{CANDIDATE_ANSWER}</code></span>
+</span></span>
+</span>
+<span id="A4.SS5.p2.pic1.2.3" class="ltx_p"><span id="A4.SS5.p2.pic1.2.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Your task:</span></span>
+<span id="A4.I3" class="ltx_itemize">
+<span id="A4.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i1.p1" class="ltx_para">
+<span id="A4.I3.i1.p1.1" class="ltx_p"><span id="A4.I3.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Decompose the answer into a small set of atomic factual claims.</span></span>
+</span></span>
+<span id="A4.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i2.p1" class="ltx_para">
+<span id="A4.I3.i2.p1.1" class="ltx_p"><span id="A4.I3.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Keep only claims that could be grounded in a research-paper benchmark.</span></span>
+</span></span>
+<span id="A4.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i3.p1" class="ltx_para">
+<span id="A4.I3.i3.p1.1" class="ltx_p"><span id="A4.I3.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Prefer claims about research directions, mechanisms, bottlenecks, venue fit, baselines, experiments, risks, trajectory, and evidence signals.</span></span>
+</span></span>
+<span id="A4.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i4.p1" class="ltx_para">
+<span id="A4.I3.i4.p1.1" class="ltx_p"><span id="A4.I3.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Ignore purely stylistic statements, generic advice, and duplicates.</span></span>
+</span></span>
+<span id="A4.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i5.p1" class="ltx_para">
+<span id="A4.I3.i5.p1.1" class="ltx_p"><span id="A4.I3.i5.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Return at most </span><code id="A4.I3.i5.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{MAX_CLAIMS}</code><span id="A4.I3.i5.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> claims.</span></span>
+</span></span>
+</span>
+<span id="A4.SS5.p2.pic1.2.4" class="ltx_p"><span id="A4.SS5.p2.pic1.2.4.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Output requirements:</span></span>
+<span id="A4.I4" class="ltx_itemize">
+<span id="A4.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I4.i1.p1" class="ltx_para">
+<span id="A4.I4.i1.p1.1" class="ltx_p"><span id="A4.I4.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Output JSON only.</span></span>
+</span></span>
+<span id="A4.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I4.i2.p1" class="ltx_para">
+<span id="A4.I4.i2.p1.1" class="ltx_p"><span id="A4.I4.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do not include explanations, markdown, or extra text.</span></span>
+</span></span>
+</span>
+<span id="A4.SS5.p2.pic1.2.5" class="ltx_p"><span id="A4.SS5.p2.pic1.2.5.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Output format:</span></span>
+<span id="A4.SS5.p2.pic1.2.6" class="ltx_p"><span id="A4.SS5.p2.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{</span></span>
+<span id="A4.SS5.p2.pic1.2.7" class="ltx_p"><span id="A4.SS5.p2.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> &quot;claims&quot;: [&quot;...&quot;, &quot;...&quot;]</span></span>
+<span id="A4.SS5.p2.pic1.2.8" class="ltx_p"><span id="A4.SS5.p2.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">}</span></span>
+</span></span></span></foreignobject></g></g></svg>
