@@ -1,0 +1,209 @@
+<svg id="A5.SS11.p4.pic1" class="ltx_picture" height="2282.02" overflow="visible" version="1.1" viewbox="0 0 653.15 2282.02" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2282.02) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D001A;" fill="#4D001A" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 2276.11 C 0 2279.37 2.64 2282.02 5.91 2282.02 L 647.24 2282.02 C 650.51 2282.02 653.15 2279.37 653.15 2276.11 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FCF2F5;" fill="#FCF2F5" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 2257.9 L 651.18 2257.9 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-stroke-color:#4D001A;--ltx-fill-color:#4D001A;--ltx-fg-color:#4D001A;" color="#4D001A" fill="#4D001A" stroke="#4D001A" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 55.26 L 651.18 55.26" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 2266.5)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS11.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A5.SS11.p4.pic1.1.1" class="ltx_p"><span id="A5.SS11.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">GPT-5-Thinking Model Output</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 116.81)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:153.88em;--ltx-fo-depth:3.59em;font-size:10pt;" height="2179.05" overflow="visible" transform="matrix(1 0 0 -1 0 2129.31)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS11.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS11.p4.pic1.2.1" class="ltx_p"><span id="A5.SS11.p4.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Goal
+Assess how replacing or augmenting direct smear microscopy with more sensitive/specific diagnostics changes case detection accuracy, and produce an implementable plan to improve diagnostic practices.</span></span>
+<span id="A5.SS11.p4.pic1.2.2" class="ltx_p"><span id="A5.SS11.p4.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Design overview</span></span>
+<span id="A5.I138" class="ltx_itemize">
+<span id="A5.I138.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I138.i1.p1" class="ltx_para">
+<span id="A5.I138.i1.p1.1" class="ltx_p"><span id="A5.I138.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Conduct a prospective, paired diagnostic accuracy study at 6–10 representative program sites (urban/rural; varying HIV/TB prevalence), followed by a pragmatic, phased implementation with routine monitoring and cost analysis.</span></span>
+</span></span>
+<span id="A5.I138.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I138.i2.p1" class="ltx_para">
+<span id="A5.I138.i2.p1.1" class="ltx_p"><span id="A5.I138.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use culture as the primary reference standard, with a composite reference for cases where culture is negative but clinical/radiologic evidence and NAAT support TB.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.3" class="ltx_p"><span id="A5.SS11.p4.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Study population</span></span>
+<span id="A5.I139" class="ltx_itemize">
+<span id="A5.I139.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I139.i1.p1" class="ltx_para">
+<span id="A5.I139.i1.p1.1" class="ltx_p"><span id="A5.I139.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Consecutive adults with presumptive pulmonary TB (cough </span><math id="A5.I139.i1.p1.m1" class="ltx_Math" alttext="\geq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><annotation encoding="application/x-tex">\geq</annotation></semantics></math><span id="A5.I139.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">2 weeks or abnormal CXR); include high-risk groups: HIV-positive, contacts, prior TB, elderly. Enroll children in a sub-study using adapted sampling (induced sputum/gastric aspirate).</span></span>
+</span></span>
+<span id="A5.I139.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I139.i2.p1" class="ltx_para">
+<span id="A5.I139.i2.p1.1" class="ltx_p"><span id="A5.I139.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Exclude those already on TB treatment ¿48 hours.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.4" class="ltx_p"><span id="A5.SS11.p4.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Diagnostic arms (performed in parallel on the same patient)
+1) Current practice: direct smear microscopy (Ziehl-Neelsen) on spot sputum at site labs.
+2) Enhanced diagnostics:</span></span>
+<span id="A5.I140" class="ltx_itemize">
+<span id="A5.I140.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I140.i1.p1" class="ltx_para">
+<span id="A5.I140.i1.p1.1" class="ltx_p"><span id="A5.I140.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Xpert MTB/RIF Ultra on second spot sputum (initial test).</span></span>
+</span></span>
+<span id="A5.I140.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I140.i2.p1" class="ltx_para">
+<span id="A5.I140.i2.p1.1" class="ltx_p"><span id="A5.I140.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Liquid culture (MGIT) plus solid culture (LJ) on decontaminated, concentrated morning sputum; perform speciation (MPT64/NAAT).</span></span>
+</span></span>
+<span id="A5.I140.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I140.i3.p1" class="ltx_para">
+<span id="A5.I140.i3.p1.1" class="ltx_p"><span id="A5.I140.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Digital chest X-ray with computer-aided detection (CAD) as triage when sputum is scarce/paucibacillary; LF-LAM for HIV-positive with advanced disease or inpatient status.</span></span>
+</span></span>
+<span id="A5.I140.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I140.i4.p1" class="ltx_para">
+<span id="A5.I140.i4.p1.1" class="ltx_p"><span id="A5.I140.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For rifampicin resistance detected, perform line probe assay (LPA) on culture or Xpert residual sample, per capacity.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.5" class="ltx_p"><span id="A5.SS11.p4.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Specimen collection and laboratory workflow</span></span>
+<span id="A5.I141" class="ltx_itemize">
+<span id="A5.I141.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I141.i1.p1" class="ltx_para">
+<span id="A5.I141.i1.p1.1" class="ltx_p"><span id="A5.I141.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Train staff for sputum coaching; collect spot and early-morning sputum; grade specimen quality; document saliva contamination.</span></span>
+</span></span>
+<span id="A5.I141.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I141.i2.p1" class="ltx_para">
+<span id="A5.I141.i2.p1.1" class="ltx_p"><span id="A5.I141.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Transport culture samples to a reference lab within 24 hours under cold chain; log chain-of-custody.</span></span>
+</span></span>
+<span id="A5.I141.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I141.i3.p1" class="ltx_para">
+<span id="A5.I141.i3.p1.1" class="ltx_p"><span id="A5.I141.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Implement internal QC and external QA for smear; daily calibration and error monitoring for Xpert (connectivity dashboard); culture contamination control and turnaround tracking.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.6" class="ltx_p"><span id="A5.SS11.p4.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Outcomes
+Primary:</span></span>
+<span id="A5.I142" class="ltx_itemize">
+<span id="A5.I142.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I142.i1.p1" class="ltx_para">
+<span id="A5.I142.i1.p1.1" class="ltx_p"><span id="A5.I142.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Difference in sensitivity for bacteriologically confirmed pulmonary TB between smear vs Xpert Ultra, using culture as gold standard.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.7" class="ltx_p"><span id="A5.SS11.p4.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Secondary:</span></span>
+<span id="A5.I143" class="ltx_itemize">
+<span id="A5.I143.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I143.i1.p1" class="ltx_para">
+<span id="A5.I143.i1.p1.1" class="ltx_p"><span id="A5.I143.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Specificity, PPV/NPV of each test; proportion of smear-negative, culture-positive cases detected by Xpert; incremental case yield per 1,000 tested; detection of rifampicin resistance; time from presentation to result and to treatment initiation; pre-treatment loss to follow-up; adverse events in sampling; cost per additional TB case diagnosed.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.8" class="ltx_p"><span id="A5.SS11.p4.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Sample size</span></span>
+<span id="A5.I144" class="ltx_itemize">
+<span id="A5.I144.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I144.i1.p1" class="ltx_para">
+<span id="A5.I144.i1.p1.1" class="ltx_p"><span id="A5.I144.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Target ~300–400 culture-positive adults to estimate sensitivity with </span><math id="A5.I144.i1.p1.m1" class="ltx_Math" alttext="\pm" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">±</mo><annotation encoding="application/x-tex">\pm</annotation></semantics></math><span id="A5.I144.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">5% precision and detect a 25–35 percentage point improvement (smear ~50% vs Xpert Ultra ~80–85%) with ¿90% power. Enroll ~1,500–2,000 presumptive TB patients, adjusted to local positivity and HIV prevalence.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.9" class="ltx_p"><span id="A5.SS11.p4.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analysis plan</span></span>
+<span id="A5.I145" class="ltx_itemize">
+<span id="A5.I145.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i1.p1" class="ltx_para">
+<span id="A5.I145.i1.p1.1" class="ltx_p"><span id="A5.I145.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Compute sensitivity/specificity with 95% CIs; compare paired sensitivity using McNemar’s test.</span></span>
+</span></span>
+<span id="A5.I145.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i2.p1" class="ltx_para">
+<span id="A5.I145.i2.p1.1" class="ltx_p"><span id="A5.I145.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Stratify by HIV status, prior TB, smear grade, symptom duration, specimen quality, site.</span></span>
+</span></span>
+<span id="A5.I145.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i3.p1" class="ltx_para">
+<span id="A5.I145.i3.p1.1" class="ltx_p"><span id="A5.I145.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use multivariable logistic regression to adjust for confounders (HIV, prior TB, specimen quality, CXR severity) on test positivity and time-to-treatment (Cox models).</span></span>
+</span></span>
+<span id="A5.I145.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i4.p1" class="ltx_para">
+<span id="A5.I145.i4.p1.1" class="ltx_p"><span id="A5.I145.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Address verification bias by testing all with culture; apply a predefined composite reference (culture positive OR Xpert Ultra positive with typical CXR and consensus clinical adjudication) for sensitivity analyses.</span></span>
+</span></span>
+<span id="A5.I145.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i5.p1" class="ltx_para">
+<span id="A5.I145.i5.p1.1" class="ltx_p"><span id="A5.I145.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Perform reclassification analysis: net reclassification improvement for smear-negative patients.</span></span>
+</span></span>
+<span id="A5.I145.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I145.i6.p1" class="ltx_para">
+<span id="A5.I145.i6.p1.1" class="ltx_p"><span id="A5.I145.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Economic evaluation: micro-costing (capital, cartridges, labor, maintenance, transport, QA), activity-based costing per pathway; incremental cost-effectiveness (cost per additional case detected and per day of delay averted); budget impact over 3 years.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.10" class="ltx_p"><span id="A5.SS11.p4.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">Bias/confounder management</span></span>
+<span id="A5.I146" class="ltx_itemize">
+<span id="A5.I146.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i1.p1" class="ltx_para">
+<span id="A5.I146.i1.p1.1" class="ltx_p"><span id="A5.I146.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Spectrum bias: enroll consecutive patients across sites; stratify endpoints.</span></span>
+</span></span>
+<span id="A5.I146.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i2.p1" class="ltx_para">
+<span id="A5.I146.i2.p1.1" class="ltx_p"><span id="A5.I146.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Sample quality: measure and include in models; provide coaching SOPs.</span></span>
+</span></span>
+<span id="A5.I146.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i3.p1" class="ltx_para">
+<span id="A5.I146.i3.p1.1" class="ltx_p"><span id="A5.I146.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Prior antibiotics: record recent fluoroquinolone/macrolide use; stratify.</span></span>
+</span></span>
+<span id="A5.I146.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i4.p1" class="ltx_para">
+<span id="A5.I146.i4.p1.1" class="ltx_p"><span id="A5.I146.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">HIV/paucibacillary disease: dedicated subgroup analyses; include LF-LAM and CXR triage.</span></span>
+</span></span>
+<span id="A5.I146.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i5.p1" class="ltx_para">
+<span id="A5.I146.i5.p1.1" class="ltx_p"><span id="A5.I146.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Partial treatment initiation before sampling: exclude ¿48 hours; document and adjust.</span></span>
+</span></span>
+<span id="A5.I146.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I146.i6.p1" class="ltx_para">
+<span id="A5.I146.i6.p1.1" class="ltx_p"><span id="A5.I146.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Lab errors/cross-contamination: QA and duplicate culture on 10% samples.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.11" class="ltx_p"><span id="A5.SS11.p4.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Implementation and improvement plan
+Short-term (0–6 months):</span></span>
+<span id="A5.I147" class="ltx_itemize">
+<span id="A5.I147.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I147.i1.p1" class="ltx_para">
+<span id="A5.I147.i1.p1.1" class="ltx_p"><span id="A5.I147.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Strengthen smear quality: standardized SOP, fluorescence microscopy upgrade where feasible, external QA with blinded rechecking, regular competency assessments.</span></span>
+</span></span>
+<span id="A5.I147.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I147.i2.p1" class="ltx_para">
+<span id="A5.I147.i2.p1.1" class="ltx_p"><span id="A5.I147.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Optimize specimen collection: sputum coaching, early-morning sample, induction where available.</span></span>
+</span></span>
+<span id="A5.I147.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I147.i3.p1" class="ltx_para">
+<span id="A5.I147.i3.p1.1" class="ltx_p"><span id="A5.I147.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Introduce Xpert Ultra as an add-on test for all smear-negative and for high-risk groups (HIV+, prior TB, contacts, severe disease), with same-day testing capacity.</span></span>
+</span></span>
+<span id="A5.I147.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I147.i4.p1" class="ltx_para">
+<span id="A5.I147.i4.p1.1" class="ltx_p"><span id="A5.I147.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Embed digital CXR triage at high-volume sites; use CAD thresholds to prioritize NAAT testing among low-pretest probability.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.12" class="ltx_p"><span id="A5.SS11.p4.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">Medium-term (6–18 months):</span></span>
+<span id="A5.I148" class="ltx_itemize">
+<span id="A5.I148.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I148.i1.p1" class="ltx_para">
+<span id="A5.I148.i1.p1.1" class="ltx_p"><span id="A5.I148.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Transition to Xpert Ultra as the initial test for all presumptive pulmonary TB at sentinel sites; retain smear for treatment monitoring only.</span></span>
+</span></span>
+<span id="A5.I148.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I148.i2.p1" class="ltx_para">
+<span id="A5.I148.i2.p1.1" class="ltx_p"><span id="A5.I148.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Establish specimen transport network to reference lab for culture and LPA on RIF-resistant or inconclusive cases.</span></span>
+</span></span>
+<span id="A5.I148.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I148.i3.p1" class="ltx_para">
+<span id="A5.I148.i3.p1.1" class="ltx_p"><span id="A5.I148.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Integrate LF-LAM for HIV-positive inpatients/outpatients with low CD4; pediatric algorithm combining CXR+Xpert on induced specimens.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.13" class="ltx_p"><span id="A5.SS11.p4.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Systems, training, and QA:</span></span>
+<span id="A5.I149" class="ltx_itemize">
+<span id="A5.I149.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I149.i1.p1" class="ltx_para">
+<span id="A5.I149.i1.p1.1" class="ltx_p"><span id="A5.I149.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Train clinicians and lab staff on new algorithms, biosafety, error codes, and reflex testing (RIF resistance </span><math id="A5.I149.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A5.I149.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> LPA/culture).</span></span>
+</span></span>
+<span id="A5.I149.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I149.i2.p1" class="ltx_para">
+<span id="A5.I149.i2.p1.1" class="ltx_p"><span id="A5.I149.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Ensure power stability, maintenance contracts, cartridge stock management, and connectivity dashboards for real-time error/positivity monitoring.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.14" class="ltx_p"><span id="A5.SS11.p4.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Monitoring indicators</span></span>
+<span id="A5.I150" class="ltx_itemize">
+<span id="A5.I150.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I150.i1.p1" class="ltx_para">
+<span id="A5.I150.i1.p1.1" class="ltx_p"><span id="A5.I150.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Proportion tested with Xpert; invalid/error rates; positivity and rif-resistance rates; proportion smear-negative detected by Xpert; time-to-result and time-to-treatment; pre-treatment loss-to-follow-up; culture contamination rates; EQA performance; cost per case.</span></span>
+</span></span>
+<span id="A5.I150.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I150.i2.p1" class="ltx_para">
+<span id="A5.I150.i2.p1.1" class="ltx_p"><span id="A5.I150.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Monthly site feedback and quarterly program review; rapid cycle QI to address bottlenecks.</span></span>
+</span></span>
+</span>
+<span id="A5.SS11.p4.pic1.2.15" class="ltx_p"><span id="A5.SS11.p4.pic1.2.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">Ethics and governance</span></span>
+<span id="A5.I151" class="ltx_itemize">
+<span id="A5.I151.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I151.i1.p1" class="ltx_para">
+<span id="A5.I151.i1.p1.1" class="ltx_p"><span id="A5.I151.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Obtain IRB approval; informed consent; data privacy safeguards; independent data monitoring. Share findings with national TB program to inform guideline updates and scale-up decisions based on accuracy, feasibility, and cost-effectiveness.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.25em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS11.p4.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS11.p4.pic1.3.1" class="ltx_p"><span id="A5.SS11.p4.pic1.3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Fully Satisfied Items:<span id="A5.SS11.p4.pic1.3.1.1.1" class="ltx_text ltx_font_medium"> Claude-4-Sonnet: 5/10, GPT-5-Thinking: 5/10, Gemini-2.5-Pro: 7/10</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

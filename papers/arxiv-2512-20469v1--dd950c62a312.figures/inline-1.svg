@@ -1,0 +1,57 @@
+<svg id="A1.p2.pic1" class="ltx_picture" height="717.08" overflow="visible" version="1.1" viewbox="0 0 653.15 717.08" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,717.08) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D2DCEB;" fill="#D2DCEB" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.98 L 0 712.1 C 0 714.85 2.23 717.08 4.98 717.08 L 648.17 717.08 C 650.92 717.08 653.15 714.85 653.15 712.1 L 653.15 4.98 C 653.15 2.23 650.92 0 648.17 0 L 4.98 0 C 2.23 0 0 2.23 0 4.98 Z" /></g><g style="--ltx-fill-color:#F5F8FC;" fill="#F5F8FC" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 4.98 L 0.83 696.02 L 652.32 696.02 L 652.32 4.98 C 652.32 2.69 650.46 0.83 648.17 0.83 L 4.98 0.83 C 2.69 0.83 0.83 2.69 0.83 4.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 700.79)"><foreignobject style="--ltx-fo-width:33.56em;--ltx-fo-height:0.83em;--ltx-fo-depth:0em;font-size:10pt;" height="11.53" overflow="visible" transform="matrix(1 0 0 -1 0 11.53)" width="464.38"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.56em;">
+<span id="A1.p2.pic1.1.1" class="ltx_p"><span id="A1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:120%;--ltx-fg-color:#283C6E;">AMTechMaster</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 15.76)"><foreignobject style="--ltx-fo-width:45.31em;--ltx-fo-height:48.28em;--ltx-fo-depth:0.19em;font-size:10pt;" height="670.72" overflow="visible" transform="matrix(1 0 0 -1 0 668.03)" width="626.96"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.31em;">
+<span id="A1.p2.pic1.2.1" class="ltx_p"><span id="A1.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Identity<span id="A1.p2.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p2.pic1.2.2" class="ltx_p"><span id="A1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Name:<span id="A1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> AMTechMaster
+<br class="ltx_break"></span>Domain:<span id="A1.p2.pic1.2.2.1.2" class="ltx_text ltx_font_medium"> Additive manufacturing
+<br class="ltx_break"></span>Maturity:<span id="A1.p2.pic1.2.2.1.3" class="ltx_text ltx_font_medium"> Prototype
+<br class="ltx_break"></span>Tagline:<span id="A1.p2.pic1.2.2.1.4" class="ltx_text ltx_font_medium"> Simulation-driven process optimization for metal additive manufacturing.
+<br class="ltx_break"></span></span></span>
+<span id="A1.p2.pic1.2.3" class="ltx_p"><span id="A1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Problem and workflow<span id="A1.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p2.pic1.2.4" class="ltx_p"><span id="A1.p2.pic1.2.4.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Traditional bottleneck.<span id="A1.p2.pic1.2.4.1.1" class="ltx_text ltx_font_upright">
+Metal additive manufacturing process design involves complex, tightly coupled
+steps spanning geometry definition, meshing, multi-physics simulation, and
+parameter tuning. These workflows require substantial expert intervention and
+repeated trial-and-error, resulting in long iteration cycles and limited
+exploration of feasible process windows.</span></span></span>
+<span id="A1.p2.pic1.2.5" class="ltx_p"><span id="A1.p2.pic1.2.5.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Agentic workflow.<span id="A1.p2.pic1.2.5.1.1" class="ltx_text ltx_font_upright">
+AMTechMaster executes an end-to-end simulation-driven optimization loop. Given
+natural-language descriptions of material, geometry, and process constraints, it
+automatically constructs geometries and meshes, configures multi-physics
+simulations, analyzes defect-related signals such as residual stress, and
+iteratively refines process parameters to converge on optimal printing
+conditions.</span></span></span>
+<span id="A1.p2.pic1.2.6" class="ltx_p"><span id="A1.p2.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Underlying stack and execution model<span id="A1.p2.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p2.pic1.2.7" class="ltx_p"><span id="A1.p2.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">AMTechMaster operates as a simulation-centric manufacturing agent on Bohrium:</span></span>
+<span id="A1.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i1.p1" class="ltx_para">
+<span id="A1.I1.i1.p1.1" class="ltx_p"><em id="A1.I1.i1.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Automated pre-processing:</em><span id="A1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> geometry construction and meshing from
+structured or natural-language inputs.</span></span>
+</span></span>
+<span id="A1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i2.p1" class="ltx_para">
+<span id="A1.I1.i2.p1.1" class="ltx_p"><em id="A1.I1.i2.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">High-fidelity simulation:</em><span id="A1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> thermo-mechanical finite-element
+simulation of metal printing processes.</span></span>
+</span></span>
+<span id="A1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I1.i3.p1" class="ltx_para">
+<span id="A1.I1.i3.p1.1" class="ltx_p"><em id="A1.I1.i3.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Iterative optimization:</em><span id="A1.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> result-driven parameter updates to guide
+convergence toward low-defect process windows.</span></span>
+</span></span>
+</span>
+<span id="A1.p2.pic1.2.8" class="ltx_p"><span id="A1.p2.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Efficiency and impact<span id="A1.p2.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p2.pic1.2.9" class="ltx_p"><span id="A1.p2.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">AMTechMaster significantly reduces manual setup and expert intervention in
+additive manufacturing simulations, enabling faster convergence toward optimal
+process parameters and lowering the barrier to simulation-informed process
+design.</span></span>
+<span id="A1.p2.pic1.2.10" class="ltx_p"><span id="A1.p2.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Representative case<span id="A1.p2.pic1.2.10.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p2.pic1.2.11" class="ltx_p"><span id="A1.p2.pic1.2.11.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Residual-stress minimization in metal printing.<span id="A1.p2.pic1.2.11.1.1" class="ltx_text ltx_font_upright">
+For an IN718 single-track printing task under realistic power constraints,
+AMTechMaster iteratively explored the process window via coupled
+thermo-mechanical simulation and identified printing parameters that minimize
+predicted residual stress while remaining compatible with practical
+manufacturing conditions.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

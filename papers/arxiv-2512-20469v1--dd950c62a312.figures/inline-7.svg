@@ -1,0 +1,54 @@
+<svg id="A1.p8.pic1" class="ltx_picture" height="733.55" overflow="visible" version="1.1" viewbox="0 0 653.15 733.55" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,733.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D2DCEB;" fill="#D2DCEB" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.98 L 0 728.57 C 0 731.32 2.23 733.55 4.98 733.55 L 648.17 733.55 C 650.92 733.55 653.15 731.32 653.15 728.57 L 653.15 4.98 C 653.15 2.23 650.92 0 648.17 0 L 4.98 0 C 2.23 0 0 2.23 0 4.98 Z" /></g><g style="--ltx-fill-color:#F5F8FC;" fill="#F5F8FC" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 4.98 L 0.83 712.62 L 652.32 712.62 L 652.32 4.98 C 652.32 2.69 650.46 0.83 648.17 0.83 L 4.98 0.83 C 2.69 0.83 0.83 2.69 0.83 4.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 717.39)"><foreignobject style="--ltx-fo-width:33.56em;--ltx-fo-height:0.82em;--ltx-fo-depth:0em;font-size:10pt;" height="11.39" overflow="visible" transform="matrix(1 0 0 -1 0 11.39)" width="464.38"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.56em;">
+<span id="A1.p8.pic1.1.1" class="ltx_p"><span id="A1.p8.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:120%;--ltx-fg-color:#283C6E;">PDEMaster</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.07 13.07)"><foreignobject style="--ltx-fo-width:45.31em;--ltx-fo-height:49.67em;--ltx-fo-depth:0em;font-size:10pt;" height="687.32" overflow="visible" transform="matrix(1 0 0 -1 0 687.32)" width="626.96"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.31em;">
+<span id="A1.p8.pic1.2.1" class="ltx_p"><span id="A1.p8.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Identity<span id="A1.p8.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p8.pic1.2.2" class="ltx_p"><span id="A1.p8.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Name:<span id="A1.p8.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> PDEMaster
+<br class="ltx_break"></span>Domain:<span id="A1.p8.pic1.2.2.1.2" class="ltx_text ltx_font_medium"> Computational mechanics and applied mathematics
+<br class="ltx_break"></span>Maturity:<span id="A1.p8.pic1.2.2.1.3" class="ltx_text ltx_font_medium"> Prototype
+<br class="ltx_break"></span>Tagline:<span id="A1.p8.pic1.2.2.1.4" class="ltx_text ltx_font_medium"> From natural-language PDE descriptions to validated simulations.
+<br class="ltx_break"></span></span></span>
+<span id="A1.p8.pic1.2.3" class="ltx_p"><span id="A1.p8.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Problem and workflow<span id="A1.p8.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p8.pic1.2.4" class="ltx_p"><span id="A1.p8.pic1.2.4.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Traditional bottleneck.<span id="A1.p8.pic1.2.4.1.1" class="ltx_text ltx_font_upright">
+Finite-element PDE simulation requires expertise in physical modelling, weak-form
+derivation, meshing, and solver configuration. Translating equations from papers
+into executable code is repetitive and error-prone, with non-convergence and
+unphysical results often requiring days of manual debugging.</span></span></span>
+<span id="A1.p8.pic1.2.5" class="ltx_p"><span id="A1.p8.pic1.2.5.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Agentic workflow.<span id="A1.p8.pic1.2.5.1.1" class="ltx_text ltx_font_upright">
+PDEMaster executes a <em id="A1.p8.pic1.2.5.1.1.1" class="ltx_emph ltx_font_italic">Read–Discretize–Simulate–Validate</em> loop. Starting from
+a natural-language problem description, it retrieves relevant PDE formulations
+and numerical patterns, constructs meshes and variational forms, runs simulations
+on Bohrium, and evaluates results through physics-based consistency checks. When
+violations are detected, the agent autonomously adjusts discretization or solver
+parameters and re-runs the simulation.</span></span></span>
+<span id="A1.p8.pic1.2.6" class="ltx_p"><span id="A1.p8.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Underlying stack and execution model<span id="A1.p8.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p8.pic1.2.7" class="ltx_p"><span id="A1.p8.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">PDEMaster operates as a simulation-centric agent on Bohrium:</span></span>
+<span id="A1.I7" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i1.p1" class="ltx_para">
+<span id="A1.I7.i1.p1.1" class="ltx_p"><em id="A1.I7.i1.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Model grounding:</em><span id="A1.I7.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> retrieval of weak forms, constitutive relations,
+and solver patterns from literature and documentation.</span></span>
+</span></span>
+<span id="A1.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.p1" class="ltx_para">
+<span id="A1.I7.i2.p1.1" class="ltx_p"><em id="A1.I7.i2.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Numerical execution:</em><span id="A1.I7.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> automated meshing, finite-element assembly,
+and nonlinear solving executed as governed compute jobs.</span></span>
+</span></span>
+<span id="A1.I7.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i3.p1" class="ltx_para">
+<span id="A1.I7.i3.p1.1" class="ltx_p"><em id="A1.I7.i3.p1.1.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Closed-loop validation:</em><span id="A1.I7.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> residual analysis, boundary-condition
+checks, and qualitative field inspection driving self-correction.</span></span>
+</span></span>
+</span>
+<span id="A1.p8.pic1.2.8" class="ltx_p"><span id="A1.p8.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Efficiency and impact<span id="A1.p8.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p8.pic1.2.9" class="ltx_p"><span id="A1.p8.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">PDEMaster reduces time-to-simulation from multi-day expert workflows to
+hour-scale execution, shifting researchers’ effort from low-level code debugging
+to high-level physical modelling and interpretation.</span></span>
+<span id="A1.p8.pic1.2.10" class="ltx_p"><span id="A1.p8.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Representative case<span id="A1.p8.pic1.2.10.1.1" class="ltx_text"></span></span></span>
+<span id="A1.p8.pic1.2.11" class="ltx_p"><span id="A1.p8.pic1.2.11.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Autonomous phase-field fracture simulation.<span id="A1.p8.pic1.2.11.1.1" class="ltx_text ltx_font_upright">
+Given a textual description of a single-edge-notched specimen and an AT2 phase-
+field model, PDEMaster generated a finite-element simulation, detected
+nonphysical crack smearing, adjusted discretization parameters, and converged to
+a physically consistent fracture path without human intervention.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

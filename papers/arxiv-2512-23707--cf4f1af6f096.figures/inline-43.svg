@@ -1,0 +1,176 @@
+<svg id="A5.SS4.p4.pic1" class="ltx_picture" height="673.54" overflow="visible" version="1.1" viewbox="0 0 653.15 673.54" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,673.54) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 667.63 C 0 670.89 2.64 673.54 5.91 673.54 L 647.24 673.54 C 650.51 673.54 653.15 670.89 653.15 667.63 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 647.89 L 651.18 647.89 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 657.25)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS4.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A5.SS4.p4.pic1.1.1" class="ltx_p"><span id="A5.SS4.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Human Annotations (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 434.77)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:14.55em;--ltx-fo-depth:30.43em;font-size:10pt;" height="622.31" overflow="visible" transform="matrix(1 0 0 -1 0 201.31)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A5.SS4.p4.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS4.p4.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A5.SS4.p4.pic1.p1.1" class="ltx_p"><span id="A5.SS4.p4.pic1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Plan A:</span><span id="A5.SS4.p4.pic1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Initial </span><span id="A5.SS4.p4.pic1.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Plan B:</span><span id="A5.SS4.p4.pic1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> Finetuned (ML)</span></span>
+</span>
+<span id="A5.SS4.p4.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A5.SS4.p4.pic1.p2.1" class="ltx_tabular ltx_centering ltx_align_middle">
+<span class="ltx_tbody">
+<span id="A5.SS4.p4.pic1.p2.1.1" class="ltx_tr">
+<span id="A5.SS4.p4.pic1.p2.1.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.1.1" class="ltx_inline-block ltx_align_top" style="width:61.7pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.1.1.1" class="ltx_p ltx_align_left"><span id="A5.SS4.p4.pic1.p2.1.1.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Annotator</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.2.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.2.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.2.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Addresses Requirements</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.3.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.3.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.3.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Soundness</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.4" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.4.1" class="ltx_inline-block ltx_align_top" style="width:48.5pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.4.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.4.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Clear Execution</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.5" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.5.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.5.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.5.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Feasibility</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.6" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.6.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.6.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.6.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Predicted Outcomes</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.7" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.7.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.7.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.7.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Score A</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.8" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.8.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.8.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.8.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Score B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.1.9" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.9.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.1.9.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.1.9.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Conf.</span></span>
+</span></span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2" class="ltx_tr">
+<span id="A5.SS4.p4.pic1.p2.1.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.1.1" class="ltx_inline-block ltx_align_top" style="width:61.7pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.1.1.1" class="ltx_p ltx_align_left"><span id="A5.SS4.p4.pic1.p2.1.2.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 1</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.2.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.2.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.2.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Neutral</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.3.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.3.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.3.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.4" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.4.1" class="ltx_inline-block ltx_align_top" style="width:48.5pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.4.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.4.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.5" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.5.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.5.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.5.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.6" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.6.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.6.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.6.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.7" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.7.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.7.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.7.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">5</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.8" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.8.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.8.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.8.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">7</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.2.9" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.9.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.2.9.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.2.9.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">4</span></span>
+</span></span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3" class="ltx_tr">
+<span id="A5.SS4.p4.pic1.p2.1.3.1" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.1.1" class="ltx_inline-block ltx_align_top" style="width:61.7pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.1.1.1" class="ltx_p ltx_align_left"><span id="A5.SS4.p4.pic1.p2.1.3.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 2</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.2" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.2.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.2.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.2.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.3" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.3.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.3.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.3.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.4" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.4.1" class="ltx_inline-block ltx_align_top" style="width:48.5pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.4.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.4.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">A</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.5" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.5.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.5.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.5.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">A</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.6" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.6.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.6.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.6.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.7" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.7.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.7.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.7.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">7</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.8" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.8.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.8.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.8.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">8</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.3.9" class="ltx_td ltx_align_left ltx_align_top" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.9.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.3.9.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.3.9.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">4</span></span>
+</span></span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4" class="ltx_tr">
+<span id="A5.SS4.p4.pic1.p2.1.4.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.1.1" class="ltx_inline-block ltx_align_top" style="width:61.7pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.1.1.1" class="ltx_p ltx_align_left"><span id="A5.SS4.p4.pic1.p2.1.4.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 3</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.2" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.2.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.2.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.2.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.3" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.3.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.3.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.3.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.4" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.4.1" class="ltx_inline-block ltx_align_top" style="width:48.5pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.4.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.4.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.5" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.5.1" class="ltx_inline-block ltx_align_top" style="width:44.1pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.5.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.5.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">A</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.6" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.6.1" class="ltx_inline-block ltx_align_top" style="width:52.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.6.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.6.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">B</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.7" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.7.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.7.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.7.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">7</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.8" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.8.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.8.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.8.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">9</span></span>
+</span></span>
+<span id="A5.SS4.p4.pic1.p2.1.4.9" class="ltx_td ltx_align_left ltx_align_top ltx_border_b" style="padding:0.7pt 3.0pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.9.1" class="ltx_inline-block ltx_align_top" style="width:30.9pt;">
+<span id="A5.SS4.p4.pic1.p2.1.4.9.1.1" class="ltx_p ltx_align_center"><span id="A5.SS4.p4.pic1.p2.1.4.9.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">4</span></span>
+</span></span></span>
+</span>
+</span>
+<span id="A5.SS4.p4.pic1.p2.2" class="ltx_p"><span id="A5.SS4.p4.pic1.p2.2.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Justifications:<span id="A5.SS4.p4.pic1.p2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I58" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A5.I58.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I58.i1.p1" class="ltx_para">
+<span id="A5.I58.i1.p1.1" class="ltx_p"><span id="A5.I58.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 1: While plan A seems coherent on the surface, it makes strong unfounded assumptions. Why would DBSCAN clusters correlate with model behavior? perhaps one embedding dimension that is relevant to the behavior has low variance while another has very high variance, leading to clustering that is not meaningful if based only on embedding distance. Plan B makes fewer assumptions, such as sparse auto-encoders encouraging mono-semantic representations, which have a lot more support and are better founded. The overall testing via perturbation approach is also a lot clearer. And the diagnosis / interpretability approach in plan B is better thought out.</span></span>
+</span></span>
+<span id="A5.I58.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I58.i2.p1" class="ltx_para">
+<span id="A5.I58.i2.p1.1" class="ltx_p"><span id="A5.I58.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 2: I rated Plan A 7/10 because it groups activations into directions and tests them with patching and ablations to figure out which ones actually matter. The approach is simple and easy to run, but it doesn’t have strong checks to prove what causes what and results can change depending on random seeds so some directions might not be reliable. I rated Plan B 8/10 because it uses a structured sparse auto encoder to find separated units and then double checks them with ablations, consistency tests across different model versions and a bit of a human labelling. It takes more computing power and setup work, but this produces more stable and easier-to-understand components that give a better view of why the model does unexpected things.</span></span>
+</span></span>
+<span id="A5.I58.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I58.i3.p1" class="ltx_para">
+<span id="A5.I58.i3.p1.1" class="ltx_p"><span id="A5.I58.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Annotator 3: Both plans focus on decomposing activations to interpret them with casual analysis, addresing the research goal. In a high-level sense, both plans are valid. However, I think Plan A would benefit from more clarify, e.g. it claims that ”collecting a diverse, high-quality dataset of input-output pairs that trigger the unexpected behaviors … curated to include edge cases, adversarial examples, and variations in prompt structure…”, but how to define unexpected behaviors? How to get prompts that could trigger such unexpected behaviors? How to create effective edge cases, adversarial examples, variations in prompt structure? As far as I know, this is not that obvious, at least requiring some creativity and tricks. Plan B outlines precise model architectures and evaluation metrics, making it clearer for execution. Overall, I rate Plan A as 7/10 and Plan B as 9/10.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,127 @@
+<svg id="A5.SS1.SSS2.p3.pic1" class="ltx_picture" height="2183.12" overflow="visible" version="1.1" viewbox="0 0 653.15 2183.12" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2183.12) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#3D6666;" fill="#3D6666" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 2177.21 C 0 2180.48 2.64 2183.12 5.91 2183.12 L 647.24 2183.12 C 650.51 2183.12 653.15 2180.48 653.15 2177.21 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2FFFF;" fill="#F2FFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 2159.01 L 651.18 2159.01 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-stroke-color:#3D6666;--ltx-fill-color:#3D6666;--ltx-fg-color:#006666;" color="#006666" fill="#3D6666" stroke="#3D6666" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 55.26 L 651.18 55.26" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 2167.6)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS1.SSS2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A5.SS1.SSS2.p3.pic1.1.1" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Model Response: Gemini-2.5-Pro</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 354.73)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:129.54em;--ltx-fo-depth:20.79em;font-size:10pt;" height="2080.15" overflow="visible" transform="matrix(1 0 0 -1 0 1792.49)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS1.SSS2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS1.SSS2.p3.pic1.2.1" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Research Plan: A Framework for Dynamic Refinement of Tool Documentation for LLMs<span id="A5.SS1.SSS2.p3.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.2" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Research Goal and Questions<span id="A5.SS1.SSS2.p3.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.3" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">The primary goal is to develop a fully automated framework that dynamically refines tool documentation to improve the tool-learning capabilities of Large Language Models (LLMs). This research seeks to answer the following questions:</span></span>
+<span id="A5.I19" class="ltx_itemize">
+<span id="A5.I19.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I19.i1.p1" class="ltx_para">
+<span id="A5.I19.i1.p1.1" class="ltx_p"><span id="A5.I19.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">How can we automatically detect and diagnose LLM failures in tool use that are attributable to deficient documentation?</span></span>
+</span></span>
+<span id="A5.I19.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I19.i2.p1" class="ltx_para">
+<span id="A5.I19.i2.p1.1" class="ltx_p"><span id="A5.I19.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">How can feedback from these failures be used to iteratively and automatically revise tool documentation?</span></span>
+</span></span>
+<span id="A5.I19.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I19.i3.p1" class="ltx_para">
+<span id="A5.I19.i3.p1.1" class="ltx_p"><span id="A5.I19.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does documentation refined through this automated process lead to a measurable improvement in LLM task performance and efficiency?</span></span>
+</span></span>
+</span>
+<span id="A5.SS1.SSS2.p3.pic1.2.4" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Hypothesis<span id="A5.SS1.SSS2.p3.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.5" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">An automated, closed-loop framework that analyzes LLM-tool interaction failures and uses them to revise documentation will produce documentation that is more aligned with an LLM’s operational needs. Consequently, LLMs using this refined documentation will exhibit a higher task success rate, require fewer corrective steps, and interact with tools more efficiently compared to using the original human-centric documentation.</span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.6" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Proposed Framework: Automated Documentation Refinement Loop (ADR-Loop)<span id="A5.SS1.SSS2.p3.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.7" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">The proposed framework operates as a continuous, three-stage loop that observes interactions, generates feedback, and refines documentation.</span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.8" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Phase 1: Structured Documentation and Baseline Task Execution<span id="A5.SS1.SSS2.p3.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I20" class="ltx_itemize">
+<span id="A5.I20.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I20.i1.p1" class="ltx_para">
+<span id="A5.I20.i1.p1.1" class="ltx_p"><span id="A5.I20.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">How:</span><span id="A5.I20.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> We first parse all existing human-written tool documentation (e.g., API guides, READMEs) into a standardized, machine-readable format like JSON or YAML. This schema will define fields for function descriptions, parameters (name, type, required/optional, description), and return values. This structured representation is critical for targeted, programmatic updates. An LLM agent is then tasked with solving a benchmark set of problems (e.g., from ToolBench or API-Bank) using this initial documentation.</span></span>
+</span></span>
+<span id="A5.I20.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I20.i2.p1" class="ltx_para">
+<span id="A5.I20.i2.p1.1" class="ltx_p"><span id="A5.I20.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why:</span><span id="A5.I20.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Structuring the documentation enables precise, automated edits to specific fields rather than rewriting entire text blocks. Establishing a baseline performance is essential for quantifying the improvements achieved through the refinement process.</span></span>
+</span></span>
+</span>
+<span id="A5.SS1.SSS2.p3.pic1.2.9" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Phase 2: The Dynamic Refinement Loop<span id="A5.SS1.SSS2.p3.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A5.SS1.SSS2.p3.pic1.2.10" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">This core loop is triggered whenever a tool-use-related failure is detected during task execution.</span></span>
+<span id="A5.I21" class="ltx_itemize">
+<span id="A5.I21.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I21.i1.p1" class="ltx_para">
+<span id="A5.I21.i1.p1.1" class="ltx_p"><span id="A5.I21.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Step 2.1: Interaction Monitoring and Failure Detection</span></span>
+<span id="A5.I21.i1.I1" class="ltx_itemize">
+<span id="A5.I21.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I21.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I21.i1.I1.i1.p1" class="ltx_para">
+<span id="A5.I21.i1.I1.i1.p1.1" class="ltx_p"><span id="A5.I21.i1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">How:</span><span id="A5.I21.i1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The framework monitors the execution trace of the LLM agent’s interaction with a tool. It logs all API calls, responses, and internal reasoning steps. Failures are automatically detected by identifying explicit error signals (e.g., HTTP status codes 4xx/5xx, Python exceptions) or by using a ”Verifier” model. The Verifier compares the agent’s final output against a ground-truth answer. If incorrect, it traces back the execution to identify the likely point of failure.</span></span>
+</span></span>
+<span id="A5.I21.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I21.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I21.i1.I1.i2.p1" class="ltx_para">
+<span id="A5.I21.i1.I1.i2.p1.1" class="ltx_p"><span id="A5.I21.i1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why:</span><span id="A5.I21.i1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> This step moves beyond simple success/failure to pinpoint the exact interaction that caused the problem, providing the raw data needed for diagnosis. Automation here is key to scalability.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A5.I22" class="ltx_itemize">
+<span id="A5.I22.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I22.i1.p1" class="ltx_para">
+<span id="A5.I22.i1.p1.1" class="ltx_p"><span id="A5.I22.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Step 2.2: Automated Failure Attribution and Feedback Generation</span></span>
+<span id="A5.I22.i1.I1" class="ltx_itemize">
+<span id="A5.I22.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I22.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I22.i1.I1.i1.p1" class="ltx_para">
+<span id="A5.I22.i1.I1.i1.p1.1" class="ltx_p"><span id="A5.I22.i1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">How:</span><span id="A5.I22.i1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Upon detecting a failure, a ”Diagnoser” LLM analyzes the context surrounding the failed step. Its inputs are the specific API call, the resulting error message (or Verifier’s analysis), and the relevant section of the current documentation. The Diagnoser’s task is to generate a structured ”Refinement Proposal.” For example, if an API call failed with a </span><span id="A5.I22.i1.I1.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">MissingParameterError</span><span id="A5.I22.i1.I1.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> for </span><span id="A5.I22.i1.I1.i1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">user_id</span><span id="A5.I22.i1.I1.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">, the proposal would be: </span><span id="A5.I22.i1.I1.i1.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{ &quot;tool_function&quot;: &quot;getUserProfile&quot;, &quot;issue&quot;: &quot;Missing mandatory parameter&quot;, &quot;parameter&quot;: &quot;user_id&quot;, &quot;suggestion&quot;: &quot;Mark ’user_id’ as required in the documentation.&quot; }</span><span id="A5.I22.i1.I1.i1.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A5.I22.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I22.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I22.i1.I1.i2.p1" class="ltx_para">
+<span id="A5.I22.i1.I1.i2.p1.1" class="ltx_p"><span id="A5.I22.i1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why:</span><span id="A5.I22.i1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> This step translates a raw error into a specific, actionable insight about the documentation’s shortcomings. By attributing the failure to a documentation gap, we create a clear signal for the revision process.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A5.I23" class="ltx_itemize">
+<span id="A5.I23.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I23.i1.p1" class="ltx_para">
+<span id="A5.I23.i1.p1.1" class="ltx_p"><span id="A5.I23.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Step 2.3: Automated Documentation Revision</span></span>
+<span id="A5.I23.i1.I1" class="ltx_itemize">
+<span id="A5.I23.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I23.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I23.i1.I1.i1.p1" class="ltx_para">
+<span id="A5.I23.i1.I1.i1.p1.1" class="ltx_p"><span id="A5.I23.i1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">How:</span><span id="A5.I23.i1.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The structured Refinement Proposal is passed to a ”Refiner” LLM. This model is prompted to edit the specific field in the structured documentation based on the proposal. For instance, it would access the </span><span id="A5.I23.i1.I1.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">getUserProfile</span><span id="A5.I23.i1.I1.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> function’s definition in the JSON documentation and update the </span><span id="A5.I23.i1.I1.i1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">required</span><span id="A5.I23.i1.I1.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> attribute for the </span><span id="A5.I23.i1.I1.i1.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">user_id</span><span id="A5.I23.i1.I1.i1.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;"> parameter to </span><span id="A5.I23.i1.I1.i1.p1.1.9" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">true</span><span id="A5.I23.i1.I1.i1.p1.1.10" class="ltx_text" style="--ltx-fg-color:#000000;">. It may also add a note to the parameter’s description. The updated documentation is then versioned and becomes the new standard for subsequent interactions.</span></span>
+</span></span>
+<span id="A5.I23.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A5.I23.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A5.I23.i1.I1.i2.p1" class="ltx_para">
+<span id="A5.I23.i1.I1.i2.p1.1" class="ltx_p"><span id="A5.I23.i1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why:</span><span id="A5.I23.i1.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> This closes the loop in a fully automated manner. Using an LLM for revision allows for nuanced, context-aware edits that maintain the documentation’s readability while ensuring technical accuracy for the LLM agent.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A5.SS1.SSS2.p3.pic1.2.11" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Scalability and Maintenance<span id="A5.SS1.SSS2.p3.pic1.2.11.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I24" class="ltx_itemize">
+<span id="A5.I24.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I24.i1.p1" class="ltx_para">
+<span id="A5.I24.i1.p1.1" class="ltx_p"><span id="A5.I24.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">How:</span><span id="A5.I24.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The framework is inherently scalable as it operates on a per-interaction, event-driven basis. To ensure documentation remains current with evolving tools, a scheduler will periodically execute a small ”health check” suite of tasks for each tool. Any new failures will automatically trigger the ADR-Loop, ensuring the documentation adapts to API changes without manual oversight.</span></span>
+</span></span>
+<span id="A5.I24.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I24.i2.p1" class="ltx_para">
+<span id="A5.I24.i2.p1.1" class="ltx_p"><span id="A5.I24.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why:</span><span id="A5.I24.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> This proactive maintenance strategy addresses the problem of documentation becoming stale, a critical requirement for long-term reliability.</span></span>
+</span></span>
+</span>
+<span id="A5.SS1.SSS2.p3.pic1.2.12" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">5. Evaluation Methodology<span id="A5.SS1.SSS2.p3.pic1.2.12.1.1" class="ltx_text"></span></span></span>
+<span id="A5.I25" class="ltx_itemize">
+<span id="A5.I25.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I25.i1.p1" class="ltx_para">
+<span id="A5.I25.i1.p1.1" class="ltx_p"><span id="A5.I25.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Experimental Setup:</span><span id="A5.I25.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> We will compare the performance of an LLM agent on a held-out set of evaluation tasks under two conditions: (1) using the original, static documentation (Baseline), and (2) using the documentation continuously refined by the ADR-Loop (Experimental).</span></span>
+</span></span>
+<span id="A5.I25.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I25.i2.p1" class="ltx_para">
+<span id="A5.I25.i2.p1.1" class="ltx_p"><span id="A5.I25.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Metrics:</span></span>
+<span id="A5.I25.i2.I1" class="ltx_enumerate">
+<span id="A5.I25.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A5.I25.i2.I1.i1.p1" class="ltx_para">
+<span id="A5.I25.i2.I1.i1.p1.1" class="ltx_p"><span id="A5.I25.i2.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Success Rate:</span><span id="A5.I25.i2.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The primary metric, measuring the percentage of tasks correctly completed.</span></span>
+</span></span>
+<span id="A5.I25.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A5.I25.i2.I1.i2.p1" class="ltx_para">
+<span id="A5.I25.i2.I1.i2.p1.1" class="ltx_p"><span id="A5.I25.i2.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Interaction Efficiency:</span><span id="A5.I25.i2.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Measured by the average number of API calls and error-correction attempts per task. A reduction indicates improved documentation clarity.</span></span>
+</span></span>
+<span id="A5.I25.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A5.I25.i2.I1.i3.p1" class="ltx_para">
+<span id="A5.I25.i2.I1.i3.p1.1" class="ltx_p"><span id="A5.I25.i2.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Documentation Quality:</span><span id="A5.I25.i2.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> We will use a separate LLM evaluator to score the accuracy, completeness, and clarity of the refined documentation against the original. A small-scale human review will also be conducted for qualitative validation.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.25em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS1.SSS2.p3.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS1.SSS2.p3.pic1.3.1" class="ltx_p"><span id="A5.SS1.SSS2.p3.pic1.3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Fully Satisfied Items:<span id="A5.SS1.SSS2.p3.pic1.3.1.1.1" class="ltx_text ltx_font_medium"> Claude-4-Sonnet: 3/10, GPT-5-Thinking: 1/10, Gemini-2.5-Pro: 5/10</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
