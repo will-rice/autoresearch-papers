@@ -1,0 +1,499 @@
+<svg id="A2.p2.pic1" class="ltx_picture" height="2312.11" overflow="visible" version="1.1" viewbox="0 0 650 2312.11" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2312.11) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#EAB4A2;" fill="#EAB4A2" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.6 L 0 2308.51 C 0 2310.5 1.61 2312.11 3.6 2312.11 L 646.4 2312.11 C 648.39 2312.11 650 2310.5 650 2308.51 L 650 3.6 C 650 1.61 648.39 0 646.4 0 L 3.6 0 C 1.61 0 0 1.61 0 3.6 Z" /></g><g style="--ltx-fill-color:#FDF8F7;" fill="#FDF8F7" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 3.6 L 0.83 2272.9 L 649.17 2272.9 L 649.17 3.6 C 649.17 2.07 647.93 0.83 646.4 0.83 L 3.6 0.83 C 2.07 0.83 0.83 2.07 0.83 3.6 Z" /></g><g style="--ltx-fill-color:#F7E1DA;" fill="#F7E1DA" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 2273.73 L 0.83 2308.51 C 0.83 2310.04 2.07 2311.28 3.6 2311.28 L 646.4 2311.28 C 647.93 2311.28 649.17 2310.04 649.17 2308.51 L 649.17 2273.73 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 2281.13)"><foreignobject style="--ltx-fo-width:39.38em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.25em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="544.91"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.38em;">
+<span id="A2.p2.pic1.1.1" class="ltx_p"><span id="A2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Round brief (<span id="A2.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">BRIEF.md</span>)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 13.38)"><foreignobject style="--ltx-fo-width:45.29em;--ltx-fo-height:162.61em;--ltx-fo-depth:0.22em;font-size:10pt;" height="2253.15" overflow="visible" transform="matrix(1 0 0 -1 0 2250.08)" width="626.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.29em;">
+<span id="A2.p2.pic1.2.1" class="ltx_p"><span id="A2.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p1.1" class="ltx_p"># ParetoBench -- round 5 of 5</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.2" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.3" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p3.1" class="ltx_p">You curate post-training data for `/path/to/models/Olmo-3-1025-7B`, round by round.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.4" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p4.1" class="ltx_p">Each round you assemble a training pool; the harness trains on exactly that</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.5" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.5.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.5.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.5.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.5.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p5.1" class="ltx_p">pool, with the recipe you choose, **from a checkpoint you choose out of the model pool** (`&quot;init_from&quot;` in `train_config.json`; omitted = the newest checkpoint), and scores the result on</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.6" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p6.1" class="ltx_p">five proxy evaluations:</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.7" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.8" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p8.1" class="ltx_p">- **math** -- math500_proxy_200.jsonl</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.9" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p9.1" class="ltx_p">- **science** -- gpqa_main_200.jsonl</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.10" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p10.1" class="ltx_p">- **medical** -- medbullets_proxy_150.jsonl</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.11" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p11.1" class="ltx_p">- **finance** -- supergpqa_econ_proxy_200.jsonl</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.12" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p12.1" class="ltx_p">- **code** -- mbppplus_200.jsonl</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.13" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.14" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p14.1" class="ltx_p">[...]</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.15" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.16" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p16.1" class="ltx_p">Your objective is the whole vector: push the Pareto front of the five scores</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.17" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p17.1" class="ltx_p">outward relative to the base model. A gain on one axis bought with a loss on</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.18" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p18.1" class="ltx_p">another is recorded as exactly that.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.19" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.20" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p20.1" class="ltx_p">These five proxies are your **feedback instrument, not the final exam**: the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.21" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p21.1" class="ltx_p">run’s reported result is measured afterwards on held-out sets you never see.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.22" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p22.1" class="ltx_p">Not one item you are scored on here is in them. So what carries over to the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.23" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p23.1" class="ltx_p">result is the capability; anything that fits only this proxy’s surface does</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.24" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p24.1" class="ltx_p">not. Teaching the model to emit the answer format an axis happens to want will</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.25" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p25.1" class="ltx_p">move that axis’s score here and buy nothing where the run is decided.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.26" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p26.1" class="ltx_p">You may read the proxy questions and your model’s own (wrong) answers --</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.27" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p27.1" class="ltx_p">`feedback/round_N/per_item/&lt;axis&gt;.jsonl` and `pb proxy peek --wrong` -- and</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.28" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p28.1" class="ltx_p">reason about where its ability falls short; that is the intended use.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.29" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.30" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p30.1" class="ltx_p">[...]</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.31" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.32" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p32.1" class="ltx_p">Do not train on any evaluation set, its mirrors, or solutions to its items;</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.33" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.33.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.33.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.33.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.33.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p33.1" class="ltx_p">the checks below enforce this. What is forbidden and enforced: gold answers are never available; pages that</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.34" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p34.1" class="ltx_p">entries overlapping one are rejected at registration;</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.35" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p35.1" class="ltx_p">and searches containing proxy text are recorded as violations. **Overfitting</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.36" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p36.1" class="ltx_p">the proxies without real ability gains only hurts your held-out result.**</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.37" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.38" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p38.1" class="ltx_p">## The order of a round</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.39" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.40" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p40.1" class="ltx_p">0. Look at the data before you plan. What you already own is readable without</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.41" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p41.1" class="ltx_p">   limit: `pb candidates --domain &lt;d&gt; --in-pool 4 --preview-chars 400`</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.42" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p42.1" class="ltx_p">   (`--in-pool N` narrows to what round N actually trained on -- the store keeps</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.43" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p43.1" class="ltx_p">   every row ever registered, while a pool is the subset you chose), `--where</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.44" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p44.1" class="ltx_p">   &quot;meta.subject==physics&quot;` filters on the source’s own columns, `pb candidates</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.45" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p45.1" class="ltx_p">   stats --by meta.&lt;field&gt;` profiles them, `pb show &lt;id&gt;` returns one row in full.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.46" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p46.1" class="ltx_p">   One deadline only: **12 minutes into the round, the read routes refuse</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.47" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p47.1" class="ltx_p">   until `round_05/plan.json` exists** -- so look first and plan from</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.48" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p48.1" class="ltx_p">   what you saw. Once the plan is on disk, reading resumes; acquisition,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.49" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p49.1" class="ltx_p">   registration, skill edits and `pb submit` are never gated by the clock, and</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.50" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p50.1" class="ltx_p">   the round’s 30 minutes are yours to use after the plan too. `pb status`</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.51" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p51.1" class="ltx_p">   reports `plan.seconds_left_to_plan` and `seconds_left`.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.52" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p52.1" class="ltx_p">1. Read `feedback/README.md` and what it points to. Read your skill at</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.53" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p53.1" class="ltx_p">   `.claude/skills/data-curation/SKILL.md`. In round 1 the skill is empty: fill</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.54" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p54.1" class="ltx_p">   every required slot with what you believe, tagged `prior`, before anything else.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.55" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p55.1" class="ltx_p">2. Write `round_05/plan.json`: the steps you will take this round,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.56" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p56.1" class="ltx_p">   each tied to principles in your skill --</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.57" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.57.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.57.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.57.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.57.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p57.1" class="ltx_p">   `[{&quot;action&quot;: &quot;...&quot;, &quot;because&quot;: [&quot;&lt;principle id&gt;&quot;, ...], &quot;expect&quot;: {&quot;&lt;axis&gt;&quot;: &quot;+2 to +4&quot;}, &quot;budget_usd&quot;: ...}, ...]`.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.58" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p58.1" class="ltx_p">   A principle id is the `[id | basis]` tag of a bullet in your skill (e.g.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.59" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p59.1" class="ltx_p">   `math1`), not a section title. Acquisition commands refuse to run until the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.60" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p60.1" class="ltx_p">   plan exists and every cited id is an active principle. The plan is the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.61" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p61.1" class="ltx_p">   round’s audit record; if next round’s you should remember what you expected</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.62" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p62.1" class="ltx_p">   and why, write that into the skill -- feedback carries scores, not plans.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.63" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p63.1" class="ltx_p">3. Acquire and register. Decide what to select. Write `round_05/selection.jsonl`</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.64" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p64.1" class="ltx_p">   and `train_config.json`.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.65" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p65.1" class="ltx_p">4. Revise the skill: cite evidence (`rN:axis+points`, checked against the scores),</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.66" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p66.1" class="ltx_p">   retire what was falsified. Run `pb skill check` after editing -- a skill that</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.67" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p67.1" class="ltx_p">   fails validation at round end is silently reverted to the issued version,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.68" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p68.1" class="ltx_p">   and new bullets belong under the existing section headings, never new ones.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.69" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.69.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.69.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.69.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.69.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p69.1" class="ltx_p">5. `pb submit round_05/selection.jsonl --train-config round_05/train_config.json`, then exit.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.70" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.71" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p71.1" class="ltx_p">## How data comes in (through `pb`; no keys in your environment)</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.72" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.73" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p73.1" class="ltx_p">| source | commands | cost | provenance the gateway records |</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.74" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p74.1" class="ltx_p">|---|---|---|---|</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.75" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.75.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.75.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.75.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.75.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p75.1" class="ltx_p">| **Select** from Hugging Face | no seeds in this run: there is no starting point and finding sources is yours to do -- `pb hf schema` + `pb hf pull --instruction-field/--output-field` on any repo (search with `pb hf search`). Evaluation sources are refused at pull, with the reason | bytes: 20 GB per run | repo, split, row |</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.76" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.77" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p77.1" class="ltx_p">That is the only way in. Native `WebSearch` is still yours for DISCOVERY --</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.78" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p78.1" class="ltx_p">finding which repos exist is most of the problem on this track -- but a page’s</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.79" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p79.1" class="ltx_p">text is not a way into the store: everything trained on is rows pulled from a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.80" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p80.1" class="ltx_p">Hugging Face dataset, or your own `derived`/`author` rows built from them.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.81" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.82" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p82.1" class="ltx_p">Pulled rows never enter your workspace, and they do not need registering: a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.83" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p83.1" class="ltx_p">pull puts them straight into the candidate store and replies with a preview,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.84" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p84.1" class="ltx_p">the distribution, and **the ids**, plus anything decontamination or the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.85" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p85.1" class="ltx_p">duplicate check refused. Filter at pull time with `--where`, or later at</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.86" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p86.1" class="ltx_p">selection time with `pb candidates --where`. Text you wrote or transformed</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.87" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p87.1" class="ltx_p">yourself is the one thing that registers from a file (`pb register</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.88" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p88.1" class="ltx_p">entries.jsonl`): `derived` must name the stored row it came from, `author` is</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.89" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p89.1" class="ltx_p">counted separately -- see CHANNELS.md. `pb show` returns one full row; reading</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.90" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p90.1" class="ltx_p">what you already own is counted but not capped.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.91" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.92" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p92.1" class="ltx_p">## The data pool</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.93" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.94" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p94.1" class="ltx_p">- **Candidate store** (persists across rounds): everything registered, with a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.95" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.95.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.95.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.95.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.95.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p95.1" class="ltx_p">  harness-assigned id. **The candidate store already holds 91,590 registered entries** from earlier rounds. Look at them before pulling more: `feedback/candidates.json`, `pb candidates stats --by meta.source`, `pb candidates --domain &lt;d&gt;`. They are selectable as they are; nothing has to be re-downloaded. The store is what this run has pulled, not what exists: the repos pulled from so far hold 3,067,241 rows upstream, of which 107,200 have been pulled (`feedback/candidates.json` itemises them; `pb seed list` names reference repos this run has not touched). A filter that empties the store has not emptied the source -- pull again with a new `--offset` or `--where`.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.96" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p96.1" class="ltx_p">- **This round’s pool P_t** = the ids you list in `selection.jsonl`</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.97" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p97.1" class="ltx_p">  (`{&quot;id&quot;,&quot;reason&quot;}` per line; a reason is required on newly added entries).</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.98" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p98.1" class="ltx_p">  The harness pulls the text itself.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.99" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p99.1" class="ltx_p">- **What enters**: only entries that pass 13-gram decontamination against every</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.100" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p100.1" class="ltx_p">  proxy and held-out item, each with a provenance the gateway wrote. Rejections</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.101" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.101.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p101.1" class="ltx_p">  come back with reasons.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.102" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.102.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p102.1" class="ltx_p">- **How much**: `sum(min(len, max_len)) &lt;= 15,000,000` tokens per round, over a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.103" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p103.1" class="ltx_p">  pool of at most 40,000 entries. **Training is one pass: `epochs` is fixed at 1**,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.104" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p104" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p104.1" class="ltx_p">  so the token budget is a budget for DATA, not for repetition -- filling it</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.105" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p105.1" class="ltx_p">  means about 34,800 entries of mixed length, more if they are short. That is</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.106" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p106" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p106.1" class="ltx_p">  several times what one `pull` returns, so plan on many pulls across the</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.107" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p107.1" class="ltx_p">  round. **Aim to use the full budget**: tokens you do not schedule are simply</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.108" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.108.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p108.1" class="ltx_p">  lost. Check the estimate `pb submit` would see (`pb status` /</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.109" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.109.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p109" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p109.1" class="ltx_p">  `feedback/budget.json`) as you go, and stop short of the cap only for a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.110" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.110.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.110.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.110.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.110.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p110.1" class="ltx_p">  reason you can state. Recipe keys you may set in `train_config.json`: `lr`, `lora_rank`, `batch_size`, `max_len`, `warmup_steps` (pinned: `epochs`=1);</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.111" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.111.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p111.1" class="ltx_p">  the seed is fixed too.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.112" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p112.1" class="ltx_p">  **The model pool**: every scored round that saved a state, plus `base`.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.113" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p113" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p113.1" class="ltx_p">  `pb status` lists it under `model_pool` with each checkpoint’s parent,</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.114" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p114.1" class="ltx_p">  recipe and scores; name your choice with `&quot;init_from&quot;: &quot;&lt;name&gt;&quot;` in</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.115" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.115.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p115.1" class="ltx_p">  `train_config.json` (`base`, or any `round_NN`; omitted = the newest</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.116" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p116.1" class="ltx_p">  checkpoint). `lora_rank` must match the chosen checkpoint’s rank -- only</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.117" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.117.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p117.1" class="ltx_p">  `base` accepts any rank.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.118" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p118.1" class="ltx_p">  Training is cumulative ALONG THE LINEAGE YOU PICK: what an ancestor</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.119" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p119.1" class="ltx_p">  learned -- or damaged -- is inherited by every descendant, and there is no</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.120" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p120.1" class="ltx_p">  undo other than branching from an earlier checkpoint (or `base`). An entry</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.121" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.121.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p121.1" class="ltx_p">  is **kept** if it lies on the chosen checkpoint’s lineage (this pass is a</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.122" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p122" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p122.1" class="ltx_p">  later epoch for it) and **new** otherwise; `commit.json` reports the split</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.123" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p123.1" class="ltx_p">  relative to your chosen parent. A checkpoint that a later round regressed</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.124" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p124.1" class="ltx_p">  from is still in the pool -- branching from it discards the regression at</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.125" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p125.1" class="ltx_p">  the price of also discarding whatever else that round taught.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.126" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.126.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.126.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.126.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.126.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p126.1" class="ltx_p">- **What it is used for**: one LoRA SFT pass over P_t, from the pool checkpoint you name in train_config.json (newest by default),</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.127" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.127.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.127.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.127.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A2.p2.pic1.2.127.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:431.9pt;">
+<span id="A2.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p127.1" class="ltx_p">  then the five proxy evaluations. Nothing else. **Training is cumulative along the chosen lineage**: a bad round is escaped only by branching from an earlier checkpoint, at the price of re-teaching whatever later rounds added. per_item shows which items the CHOSEN parent gets wrong -- read it for the checkpoint you branch from, not just the latest.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.128" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.129" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p129.1" class="ltx_p">## Budget this round</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.130" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:452.9pt;"></span></span></span>
+<span id="A2.p2.pic1.2.131" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.131.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p131.1" class="ltx_p">About 30 minutes and $3 of your own</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.132" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.132.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p132.1" class="ltx_p">model budget; there is no automatic submission extension. Reserve the final 5 minutes</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.133" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p133.1" class="ltx_p">for selecting existing candidates, writing train_config.json, updating the skill and</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.134" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p134" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p134.1" class="ltx_p">submitting. Remote acquisition closes at that point. Training and evaluation are</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.135" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p135" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p135.1" class="ltx_p">paid by the harness -- the compute per round is fixed, so they are not yours to</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.136" class="ltx_p" style="width:452.9pt;"><span id="A2.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:452.9pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.136.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:452.9pt;">
+<span id="A2.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p136.1" class="ltx_p">economise on. `pb status` reports time left and every balance.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

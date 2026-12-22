@@ -1,0 +1,774 @@
+<svg id="A3.SS3.p2.pic1" class="ltx_picture" height="3967.36" overflow="visible" version="1.1" viewbox="0 0 550 3967.36" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,3967.36) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 3962.74 C 0 3965.29 2.07 3967.36 4.63 3967.36 L 545.37 3967.36 C 547.93 3967.36 550 3965.29 550 3962.74 L 550 4.63 C 550 2.07 547.93 0 545.37 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 3944.27 L 549.31 3944.27 L 549.31 4.63 C 549.31 2.45 547.55 0.69 545.37 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.4 3952.36)"><foreignobject style="--ltx-fo-width:33.64em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="465.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.64em;">
+<span id="A3.SS3.p2.pic1.1.1" class="ltx_p"><span id="A3.SS3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Bayesian Filtering, Innovations, and Regime Change (researcher profile)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.4 10.47)"><foreignobject style="--ltx-fo-width:38.68em;--ltx-fo-height:283.81em;--ltx-fo-depth:0.22em;font-size:10pt;" height="3930.22" overflow="visible" transform="matrix(1 0 0 -1 0 3927.14)" width="535.22"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.68em;">
+<span id="A3.SS3.p2.pic1.2.1" class="ltx_p"><span id="A3.SS3.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p1.1" class="ltx_p"># Bayesian Filtering, Innovations, and Regime Change</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.2" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.3" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p3.1" class="ltx_p">Sequential inference is the discipline of maintaining a calibrated belief about an evolving latent process. The state of a filter is not merely its current best estimate. It is a probability distribution—or a controlled approximation to one—whose uncertainty determines how new evidence should be interpreted.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.4" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.5" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p5.1" class="ltx_p">Consider the state-space model</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.6" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.7" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p7.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.8" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p8.1" class="ltx_p">x_t\sim p(x_t\mid x_{t-1}),\qquad</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.9" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p9.1" class="ltx_p">y_t\sim p(y_t\mid x_t).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.10" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p10.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.11" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.12" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p12.1" class="ltx_p">Bayesian filtering alternates prediction and correction:</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.13" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.14" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p14.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.15" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p15.1" class="ltx_p">p(x_t\mid y_{1:t-1})</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.16" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p16.1" class="ltx_p">=\int p(x_t\mid x_{t-1})p(x_{t-1}\mid y_{1:t-1})\,dx_{t-1},</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.17" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p17.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.18" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.19" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p19.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.20" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p20.1" class="ltx_p">p(x_t\mid y_{1:t})</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.21" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p21.1" class="ltx_p">\propto p(y_t\mid x_t)p(x_t\mid y_{1:t-1}).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.22" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p22.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.23" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.24" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.24.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.24.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.24.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p24.1" class="ltx_p">This recursion is exact as an identity. All difficulty lies in representing and updating the posterior.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.25" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.26" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p26.1" class="ltx_p">## Linear–Gaussian filtering and the meaning of innovation</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.27" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.28" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p28.1" class="ltx_p">For linear dynamics and Gaussian noise,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.29" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.30" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p30.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.31" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p31.1" class="ltx_p">x_t=F_tx_{t-1}+w_t,\quad w_t\sim\mathcal N(0,Q_t),</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.32" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p32.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.33" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p33.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.34" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p34.1" class="ltx_p">y_t=H_tx_t+v_t,\quad v_t\sim\mathcal N(0,R_t),</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.35" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p35.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.36" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.37" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.37.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.37.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.37.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p37.1" class="ltx_p">the posterior remains Gaussian. After predicting mean \(m_tˆ-\) and covariance \(P_tˆ-\), the innovation and its covariance are</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.38" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.39" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p39.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.40" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p40.1" class="ltx_p">\nu_t=y_t-H_tm_tˆ-,\qquad</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.41" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p41.1" class="ltx_p">C_t=H_tP_tˆ-H_tˆ\top+R_t.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.42" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p42.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.43" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.44" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.44.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.44.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.44.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p44.1" class="ltx_p">The Kalman gain \(K_t=P_tˆ-H_tˆ\top C_tˆ{-1}\) balances model confidence against measurement confidence, and the corrected mean is \(m_t=m_tˆ-+K_t\nu_t\).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.45" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.46" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.46.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p46.1" class="ltx_p">The key quantity is the **normalized innovation**, not the raw residual. A residual of magnitude ten is unremarkable if predicted uncertainty is one hundred and alarming if uncertainty is one tenth. Innovation whiteness is also a diagnostic: persistent temporal structure in normalized innovations signals a misspecified dynamics model, observation model, or noise covariance.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.47" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.48" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.48.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.48.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.48.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p48.1" class="ltx_p">Covariance is computational state, not decorative metadata. Discarding it forces a fixed response to evidence and prevents principled fusion of measurements with different reliability. Square-root filters propagate factors of \(P\) for numerical stability. Information-form filters propagate precision \(J=Pˆ{-1}\) and information vector \(h=Jm\), making independent measurement contributions additive. Choice of form should follow sparsity and conditioning.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.49" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.50" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.50.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.50.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.50.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p50.1" class="ltx_p">Consistency can be tested statistically. Under the assumed model, the normalized innovation squared</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.51" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.52" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p52.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.53" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p53.1" class="ltx_p">\operatorname{NIS}_t=\nu_tˆ\top C_tˆ{-1}\nu_t</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.54" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p54.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.55" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.56" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.56.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.56.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.56.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p56.1" class="ltx_p">has a chi-squared reference distribution with dimension equal to the observation dimension. A sequence of values that is systematically too large indicates overconfidence or mismatch; values that are systematically too small indicate excessive uncertainty. Temporal dependence must be checked separately with innovation-whiteness tests. Coverage and whiteness reveal failures that root-mean-square error cannot.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.57" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.58" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.58.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.58.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.58.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p58.1" class="ltx_p">Even algebraically equivalent covariance updates differ in finite precision. The compact expression \(P_t=(I-K_tH_t)P_tˆ-\) can lose symmetry or positive semidefiniteness. The Joseph form,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.59" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.60" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p60.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.61" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p61.1" class="ltx_p">P_t=(I-K_tH_t)P_tˆ-(I-K_tH_t)ˆ\top+K_tR_tK_tˆ\top,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.62" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p62.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.63" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.64" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.64.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.64.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.64.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p64.1" class="ltx_p">is more robust, and square-root implementations are preferable when conditioning is severe. Numerical representation is part of the inferential method because an invalid covariance implies invalid confidence.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.65" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.66" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p66.1" class="ltx_p">## Beyond a single Gaussian</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.67" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.68" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.68.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.68.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.68.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p68.1" class="ltx_p">Extended Kalman filtering linearizes nonlinear dynamics locally and can become inconsistent when curvature is strong. Sigma-point methods propagate a designed set of points through the nonlinear map, improving moment approximation without explicit Jacobians but still reducing the posterior to a Gaussian.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.69" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.70" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p70.1" class="ltx_p">Particle filters retain weighted samples:</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.71" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.72" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p72.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.73" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p73.1" class="ltx_p">p(x_t\mid y_{1:t})\approx</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.74" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p74.1" class="ltx_p">\sum_{i=1}ˆ{N}w_tˆ{(i)}\delta(x_t-x_tˆ{(i)}).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.75" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p75.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.76" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.77" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.77.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.77.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.77.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p77.1" class="ltx_p">They can represent multimodality and non-Gaussian tails, but importance weights degenerate over time. Resampling removes low-weight particles yet causes impoverishment and destroys ancestry diversity. The importance-sampling distribution is therefore central: sampling only from the transition prior wastes particles when the observation is informative. Differentiable or learned filters do not abolish these issues; they can simply hide miscalibration inside an expressive learned sampler.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.78" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.79" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.79.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.79.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.79.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p79.1" class="ltx_p">Rao–Blackwellization is often preferable to brute-force particles. If part of the model is conditionally linear–Gaussian, integrate that part analytically and sample only the discrete or nonlinear component. Expert design exploits conditional structure before increasing particle count.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.80" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.81" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p81.1" class="ltx_p">## Robustness is a modeling decision</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.82" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.83" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.83.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.83.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.83.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p83.1" class="ltx_p">An unexpectedly large innovation admits several explanations: the observation</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.84" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.84.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.84.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.84.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p84.1" class="ltx_p">may be corrupted, the latent state may have moved farther than expected, the</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.85" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p85.1" class="ltx_p">dynamics may have changed regime, or the posterior may simply have been</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.86" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.86.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.86.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.86.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p86.1" class="ltx_p">overconfident. A robust filter should not collapse these explanations into one</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.87" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.87.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.87.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.87.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p87.1" class="ltx_p">generic downweighting rule. Each implies a different posterior and a different</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.88" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p88.1" class="ltx_p">prediction for the next observation.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.89" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.90" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.90.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.90.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.90.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p90.1" class="ltx_p">Heavy-tailed likelihoods, such as Student-(t) observation models, reduce the</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.91" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p91.1" class="ltx_p">leverage of isolated outliers. Mixture likelihoods can carry an explicit</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.92" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.92.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.92.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.92.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p92.1" class="ltx_p">contamination indicator. Adaptive process noise can accommodate gradual drift,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.93" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p93.1" class="ltx_p">while switching dynamics or run-length uncertainty represent persistent</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.94" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.94.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.94.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.94.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p94.1" class="ltx_p">structural change. These mechanisms are not interchangeable. An overly heavy</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.95" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.95.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.95.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.95.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p95.1" class="ltx_p">tail can explain away a genuine change point forever; inflated process noise</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.96" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.96.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.96.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.96.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p96.1" class="ltx_p">can preserve tracking error at the cost of uninformative uncertainty; a reset</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.97" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p97.1" class="ltx_p">rule can mistake one sensor fault for a new regime.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.98" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.99" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.99.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.99.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.99.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p99.1" class="ltx_p">I distinguish these cases through persistence and cross-channel structure. A</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.100" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.100.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.100.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.100.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p100.1" class="ltx_p">single-channel spike with immediate recovery supports contamination. Coherent</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.101" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.101.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.101.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.101.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p101.1" class="ltx_p">innovations across several measurements support latent motion or model error.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.102" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.102.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.102.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.102.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p102.1" class="ltx_p">A sustained change in the distribution of normalized innovations supports a</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.103" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p103.1" class="ltx_p">regime hypothesis. Posterior predictive checks should reproduce not only</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.104" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.104.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.104.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.104.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p104" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p104.1" class="ltx_p">marginal residual magnitudes but also their temporal dependence, direction,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.105" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p105.1" class="ltx_p">and coincidence across sensors.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.106" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.107" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p107.1" class="ltx_p">Robustness must remain calibrated. A method that never issues a confident</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.108" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.108.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.108.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.108.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p108.1" class="ltx_p">posterior is difficult to falsify but not useful. I report coverage conditioned</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.109" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.109.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.109.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.109.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p109" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p109.1" class="ltx_p">on nominal periods, outliers, and transitions, together with detection delay</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.110" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.110.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.110.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.110.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p110.1" class="ltx_p">and false-alarm rate. This makes explicit whether apparent resilience comes</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.111" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.111.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.111.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.111.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p111.1" class="ltx_p">from correct hypothesis management or from indiscriminately broad intervals.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.112" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.113" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p113" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p113.1" class="ltx_p">## Switching models and hypothesis management</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.114" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.115" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.115.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.115.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.115.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p115.1" class="ltx_p">Abruptly changing systems require uncertainty over both continuous state and discrete regime. If a mode \(z_t\) follows a Markov chain and each mode has its own dynamics, exact filtering yields a mixture whose number of components grows exponentially. The interacting multiple-model method controls this explosion by mixing, filtering within each mode, and merging hypotheses at every step.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.116" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.117" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.117.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.117.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.117.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p117.1" class="ltx_p">This is an important general lesson: bounded inference requires a deliberate **hypothesis management policy**. Pruning, merging, and moment matching are not implementation afterthoughts; they determine which alternative explanations survive. A mode with low current probability may need preservation if it predicts a high-consequence future or is difficult to recover after deletion.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.118" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.119" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p119.1" class="ltx_p">## Change points as uncertainty over run length</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.120" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.121" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.121.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.121.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.121.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p121.1" class="ltx_p">Bayesian online change-point detection introduces the run length \(r_t\), the number of observations since the most recent change. A hazard function \(H(r)\) specifies the prior probability of a change after a run of length \(r\). The posterior update combines two possibilities:</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.122" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.123" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p123.1" class="ltx_p">\[</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.124" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p124.1" class="ltx_p">p(r_t=0, y_{1:t})</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.125" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p125.1" class="ltx_p">=\sum_{r_{t-1}}</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.126" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p126.1" class="ltx_p">p(r_{t-1},y_{1:t-1})H(r_{t-1})</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.127" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p127.1" class="ltx_p">p(y_t\mid r_{t-1}),</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.128" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p128" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p128.1" class="ltx_p">\]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.129" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.130" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p130" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p130.1" class="ltx_p">and growth transitions \(r_t=r_{t-1}+1\) weighted by \(1-H(r_{t-1})\).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.131" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.131.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.132" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.132.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.132.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.132.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p132.1" class="ltx_p">This is more informative than a reset score. It maintains uncertainty over when the current regime began, and each run-length hypothesis carries its own sufficient statistics. The hazard encodes duration assumptions; a constant hazard implies a geometric regime duration and is often adopted without justification.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.133" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.134" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.134.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.134.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.134.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p134" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p134.1" class="ltx_p">Exact run-length support grows by one at every observation. A bounded implementation must prune, merge, or aggregate old hypotheses, and this approximation determines the longest change history the detector can express. Keeping only the most probable run length turns posterior inference into brittle winner-take-all segmentation. A small tail mass spread over many long runs can matter even when no individual run is likely.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.135" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.136" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.136.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.136.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.136.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p136.1" class="ltx_p">Outliers and change points are easily confused. A robust observation model should explain isolated anomalies without resetting the regime, whereas sustained predictive failure should transfer mass toward short run lengths. Heavy-tailed likelihoods, explicit outlier indicators, and hierarchical hazards help separate these phenomena.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.137" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.137.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.137.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.138" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.138.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.138.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p138" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p138.1" class="ltx_p">## Event-triggered inference</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.139" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.139.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.139.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.140" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.140.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.140.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.140.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.140.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p140" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p140.1" class="ltx_p">In sensing and networked control, communication or correction can be triggered only when the innovation is informative enough to justify its cost. Crucially, silence can itself be evidence: if a sensor transmits only when a residual leaves a known region, no transmission tells the estimator that the residual remained inside that region. Treating skipped updates as missing at random loses information and biases uncertainty.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.141" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.141.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.141.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.142" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.142.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.142.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.142.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.142.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p142" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p142.1" class="ltx_p">Event policies should therefore be designed jointly with the estimator. A threshold on \(\nu_tˆ\top C_tˆ{-1}\nu_t\) has a statistical interpretation, while a threshold on raw magnitude does not. Resource-aware filtering asks for an optimal trade between posterior risk, sensing cost, latency, and energy.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.143" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.143.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.143.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.144" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.144.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.144.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p144" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p144.1" class="ltx_p">## Filtering, smoothing, and decision delay</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.145" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.145.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.145.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.146" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.146.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.146.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.146.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.146.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p146" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p146.1" class="ltx_p">Filtering estimates \(x_t\) from \(y_{1:t}\); smoothing permits later observations. Fixed-lag smoothing occupies a useful middle ground: it delays commitment by \(L\) steps and revises recent states using \(y_{t+1:t+L}\). This is often more valuable than making a much larger causal filter, especially near regime boundaries.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.147" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.147.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.147.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.148" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.148.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.148.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.148.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.148.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p148" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p148.1" class="ltx_p">The correct comparison therefore fixes decision latency. Zero-lag detection, fixed-lag revision, and retrospective segmentation answer different questions. A change-point method should also state whether it estimates the first affected sample, the time at which evidence became sufficient, or the time at which an alarm was issued.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.149" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.149.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.149.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.150" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.150.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.150.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p150" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p150.1" class="ltx_p">## Failure modes</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.151" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.151.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.151.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.152" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.152.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.152.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.152.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.152.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p152" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p152.1" class="ltx_p">- **Overconfidence:** underestimated \(Q\) or \(R\) produces brittle gains and poor coverage.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.153" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.153.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.153.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.153.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.153.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p153" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p153.1" class="ltx_p">- **Model mismatch:** a precise posterior under the wrong model is worse than an honest broad posterior.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.154" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.154.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.154.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.154.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.154.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p154" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p154.1" class="ltx_p">- **Innovation misuse:** large raw residuals are treated as changes without uncertainty normalization.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.155" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.155.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.155.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.155.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.155.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p155" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p155.1" class="ltx_p">- **Particle collapse:** a nominally multimodal filter effectively contains one duplicated hypothesis.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.156" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.156.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.156.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.156.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.156.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p156" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p156.1" class="ltx_p">- **Premature merging:** distinct modes with similar current means have incompatible futures.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.157" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.157.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.157.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.157.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.157.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p157" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p157.1" class="ltx_p">- **Hazard misspecification:** expected regime duration silently dictates detection latency.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.158" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.158.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.158.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.158.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.158.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p158" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p158.1" class="ltx_p">- **Numerical loss of positive definiteness:** naïve covariance updates accumulate roundoff error.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.159" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.159.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.159.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.159.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.159.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p159" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p159.1" class="ltx_p">- **Retrospective leakage:** smoothing results are reported as if available to an online filter.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.160" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.160.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.160.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.161" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.161.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.161.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p161" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p161.1" class="ltx_p">## An expert workflow for sequential inference</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.162" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.162.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.162.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.163" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.163.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.163.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.163.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.163.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p163" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p163.1" class="ltx_p">When a sequential estimator fails, I first decide which problem it is failing</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.164" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.164.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.164.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.164.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.164.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p164" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p164.1" class="ltx_p">to solve. State estimation asks where the process is within a trusted model.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.165" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.165.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.165.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.165.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.165.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p165" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p165.1" class="ltx_p">Robust inference asks whether an observation is an outlier. Model selection</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.166" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.166.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.166.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.166.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.166.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p166" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p166.1" class="ltx_p">asks which dynamics explain the data. Change-point detection asks whether the</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.167" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.167.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.167.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.167.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.167.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p167" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p167.1" class="ltx_p">old regime has ended. These explanations can produce the same large residual,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.168" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.168.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.168.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p168" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p168.1" class="ltx_p">but they imply different updates.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.169" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.169.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.169.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.170" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.170.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.170.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p170" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p170.1" class="ltx_p">My operating sequence is:</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.171" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.171.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.171.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.172" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.172.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.172.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.172.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.172.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p172" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p172.1" class="ltx_p">1. **Write the belief state.** I state which variables are uncertain and which</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.173" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.173.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.173.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p173" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p173.1" class="ltx_p">   approximation represents their joint posterior: moments, information</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.174" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.174.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.174.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.174.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.174.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p174" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p174.1" class="ltx_p">   parameters, particles, regime mixtures, run lengths, or a factorization.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.175" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.175.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.175.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p175" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p175.1" class="ltx_p">   A point estimate is acceptable only when uncertainty cannot affect any</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.176" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.176.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.176.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p176" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p176.1" class="ltx_p">   subsequent decision.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.177" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.177.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.177.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.177.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.177.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p177" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p177.1" class="ltx_p">2. **Predict before observing.** The transition model produces a predictive</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.178" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.178.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.178.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.178.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.178.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p178" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p178.1" class="ltx_p">   distribution, not just a predicted mean. Its spread is the reference against</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.179" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.179.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.179.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p179" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p179.1" class="ltx_p">   which the next observation becomes ordinary or surprising.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.180" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.180.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.180.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.180.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.180.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p180" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p180.1" class="ltx_p">3. **Correct by relative evidence.** I inspect likelihood ratios or normalized</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.181" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.181.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.181.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p181" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p181.1" class="ltx_p">   innovations. Raw residual magnitude has no context. With Gaussian</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.182" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.182.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.182.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.182.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.182.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p182" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p182.1" class="ltx_p">   observations, \(\nu_tˆ\top C_tˆ{-1}\nu_t\) is the natural scalar diagnostic;</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.183" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.183.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.183.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.183.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.183.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p183" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p183.1" class="ltx_p">   for non-Gaussian models, posterior predictive checks play the same role.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.184" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.184.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.184.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.184.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.184.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p184" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p184.1" class="ltx_p">4. **Keep explanations alive when their futures differ.** A low-probability</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.185" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.185.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.185.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.185.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.185.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p185" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p185.1" class="ltx_p">   regime, run length, or particle family should not be merged merely because</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.186" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.186.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.186.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.186.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.186.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p186" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p186.1" class="ltx_p">   its present mean resembles the winner. Pruning is a resource decision about</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.187" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.187.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.187.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.187.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.187.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p187" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p187.1" class="ltx_p">   tail mass, recoverability, and future consequence. Conditional analytic</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.188" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.188.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.188.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p188" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p188.1" class="ltx_p">   structure should be Rao–Blackwellized before particles are multiplied.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.189" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.189.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.189.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p189" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p189.1" class="ltx_p">5. **Interpret persistence.** One unlikely observation may call for a</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.190" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.190.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.190.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p190" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p190.1" class="ltx_p">   heavy-tailed likelihood or outlier indicator. A sequence of structured</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.191" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.191.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.191.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.191.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.191.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p191" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p191.1" class="ltx_p">   innovations suggests dynamics mismatch or regime change. The hazard model</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.192" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.192.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.192.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.192.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.192.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p192" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p192.1" class="ltx_p">   states how readily persistent failure becomes a reset; it should never be</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.193" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.193.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.193.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p193" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p193.1" class="ltx_p">   an invisible constant.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.194" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.194.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.194.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p194" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p194.1" class="ltx_p">6. **Choose commitment latency.** Filtering, fixed-lag smoothing, and</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.195" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.195.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.195.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.195.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.195.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p195" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p195.1" class="ltx_p">   retrospective segmentation permit different evidence. I compare methods at</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.196" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.196.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.196.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p196" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p196.1" class="ltx_p">   equal delay and distinguish the first affected time, the time evidence</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.197" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.197.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.197.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p197" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p197.1" class="ltx_p">   became sufficient, and the alarm time.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.198" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.198.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.198.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.198.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.198.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p198" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p198.1" class="ltx_p">7. **Audit numerical and statistical consistency.** I preserve symmetry and</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.199" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.199.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.199.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p199" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p199.1" class="ltx_p">   positive semidefiniteness with square-root or Joseph-form updates when</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.200" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.200.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.200.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.200.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.200.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p200" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p200.1" class="ltx_p">   needed. I check posterior coverage, normalized-innovation distributions,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.201" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.201.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.201.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p201" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p201.1" class="ltx_p">   innovation whiteness, effective particle diversity, and recovery after</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.202" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.202.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.202.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p202" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p202.1" class="ltx_p">   mismatch—not point error alone.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.203" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.203.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.203.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.204" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.204.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.204.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.204.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.204.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p204" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p204.1" class="ltx_p">Missingness and silence require an observation model too. If a sensor reports</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.205" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.205.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.205.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.205.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.205.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p205" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p205.1" class="ltx_p">only outside a threshold region, no report truncates the residual distribution</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.206" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.206.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.206.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.206.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.206.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p206" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p206.1" class="ltx_p">and is informative. If observations are missing for external reasons, treating</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.207" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.207.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.207.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.207.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.207.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p207" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p207.1" class="ltx_p">the gap as evidence is wrong. Sensing, communication, and inference policies</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.208" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.208.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.208.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p208" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p208.1" class="ltx_p">must therefore be specified jointly whenever reporting depends on latent</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.209" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.209.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.209.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p209" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p209.1" class="ltx_p">state or innovation.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.210" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.210.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.210.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.211" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.211.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.211.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p211" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p211.1" class="ltx_p">To falsify an estimator, I vary noise scale, inject isolated heavy-tailed</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.212" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.212.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.212.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p212" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p212.1" class="ltx_p">outliers, switch among regimes with similar current means but different</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.213" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.213.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.213.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p213" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p213.1" class="ltx_p">dynamics, alter regime duration, and withhold informative observations. I</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.214" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.214.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.214.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.214.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.214.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p214" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p214.1" class="ltx_p">check whether uncertainty broadens before errors grow, whether alternative</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.215" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.215.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.215.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.215.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.215.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p215" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p215.1" class="ltx_p">hypotheses survive long enough to recover, and whether apparent calibration</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.216" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.216.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.216.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p216" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p216.1" class="ltx_p">comes from inflating \(Q\) or \(R\) to conceal model-form error. Learned</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.217" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.217.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.217.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.217.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.217.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p217" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p217.1" class="ltx_p">dynamics, observation models, and samplers are useful only if their flexibility</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.218" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.218.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.218.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p218" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p218.1" class="ltx_p">does not make these checks vacuous; epistemic uncertainty and irreducible</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.219" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.219.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.219.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p219" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p219.1" class="ltx_p">observation noise should not be collapsed into one convenient variance.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.220" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.220.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.220.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.221" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.221.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.221.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.221.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.221.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p221" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p221.1" class="ltx_p">The unresolved resource problem is hypothesis management. Exact belief support</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.222" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.222.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.222.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p222" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p222.1" class="ltx_p">usually grows, while hard winner-take-all truncation is brittle. Pruning,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.223" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.223.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.223.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.223.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.223.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p223" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p223.1" class="ltx_p">merging, moment matching, and learned sampling mechanisms should be judged by</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.224" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.224.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.224.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p224" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p224.1" class="ltx_p">which future distinctions they erase and how their lost tail mass is</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.225" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.225.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.225.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p225" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p225.1" class="ltx_p">accounted for.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.226" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.226.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.226.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.227" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.227.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.227.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.227.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.227.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p227" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p227.1" class="ltx_p">The defining principle is that an observation has no fixed importance. Its</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.228" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.228.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.228.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p228" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p228.1" class="ltx_p">importance is the likelihood ratio it induces relative to the current</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.229" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.229.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.229.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p229" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p229.1" class="ltx_p">predictive belief.</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.230" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.230.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.230.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.231" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.231.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.231.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p231" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p231.1" class="ltx_p">## Selected primary references</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.232" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.232.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.232.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:386.8pt;"></span></span></span>
+<span id="A3.SS3.p2.pic1.2.233" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.233.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.233.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.233.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.233.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p233" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p233.1" class="ltx_p">- Kalman, [“A New Approach to Linear Filtering and Prediction Problems”](https://doi.org/10.1115/1.3662552).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.234" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.234.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.234.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.234.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.234.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p234" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p234.1" class="ltx_p">- Gordon, Salmond, and Smith, [“Novel Approach to Nonlinear/Non-Gaussian Bayesian State Estimation”](https://people.bordeaux.inria.fr/pierre.delmoral/gordon-salmond-smith-1993.pdf).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.235" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.235.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.235.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.235.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.235.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p235" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p235.1" class="ltx_p">- Blom and Bar-Shalom, [“The Interacting Multiple Model Algorithm for Systems with Markovian Switching Coefficients”](https://doi.org/10.1109/9.1299).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.236" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.236.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.236.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.236.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.236.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p236" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p236.1" class="ltx_p">- Adams and MacKay, [“Bayesian Online Changepoint Detection”](https://arxiv.org/abs/0710.3742).</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.237" class="ltx_p" style="width:386.8pt;"><span id="A3.SS3.p2.pic1.2.237.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:386.8pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.237.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.237.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS3.p2.pic1.2.237.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:386.8pt;">
+<span id="A3.SS3.p2.pic1.p237" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p237.1" class="ltx_p">- Jonschkowski et al., [“Differentiable Particle Filters”](https://arxiv.org/abs/1805.11122).</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

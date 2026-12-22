@@ -1,0 +1,36 @@
+<svg id="A3.p4.pic1" class="ltx_picture" height="717.31" overflow="visible" version="1.1" viewbox="0 0 653.15 717.31" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,717.31) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#333333;" fill="#333333" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.21 L 0 715.1 C 0 716.32 0.99 717.31 2.21 717.31 L 650.94 717.31 C 652.16 717.31 653.15 716.32 653.15 715.1 L 653.15 2.21 C 653.15 0.99 652.16 0 650.94 0 L 2.21 0 C 0.99 0 0 0.99 0 2.21 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 2.21 L 0.83 695.48 L 652.32 695.48 L 652.32 2.21 C 652.32 1.45 651.7 0.83 650.94 0.83 L 2.21 0.83 C 1.45 0.83 0.83 1.45 0.83 2.21 Z" /></g><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 696.31 L 0.83 715.1 C 0.83 715.86 1.45 716.48 2.21 716.48 L 650.94 716.48 C 651.7 716.48 652.32 715.86 652.32 715.1 L 652.32 696.31 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 702.94)"><foreignobject style="--ltx-fo-width:39.57em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="547.54"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.57em;">
+<span id="A3.p4.pic1.1.1" class="ltx_p"><span id="A3.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Graded Entailment Judge</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 13.38)"><foreignobject style="--ltx-fo-width:43.34em;--ltx-fo-height:48.61em;--ltx-fo-depth:0.22em;font-size:10pt;" height="675.71" overflow="visible" transform="matrix(1 0 0 -1 0 672.64)" width="599.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.34em;">
+<span id="A3.p4.pic1.2.1" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are evaluating claim entailment for research-paper novelty analysis.
+</span></span>
+<span id="A3.p4.pic1.2.2" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Your task is to decide the level to which Claim 2 entails or covers Claim 1.
+<br class="ltx_break">The context blocks are only additional context. They are NOT the claims being evaluated directly.
+<br class="ltx_break">Evaluate entailment between Claim 2 and Claim 1.
+<br class="ltx_break">Use the 1-5 scale below.
+</span></span>
+<span id="A3.p4.pic1.2.3" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Entailment levels:
+<br class="ltx_break">1 = No entailment / unrelated. Claim 2 does not cover Claim 1.
+<br class="ltx_break">2 = Weak overlap. Claim 2 shares a topic with Claim 1 but does not really support the same contribution.
+<br class="ltx_break">3 = Partial entailment. Claim 2 covers part of Claim 1, but important method/result/resource details differ or are missing.
+<br class="ltx_break">4 = Strong entailment. Claim 2 mostly covers Claim 1, with only minor missing details or wording differences.
+<br class="ltx_break">5 = Full entailment. Claim 2 fully covers the substantive content of Claim 1.
+</span></span>
+<span id="A3.p4.pic1.2.4" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">When the claims assert numeric values: a prior claim anticipates a target only if it establishes the same kind of finding under comparable conditions. For performance/achievement claims on a shared benchmark and metric, a prior result at least as strong may fully entail the target. For measurements, effect sizes, estimates, or findings in different settings or populations, a different (even larger) prior number does NOT by itself entail the target — the direction, setting, or refined estimate may be exactly what is new.
+</span></span>
+<span id="A3.p4.pic1.2.5" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Claim 1 (target):
+<br class="ltx_break">&lt;target claim&gt;
+</span></span>
+<span id="A3.p4.pic1.2.6" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Additional context for Claim 1:
+<br class="ltx_break">Facet — attribute: &lt;attribute&gt;; value: &lt;value&gt;
+</span></span>
+<span id="A3.p4.pic1.2.7" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Claim 2 (prior work: &lt;prior title&gt;):
+<br class="ltx_break">&lt;prior claim&gt;
+</span></span>
+<span id="A3.p4.pic1.2.8" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Additional context for Claim 2:
+<br class="ltx_break">Facet — attribute: &lt;attribute&gt;; value: &lt;value&gt;
+</span></span>
+<span id="A3.p4.pic1.2.9" class="ltx_p ltx_align_left"><span id="A3.p4.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Output ONLY one integer: 1, 2, 3, 4, or 5.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

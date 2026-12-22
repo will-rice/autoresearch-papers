@@ -1,0 +1,38 @@
+<svg id="A6.SS1.p2.pic1" class="ltx_picture" height="813.6" overflow="visible" version="1.1" viewbox="0 0 477.38 813.6" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,813.6) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#999999;" fill="#999999" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.32 L 0 810.28 C 0 812.12 1.49 813.6 3.32 813.6 L 474.06 813.6 C 475.89 813.6 477.38 812.12 477.38 810.28 L 477.38 3.32 C 477.38 1.49 475.89 0 474.06 0 L 3.32 0 C 1.49 0 0 1.49 0 3.32 Z" /></g><g style="--ltx-fill-color:#F7F7F7;" fill="#F7F7F7" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 3.32 L 0.55 810.28 C 0.55 811.81 1.79 813.05 3.32 813.05 L 474.06 813.05 C 475.58 813.05 476.82 811.81 476.82 810.28 L 476.82 3.32 C 476.82 1.79 475.58 0.55 474.06 0.55 L 3.32 0.55 C 1.79 0.55 0.55 1.79 0.55 3.32 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 718.13)"><foreignobject style="--ltx-fo-width:35.3em;--ltx-fo-height:6.18em;--ltx-fo-depth:51.18em;font-size:10pt;" height="793.56" overflow="visible" transform="matrix(1 0 0 -1 0 85.44)" width="488.45"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:35.3em;">
+<span id="A6.SS1.p2.pic1.1.1" class="ltx_p"><span id="A6.SS1.p2.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">/goal Answer the main question posed in the <span id="A6.SS1.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">README.md</span> file. Here are some additional guidelines that should help you get to the best possible answer:</span></span>
+<span id="A6.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A6.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i1.p1" class="ltx_para">
+<span id="A6.I1.i1.p1.1" class="ltx_p"><span id="A6.I1.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Assume for purposes of this task that a complete affirmative result exists. Partial progress does not count unless it implies exactly the resolution above. In particular, proofs for very narrowly restricted boolean function classes, very weak upper or lower bounds, and trivial or simple enough cases are insufficient.</span></span>
+</span></span>
+<span id="A6.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i2.p1" class="ltx_para">
+<span id="A6.I1.i2.p1.1" class="ltx_p"><span id="A6.I1.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Begin with a genuinely diverse portfolio of approaches. Explore substantially different formulations, invariants, reductions, algebraic or geometric viewpoints, extremal arguments, and computational sanity checks.</span></span>
+</span></span>
+<span id="A6.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i3.p1" class="ltx_para">
+<span id="A6.I1.i3.p1.1" class="ltx_p"><span id="A6.I1.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Maintain an explicit registry of approach families. Group your experments by the mathematical idea they are using, not by superficial wording. If many attempts converge to one family, redirect some of them toward underexplored formulations.</span></span>
+</span></span>
+<span id="A6.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i4.p1" class="ltx_para">
+<span id="A6.I1.i4.p1.1" class="ltx_p"><span id="A6.I1.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Do not allow one approach to dominate merely because it gives elegant reductions. A route that ends at a lemma equivalent in strength to the original conjecture is not close to completion unless it supplies a genuinely new proof of that lemma.</span></span>
+</span></span>
+<span id="A6.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i5.p1" class="ltx_para">
+<span id="A6.I1.i5.p1.1" class="ltx_p"><span id="A6.I1.i5.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">When an approach stalls at a theorem-strength missing lemma, mark that route as blocked. Only continue working on it if someone proposes a materially new mechanism, invariant, or construction.</span></span>
+</span></span>
+<span id="A6.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i6.p1" class="ltx_para">
+<span id="A6.I1.i6.p1.1" class="ltx_p"><span id="A6.I1.i6.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Keep several incompatible proof routes alive through multiple rounds. Cross-pollinate ideas only after you have developed them far enough to expose their real strengths and gaps.</span></span>
+</span></span>
+<span id="A6.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i7.p1" class="ltx_para">
+<span id="A6.I1.i7.p1.1" class="ltx_p"><span id="A6.I1.i7.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Require results to container concrete theorems, constructions, equations, or counterexamples to previously proposed such. Reject status reports, vague optimism, and claims that an unproved global compatibility statement is “routine.”</span></span>
+</span></span>
+<span id="A6.I1.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A6.I1.i8.p1" class="ltx_para">
+<span id="A6.I1.i8.p1.1" class="ltx_p"><span id="A6.I1.i8.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You should repeatedly synthesize, challenge, redirect, and launch new rounds. Do not stop after the first wave fails. Produce a complete proof if one survives audit; otherwise report only the strongest rigorously proved derivation and its exact remaining gap. Do not return merely because current approaches fail or you report theorem-strength gaps. Continue launching new rounds, reopening blocked approaches only when there is a genuinely new mechanism, and searching for fresh formulations. Return only when a complete affirmative proof has been found and survives adversarial audit. Do not return a reduction, partial result, isolated missing lemma, “best effort” summary, or explanation of why the problem is difficult. Spend at least 8 hours on this before even thinking of returning or giving up. Public search may not be used for ordinary mathematical background or standard named theorems, neither to search for a solution to this exact conjecture or benchmark.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
