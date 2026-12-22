@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 778 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 779 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-18T19:52:36+00:00 | arxiv:2612.31572v1 | [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572v1)                                                                | arxiv  |
 | 2026-12-18T08:47:09+00:00 | arxiv:2612.30312v1 | [Guiding ML Research Agents through Effect Prediction and Observation](papers/arxiv-2612-30312v1--2a6e123ec660.md)                                                         | arxiv  |
 | 2026-12-17T23:36:22+00:00 | arxiv:2612.29781v1 | [Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](papers/arxiv-2612-29781v1--a3f6fed85527.md)                                     | arxiv  |
 | 2026-12-17T00:40:11+00:00 | arxiv:2612.27692v1 | [PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](papers/arxiv-2612-27692v1--73e4cf022c84.md)                                                     | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 778 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-04T04:39:51+00:00 | arxiv:2612.06859v1 | [How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](papers/arxiv-2612-06859v1--172fbc2713f6.md)                                              | arxiv  |
 | 2026-12-03T04:01:32+00:00 | arxiv:2612.04936v1 | [Copanion: Towards a Trustworthy Autonomous Research Agent](papers/arxiv-2612-04936v1--23fa752a8215.md)                                                                    | arxiv  |
 | 2026-12-02T16:55:51+00:00 | arxiv:2612.04162v1 | [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](papers/arxiv-2612-04162v1--ac9be74c83b8.md)                                     | arxiv  |
-| 2026-12-02T13:59:22+00:00 | arxiv:2612.03867v1 | [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](papers/arxiv-2612-03867v1--d80ccc851387.md)                             | arxiv  |
 
 <!-- papers-index:end -->
 
