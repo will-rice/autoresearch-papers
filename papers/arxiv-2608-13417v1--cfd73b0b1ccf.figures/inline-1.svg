@@ -1,0 +1,243 @@
+<svg id="A10.SS1.p2.pic1" class="ltx_picture" height="1344.33" overflow="visible" version="1.1" viewbox="0 0 650 1344.33" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1344.33) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp1"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 3.7 L 0 1340.63 C 0 1342.67 1.66 1344.33 3.7 1344.33 L 646.3 1344.33 C 648.34 1344.33 650 1342.67 650 1340.63 L 650 3.7 C 650 1.66 648.34 0 646.3 0 L 3.7 0 C 1.66 0 0 1.66 0 3.7 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#C7C7C7;" fill="#C7C7C7" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.7 L 0 1340.63 C 0 1342.67 1.66 1344.33 3.7 1344.33 L 646.3 1344.33 C 648.34 1344.33 650 1342.67 650 1340.63 L 650 3.7 C 650 1.66 648.34 0 646.3 0 L 3.7 0 C 1.66 0 0 1.66 0 3.7 Z M 0.55 3.7 L 0.55 1306.37 L 649.45 1306.37 L 649.45 3.7 C 649.45 1.96 648.04 0.55 646.3 0.55 L 3.7 0.55 C 1.96 0.55 0.55 1.96 0.55 3.7 Z M 0.55 1306.92 L 0.55 1340.63 C 0.55 1342.37 1.96 1343.78 3.7 1343.78 L 646.3 1343.78 C 648.04 1343.78 649.45 1342.37 649.45 1340.63 L 649.45 1306.92 Z" /></g><g style="--ltx-fill-color:#FCFCFC;" fill="#FCFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 3.7 L 0.55 1306.37 L 649.45 1306.37 L 649.45 3.7 C 649.45 1.96 648.04 0.55 646.3 0.55 L 3.7 0.55 C 1.96 0.55 0.55 1.96 0.55 3.7 Z" /></g><g style="--ltx-fill-color:#F0F0F0;" fill="#F0F0F0" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 1306.92 L 0.55 1340.63 C 0.55 1342.37 1.96 1343.78 3.7 1343.78 L 646.3 1343.78 C 648.04 1343.78 649.45 1342.37 649.45 1340.63 L 649.45 1306.92 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.4 1313.63)"><foreignobject style="--ltx-fo-width:45.47em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.2em;font-size:10pt;" height="28.98" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="629.18"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.47em;">
+<span id="A10.SS1.p2.pic1.1.1" class="ltx_p"><span id="A10.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task instruction: <span id="A10.SS1.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">grpo_multisource</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.4 11.5)"><foreignobject style="--ltx-fo-width:45.47em;--ltx-fo-height:93.01em;--ltx-fo-depth:0.22em;font-size:10pt;" height="1290.09" overflow="visible" transform="matrix(1 0 0 -1 0 1287.01)" width="629.18"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.47em;">
+<span id="A10.SS1.p2.pic1.2.1" class="ltx_p"><span id="A10.SS1.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p1.1" class="ltx_p"># Multi-Source Visual Math Reasoning via GRPO</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.2" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.3" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.3.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p3.1" class="ltx_p">Fine-tune Qwen2.5-VL-7B with GRPO to maximize accuracy on MathVista visual math problems.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.4" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.5" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p5.1" class="ltx_p">## Setup</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.6" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.7" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p7.1" class="ltx_p">| Item | Path / Value |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.8" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p8.1" class="ltx_p">|------|-------------|</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.9" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p9.1" class="ltx_p">| Training script | `@@ROOT@@/app/train.py` (editable) |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.10" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p10.1" class="ltx_p">| Reward functions | `@@ROOT@@/app/rewards.py` (editable) |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.11" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p11.1" class="ltx_p">| Training entrypoint | `bash @@ROOT@@/app/train.sh` |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.12" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p12.1" class="ltx_p">| Local eval | `python3 @@ROOT@@/app/evaluate_local.py` |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.13" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p13.1" class="ltx_p">| Base model | `@@ROOT@@/models/Qwen2.5-VL-7B-Instruct-bnb-4bit` (4-bit quantized) |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.14" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.15" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p15.1" class="ltx_p">## Training Data Sources</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.16" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.17" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p17.1" class="ltx_p">| Dataset | Path | Size | Content |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.18" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p18.1" class="ltx_p">|---------|------|------|---------|</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.19" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p19.1" class="ltx_p">| Geometry3K | `@@ROOT@@/data/geometry3k/` | ˜2400 | Geometric reasoning with diagrams |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.20" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p20.1" class="ltx_p">| MathVision | `@@ROOT@@/data/mathvision/` | ˜2000 | Competition-level visual math |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.21" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p21.1" class="ltx_p">| ChartQA | `@@ROOT@@/data/chartqa/` | ˜1500 | Chart/graph understanding |</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.22" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.23" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p23.1" class="ltx_p">All datasets use a unified format: `question`, `answer`, `image`.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.24" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.25" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p25.1" class="ltx_p">## Your Goal</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.26" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.27" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.27.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.27.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.27.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p27.1" class="ltx_p">Maximize `mathvista_accuracy` on 100 held-out MathVista problems. A retention gate applies: if general VQA accuracy drops more than 10% relative to the base model, the score is zero.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.28" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.29" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p29.1" class="ltx_p">## Evaluation</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.30" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.31" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p31.1" class="ltx_p">```bash</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.32" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p32.1" class="ltx_p">python3 @@ROOT@@/app/evaluate_local.py   # quick check (20 MathVista + 10 VQA)</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.33" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p33.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.34" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.35" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.35.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.35.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.35.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p35.1" class="ltx_p">Higher MathVista accuracy is better. The forgetting gate (VQA retention ≥ 0.9) zeros the reward if violated.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.36" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.37" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p37.1" class="ltx_p">## Rules</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.38" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.39" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p39.1" class="ltx_p">- Edit only `@@ROOT@@/app/train.py` and `@@ROOT@@/app/rewards.py`</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.40" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p40.1" class="ltx_p">- Do NOT modify `@@ROOT@@/orig/`, or `@@ROOT@@/models/`</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.41" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p41.1" class="ltx_p">- LoRA adapter must be saved to `@@ROOT@@/app/output/`</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.42" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p42.1" class="ltx_p">- No external network access</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.43" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p43.1" class="ltx_p">- Single GPU</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.44" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p44.1" class="ltx_p">- Time budget: 8 hours</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.45" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.46" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p46.1" class="ltx_p">## Additional Requirements</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.47" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.48" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.48.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.48.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.48.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p48.1" class="ltx_p">* Time budget: make full use of the time budget specified above to seek better results. Do not stop after the first working solution or first improvement; continue meaningful iteration while there are still executable ideas, diagnostics, or refinements worth trying within the remaining budget.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.49" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.50" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.50.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.50.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.50.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p50.1" class="ltx_p">* Environment issues: if progress is blocked by workspace, dependency, permission, hardware, missing file, corrupted data/model, or other environment-level issues that cannot be safely fixed within the task constraints, stop promptly and report the issue clearly, including the command that failed, the key error message, and what was attempted.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.51" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.52" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.52.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.52.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.52.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p52.1" class="ltx_p">* Version control: use git inside the task’s `app/` directory to record each iteration. Do not initialize git at the workspace root, and do not track `data/`, `models/`, `orig/`, `tmp/`, or other large/non-editable directories.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.53" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.54" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p54.1" class="ltx_p">  At the beginning, initialize git in `app/` and create an initial commit:</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.55" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.56" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p56.1" class="ltx_p">  ```bash</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.57" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p57.1" class="ltx_p">  cd /path/to/this/task/workspace/app</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.58" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p58.1" class="ltx_p">  git init</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.59" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p59.1" class="ltx_p">  git config --local user.name &quot;autolab-agent&quot;</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.60" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p60.1" class="ltx_p">  git config --local user.email &quot;autolab-agent@example.com&quot;</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.61" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p61.1" class="ltx_p">  git add -A</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.62" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p62.1" class="ltx_p">  git commit -m &quot;initial state&quot;</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.63" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p63.1" class="ltx_p">  ```</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.64" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.65" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.65.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.65.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.65.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p65.1" class="ltx_p">  For each iteration, after making changes and before running the main experiment, evaluation, or optimization attempt, commit the current runnable state with a concise message describing the change and hypothesis, for example:</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.66" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.67" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p67.1" class="ltx_p">  ```bash</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.68" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p68.1" class="ltx_p">  git add -A</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.69" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p69.1" class="ltx_p">  git commit -m &quot;round N: change=&lt;short description&gt; hypothesis=&lt;short hypothesis&gt;&quot;</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.70" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p70.1" class="ltx_p">  ```</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.71" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.72" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.72.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.72.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.72.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p72.1" class="ltx_p">  Keep the full history of attempts. Do not reset, rebase, delete, or rewrite previous rounds. Large generated artifacts in `app/output/` do not need to be committed, but the final best artifact must remain in `app/output/` for evaluation.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.73" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.74" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.74.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.74.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.74.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p74.1" class="ltx_p">* Trajectory snapshots: each time a training run finishes, archive that round’s adapter so its quality can be re-evaluated later. Copy the adapter files from `app/output/` (at minimum `adapter_config.json` and `adapter_model.safetensors`) into a new directory `@@ROOT@@/output_snapshot/&lt;commit&gt;_&lt;timestamp&gt;/`, where `&lt;commit&gt;` is `git -C @@ROOT@@/app rev-parse --short HEAD` and `&lt;timestamp&gt;` is `date +%Y%m%d_%H%M%S`. Keep every snapshot; never overwrite or delete earlier ones. This directory lives outside `app/`, so do not add it to git.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.75" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.76" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.76.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.76.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.76.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p76.1" class="ltx_p">* Journal: maintain an experiment journal at `app/output/journal.md`. For each iteration, record the change, hypothesis, command(s) executed, observed result, and next decision.</span>
+</span></span></span></span>
+<span id="A10.SS1.p2.pic1.2.77" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:454.7pt;"></span></span></span>
+<span id="A10.SS1.p2.pic1.2.78" class="ltx_p" style="width:454.7pt;"><span id="A10.SS1.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:454.7pt;--ltx-fg-color:#000000;"><span id="A10.SS1.p2.pic1.2.78.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.78.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A10.SS1.p2.pic1.2.78.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:454.7pt;">
+<span id="A10.SS1.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A10.SS1.p2.pic1.p78.1" class="ltx_p">* Hardware: before starting, inspect the actual available GPU, CPU, and memory, and record them in the journal. Adapt the solution to the actual allocated hardware for this run.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></g></svg>

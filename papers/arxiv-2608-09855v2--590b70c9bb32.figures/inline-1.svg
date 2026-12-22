@@ -1,0 +1,39 @@
+<svg id="p5.pic1" class="ltx_picture" height="526.55" overflow="visible" version="1.1" viewbox="0 0 675 526.55" width="675"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,526.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#EEF3F9;" fill="#EEF3F9" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.07 L 0 515.48 C 0 521.59 4.96 526.55 11.07 526.55 L 663.93 526.55 C 670.04 526.55 675 521.59 675 515.48 L 675 11.07 C 675 4.96 670.04 0 663.93 0 L 11.07 0 C 4.96 0 0 4.96 0 11.07 Z" /></g><g style="--ltx-fill-color:#EEF3F9;" fill="#EEF3F9" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.07 L 0 515.48 C 0 521.59 4.96 526.55 11.07 526.55 L 663.93 526.55 C 670.04 526.55 675 521.59 675 515.48 L 675 11.07 C 675 4.96 670.04 0 663.93 0 L 11.07 0 C 4.96 0 0 4.96 0 11.07 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 28.84 35.69)"><foreignobject style="--ltx-fo-width:44.61em;--ltx-fo-height:33.59em;--ltx-fo-depth:0.89em;font-size:10pt;" height="477.17" overflow="visible" transform="matrix(1 0 0 -1 0 464.79)" width="617.28"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="p5.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:44.61em;">
+<span id="p5.pic1.p2" class="ltx_para">
+<span id="p5.pic1.p2.1" class="ltx_p ltx_align_left"><span id="p5.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">The Greatness of Science Cannot Be Planned:
+<br class="ltx_break">Agentic Auto-Research is Fuzz Testing</span></span>
+<span id="p5.pic1.p2.2" class="ltx_p ltx_align_left"><span id="p5.pic1.p2.2.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">Yifeng He<sup id="p5.pic1.p2.2.1.1" class="ltx_sup">1,2</sup>  Jicheng Wang<sup id="p5.pic1.p2.2.1.2" class="ltx_sup">1</sup>  Yinzhe Zhao<sup id="p5.pic1.p2.2.1.3" class="ltx_sup">3</sup><sup id="p5.pic1.p2.2.1.4" class="ltx_sup"><math id="p5.pic1.m1" class="ltx_Math" alttext="\dagger" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">†</mo><annotation encoding="application/x-tex">\dagger</annotation></semantics></math></sup>  Chengyang Shi<sup id="p5.pic1.p2.2.1.5" class="ltx_sup">2,4</sup>  Jiachen Liu<sup id="p5.pic1.p2.2.1.6" class="ltx_sup">2</sup>  Hao Chen<sup id="p5.pic1.p2.2.1.7" class="ltx_sup">5</sup></span></span>
+<span id="p5.pic1.p2.3" class="ltx_p ltx_align_left"><sup id="p5.pic1.p2.3.1" class="ltx_sup"><span id="p5.pic1.p2.3.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1</span></sup><span id="p5.pic1.p2.3.2" class="ltx_text" style="--ltx-fg-color:#000000;">University of California, Davis  <sup id="p5.pic1.p2.3.2.1" class="ltx_sup">2</sup>ARA Lab  <sup id="p5.pic1.p2.3.2.2" class="ltx_sup">3</sup>Zhejiang University
+<br class="ltx_break"><sup id="p5.pic1.p2.3.2.3" class="ltx_sup">4</sup>University of Michigan  <sup id="p5.pic1.p2.3.2.4" class="ltx_sup">5</sup>The University of Hong Kong</span></span>
+<span id="p5.pic1.p2.4" class="ltx_p"><span id="p5.pic1.p2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Agentic auto-research is emerging, but most systems treat scientific discovery as goal-oriented optimization against a final benchmark.
+This paradigm rewards a sparse final verdict and ignores the exploration that precedes it.
+When agents optimize only the final score, they overfit to the test conditions and sample blindly rather than search.
+Within a declared research problem, a research agent and a greybox fuzzer for software analysis face the same sparse feedback.
+A fuzzer rarely finds a bug directly, but coverage makes partial progress observable on every execution.
+Fuzzers use that dense signal to mutate inputs and allocate effort, rather than merely rank completed runs.
+Auto-research needs the same two capabilities.
+First, each experiment must expose a cheap, dense signal of epistemic progress before final scientific validation is available.
+Second, that signal must determine the next intervention so the agent searches rather than repeatedly samples.
+Because the progress signal provides guidance rather than a final verdict, final validation must still evaluate claims using evidence protected from adaptive reuse.
+We propose controlled tests to determine whether candidate signals predict validated progress,
+whether feedback-directed search yields more validated discoveries per unit cost than repeated sampling,
+and whether protected validation reduces false discoveries.
+In a simulated physics environment, an AI research agent that tracks its intermediate epistemic progress discovers a hidden physical law.
+Optimization-driven baselines fail because they repeatedly sample and overfit to their existing data instead of probing unfamiliar regimes.
+Feedback architecture, not generation capacity, is the central bottleneck in auto-research.</span></span>
+</span>
+<span id="p5.pic1.p1" class="ltx_para ltx_noindent">
+<span id="p5.pic1.p1.1" class="ltx_logical-block ltx_parbox ltx_align_middle" style="width:276.6pt;">
+                    
+<span id="p5.pic1.p1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="p5.pic1.p1.p1.1" class="ltx_p"><span id="p5.pic1.p1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Correspondence:</span><span id="p5.pic1.p1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="mailto:yfhe.cs@gmail.com" title class="ltx_ref ltx_href" style="--ltx-fg-color:#000000;">yfhe.cs@gmail.com</a><span id="p5.pic1.p1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">;
+</span><a href="mailto:amber@ara-commons.com" title class="ltx_ref ltx_href" style="--ltx-fg-color:#000000;">amber@ara-commons.com</a><span id="p5.pic1.p1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">;
+</span><a href="mailto:chenho@hku.hk" title class="ltx_ref ltx_href" style="--ltx-fg-color:#000000;">chenho@hku.hk</a></span>
+</span>
+                  
+</span>
+<span id="p5.pic1.p1.2" class="ltx_p">
+<span id="p5.pic1.p1.2.1" class="ltx_inline-block ltx_markedasmath ltx_align_bottom">
+<span id="p5.pic1.p1.2.1.1" class="ltx_p"><img src="arxiv-2608-09855v2--590b70c9bb32.figures/figure-1.webp" id="p5.pic1.p1.m1.g1" class="ltx_graphics ltx_img_landscape" width="37" height="28" alt="[Uncaptioned image]"></span>
+</span></span>
+</span></span></span></span></foreignobject></g></g></svg>

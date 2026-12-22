@@ -1,0 +1,179 @@
+<svg id="A3.SS3.p2.pic1" class="ltx_picture" height="1462.66" overflow="visible" version="1.1" viewbox="0 0 653.15 1462.66" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1462.66) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1456.76 C 0 1460.02 2.64 1462.66 5.91 1462.66 L 647.24 1462.66 C 650.51 1462.66 653.15 1460.02 653.15 1456.76 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1438.55 L 651.18 1438.55 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.21 1447.15)"><foreignobject style="--ltx-fo-width:39.26em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="543.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.26em;">
+<span id="A3.SS3.p2.pic1.1.1" class="ltx_p"><span id="A3.SS3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Phase 2: Forest Signal Aggregation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.21 16.9)"><foreignobject style="--ltx-fo-width:45.15em;--ltx-fo-height:101.86em;--ltx-fo-depth:0.19em;font-size:10pt;" height="1412.12" overflow="visible" transform="matrix(1 0 0 -1 0 1409.43)" width="624.75"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.15em;">
+<span id="A3.SS3.p2.pic1.2.1" class="ltx_p"><span id="A3.SS3.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are scanning a FOREST of paper evolution trees to find FUTURE
+research directions.</span></span>
+<span id="A3.SS3.p2.pic1.2.2" class="ltx_p"><span id="A3.SS3.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Topic area:<span id="A3.SS3.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> <span id="A3.SS3.p2.pic1.2.2.1.1.1" class="ltx_text ltx_font_typewriter">{topic}</span> 
+<br class="ltx_break"></span>Forest size:<span id="A3.SS3.p2.pic1.2.2.1.2" class="ltx_text ltx_font_medium"> <span id="A3.SS3.p2.pic1.2.2.1.2.1" class="ltx_text ltx_font_typewriter">{n_trees}</span> independent paper-trees.</span></span></span>
+<span id="A3.SS3.p2.pic1.2.3" class="ltx_p"><span id="A3.SS3.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Per-tree signal pack]<span id="A3.SS3.p2.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> <span id="A3.SS3.p2.pic1.2.3.1.1.1" class="ltx_text ltx_font_typewriter">{forest_text}</span>
+— residual gaps, shared cross-branch gaps, recent edge actions,
+action distribution, <span id="A3.SS3.p2.pic1.2.3.1.1.2" class="ltx_text ltx_font_typewriter">frontier_solves</span>,
+<span id="A3.SS3.p2.pic1.2.3.1.1.3" class="ltx_text ltx_font_typewriter">competing_frontiers</span>, composite-signal flags.</span></span></span>
+<span id="A3.SS3.p2.pic1.2.4" class="ltx_p"><span id="A3.SS3.p2.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Convergent patterns can manifest at TWO levels:</span></span>
+<span id="A3.I5" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.p1" class="ltx_para">
+<span id="A3.I5.i1.p1.1" class="ltx_p"><span id="A3.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">cross-TREE</span><span id="A3.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the same pattern recurs across </span><math id="A3.I5.i1.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I5.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">
+trees (only when </span><span id="A3.I5.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n_trees</span><span id="A3.I5.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A3.I5.i1.p1.m2" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I5.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A3.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i2.p1" class="ltx_para">
+<span id="A3.I5.i2.p1.1" class="ltx_p"><span id="A3.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">cross-BRANCH</span><span id="A3.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: within ONE tree, the same pattern
+recurs across </span><math id="A3.I5.i2.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I5.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> evolution branches.</span></span>
+</span></span>
+</span>
+<span id="A3.SS3.p2.pic1.2.5" class="ltx_p"><span id="A3.SS3.p2.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Both levels are first-class evidence.</span></span>
+<span id="A3.SS3.p2.pic1.2.6" class="ltx_p"><span id="A3.SS3.p2.pic1.2.6.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Run FOUR signal scans, in order:<span id="A3.SS3.p2.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I6" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A3.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A3.I6.i1.p1" class="ltx_para">
+<span id="A3.I6.i1.p1.1" class="ltx_p"><span id="A3.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">convergent_gap</span><span id="A3.I6.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — a residual gap recurring across
+</span><math id="A3.I6.i1.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I6.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> evidence units.</span></span>
+</span></span>
+<span id="A3.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A3.I6.i2.p1" class="ltx_para">
+<span id="A3.I6.i2.p1.1" class="ltx_p"><span id="A3.I6.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">convergent_action</span><span id="A3.I6.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — </span><math id="A3.I6.i2.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I6.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> evidence units’
+recent actions point in the same direction (the field’s
+collective trajectory; the next bottleneck is the implied
+problem after this trajectory completes).</span></span>
+</span></span>
+<span id="A3.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A3.I6.i3.p1" class="ltx_para">
+<span id="A3.I6.i3.p1.1" class="ltx_p"><span id="A3.I6.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">bridge</span><span id="A3.I6.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — one unit’s </span><span id="A3.I6.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">frontier_solves</span><span id="A3.I6.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+matches another unit’s </span><span id="A3.I6.i3.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">residual_gap</span><span id="A3.I6.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> (cross-tree
+OR cross-branch).</span></span>
+</span></span>
+<span id="A3.I6.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A3.I6.i4.p1" class="ltx_para">
+<span id="A3.I6.i4.p1.1" class="ltx_p"><span id="A3.I6.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">frontier_race</span><span id="A3.I6.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> — </span><math id="A3.I6.i4.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I6.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> frontiers are recent
+(</span><math id="A3.I6.i4.p1.m2" class="ltx_Math" alttext="\sim" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∼</mo><annotation encoding="application/x-tex">\sim</annotation></semantics></math><span id="A3.I6.i4.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">2 yr), small </span><span id="A3.I6.i4.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">depth_to_oldest</span><span id="A3.I6.i4.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">, and list
+</span><span id="A3.I6.i4.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">competing_frontiers</span><span id="A3.I6.i4.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+<span id="A3.SS3.p2.pic1.2.7" class="ltx_p"><span id="A3.SS3.p2.pic1.2.7.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Absolute rules:<span id="A3.SS3.p2.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I7" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I7.i1.p1" class="ltx_para">
+<span id="A3.I7.i1.p1.1" class="ltx_p"><span id="A3.I7.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each direction MUST cite </span><math id="A3.I7.i1.p1.m1" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I7.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> evidence units. Use
+</span><span id="A3.I7.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">evidence_branch_ids</span><span id="A3.I7.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> (intra-tree) OR
+</span><span id="A3.I7.i1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">evidence_tree_ids</span><span id="A3.I7.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> (cross-tree). At least ONE
+array must contain </span><math id="A3.I7.i1.p1.m2" class="ltx_Math" alttext="\geq 2" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">\geq 2</annotation></semantics></math><span id="A3.I7.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;"> entries. EXCEPTION:
+</span><span id="A3.I7.i1.p1.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">frontier_race</span><span id="A3.I7.i1.p1.1.9" class="ltx_text" style="--ltx-fg-color:#000000;"> may degrade to a single unit (low
+priority).</span></span>
+</span></span>
+<span id="A3.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I7.i2.p1" class="ltx_para">
+<span id="A3.I7.i2.p1.1" class="ltx_p"><span id="A3.I7.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">NON-OBVIOUSNESS GATE: reject any direction whose mechanism
+reduces to a textbook composition of two well-known methods.
+Name the prior method the obvious composition collapses
+onto, and name the structural property your direction
+targets that the composition cannot deliver.</span></span>
+</span></span>
+<span id="A3.I7.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I7.i3.p1" class="ltx_para">
+<span id="A3.I7.i3.p1.1" class="ltx_p"><span id="A3.I7.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Reject directions whose contribution is a benchmark,
+taxonomy, dataset release, or empirical study; the output
+must be a METHOD paper.</span></span>
+</span></span>
+</span>
+<span id="A3.SS3.p2.pic1.2.8" class="ltx_p"><span id="A3.SS3.p2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output ONLY valid JSON:</span></span>
+<span id="A3.SS3.p2.pic1.2.9" class="ltx_p"><span id="A3.SS3.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p1.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.10" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p2.1" class="ltx_p">  &quot;directions&quot;: [{</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.11" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p3.1" class="ltx_p">    &quot;direction_id&quot;:         &quot;d_1&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.12" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p4.1" class="ltx_p">    &quot;type&quot;:                 &quot;convergent_gap |</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.13" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p5.1" class="ltx_p">                             convergent_action |</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.14" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p6.1" class="ltx_p">                             bridge | frontier_race&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.15" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p7.1" class="ltx_p">    &quot;priority&quot;:             0.0,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.16" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p8.1" class="ltx_p">    &quot;title&quot;:                &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.17" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p9.1" class="ltx_p">    &quot;rationale&quot;:            &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.18" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p10.1" class="ltx_p">    &quot;evidence_tree_ids&quot;:    [&quot;...&quot;],</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.19" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p11.1" class="ltx_p">    &quot;evidence_branch_ids&quot;:  [&quot;...&quot;],</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.20" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p12.1" class="ltx_p">    &quot;non_obvious_property&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.21" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p13.1" class="ltx_p">    /* type-specific fields:</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.22" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p14.1" class="ltx_p">       convergent_gap    -&gt; meta_gap,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.23" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p15.1" class="ltx_p">                            shared_mechanism</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.24" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p16.1" class="ltx_p">       convergent_action -&gt; trend, trend_endpoint,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.25" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p17.1" class="ltx_p">                            implied_next_problem</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.26" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p18.1" class="ltx_p">       bridge            -&gt; source_*, target_*,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.27" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p19.1" class="ltx_p">                            what_to_transfer</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.28" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p20.1" class="ltx_p">       frontier_race     -&gt; active_battle,</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.29" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p21.1" class="ltx_p">                            common_failure_mode</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.30" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p22.1" class="ltx_p">    */</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.31" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p23.1" class="ltx_p">  }]</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.32" class="ltx_p" style="width:451.5pt;"><span id="A3.SS3.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A3.SS3.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A3.SS3.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.SS3.p2.pic1.p24.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A3.SS3.p2.pic1.2.33" class="ltx_p"><span id="A3.SS3.p2.pic1.2.33.1" class="ltx_text" style="--ltx-fg-color:#000000;">Aim for 3–8 directions, sorted by priority.</span></span>
+</span></span></span></foreignobject></g></g></svg>

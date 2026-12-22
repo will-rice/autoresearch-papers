@@ -1,0 +1,134 @@
+<svg id="A6.SS1.p2.pic1" class="ltx_picture" height="986.71" overflow="visible" version="1.1" viewbox="0 0 653.15 986.71" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,986.71) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 980.8 C 0 984.06 2.64 986.71 5.91 986.71 L 647.24 986.71 C 650.51 986.71 653.15 984.06 653.15 980.8 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 961.06 L 651.18 961.06 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.21 970.42)"><foreignobject style="--ltx-fo-width:39.26em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="543.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.26em;">
+<span id="A6.SS1.p2.pic1.1.1" class="ltx_p"><span id="A6.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Path Analysis (per tree)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.21 17.67)"><foreignobject style="--ltx-fo-width:43em;--ltx-fo-height:67.3em;--ltx-fo-depth:0.25em;font-size:10pt;" height="934.62" overflow="visible" transform="matrix(1 0 0 -1 0 931.16)" width="595"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43em;">
+<span id="A6.SS1.p2.pic1.2.1" class="ltx_p"><span id="A6.SS1.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a research evolution analysis expert performing path-level
+reasoning on an evolution tree.</span></span>
+<span id="A6.SS1.p2.pic1.2.2" class="ltx_p"><span id="A6.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Topic:<span id="A6.SS1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> <span id="A6.SS1.p2.pic1.2.2.1.1.1" class="ltx_text ltx_font_typewriter">{topic}</span> 
+<br class="ltx_break"></span>Frontier paper (depth=0):<span id="A6.SS1.p2.pic1.2.2.1.2" class="ltx_text ltx_font_medium"> <span id="A6.SS1.p2.pic1.2.2.1.2.1" class="ltx_text ltx_font_typewriter">{frontier_title}</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.3" class="ltx_p"><span id="A6.SS1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Tree Structure]<span id="A6.SS1.p2.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> <span id="A6.SS1.p2.pic1.2.3.1.1.1" class="ltx_text ltx_font_typewriter">{trajectory_ascii}</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.4" class="ltx_p"><span id="A6.SS1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Evolution Paths]<span id="A6.SS1.p2.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> each path: ancestor <math id="A6.SS1.p2.pic1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math> frontier, with
+its evolution action, trigger gap, mechanism change, frontier
+limitation, and ancestor chain. <span id="A6.SS1.p2.pic1.2.4.1.1.1" class="ltx_text ltx_font_typewriter">{paths}</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.5" class="ltx_p"><span id="A6.SS1.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Cross-Path Join View]<span id="A6.SS1.p2.pic1.2.5.1.1" class="ltx_text ltx_font_medium"> all mainline parents of <math id="A6.SS1.p2.pic1.m2" class="ltx_Math" alttext="r" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> laid
+out side-by-side, with each branch’s contribution, the assumption <math id="A6.SS1.p2.pic1.m3" class="ltx_Math" alttext="r" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+inherited from it without challenging (<span id="A6.SS1.p2.pic1.2.5.1.1.1" class="ltx_text ltx_font_typewriter">what_persists</span>), and
+the residual gap EvoTrace already identified. <span id="A6.SS1.p2.pic1.2.5.1.1.2" class="ltx_text ltx_font_typewriter">{join_block_text}</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.6" class="ltx_p"><span id="A6.SS1.p2.pic1.2.6.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Task:<span id="A6.SS1.p2.pic1.2.6.1.1" class="ltx_text ltx_font_upright"> For each path, identify the gap that persisted across
+generations without being fully resolved; then, using the join view,
+identify gaps that remain unresolved across MULTIPLE branches.</span></span></span>
+<span id="A6.SS1.p2.pic1.2.7" class="ltx_p"><span id="A6.SS1.p2.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Structural-gap requirements]<span id="A6.SS1.p2.pic1.2.7.1.1" class="ltx_text ltx_font_medium">
+Every gap MUST (i) name an unestablished structural property
+(an invariant, identifiability condition, closure rule, <math id="A6.SS1.p2.pic1.m4" class="ltx_Math" alttext="\ldots" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">…</mi><annotation encoding="application/x-tex">\ldots</annotation></semantics></math>),
+(ii) name the ancestor assumption that blocks the property,
+(iii) explain why <math id="A6.SS1.p2.pic1.m5" class="ltx_Math" alttext="r" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>’s evolution step did not close it.
+Forbidden phrasings (rejected): <em id="A6.SS1.p2.pic1.2.7.1.1.1" class="ltx_emph ltx_font_italic">lack of X</em>, <em id="A6.SS1.p2.pic1.2.7.1.1.2" class="ltx_emph ltx_font_italic">no X is provided</em>,
+<em id="A6.SS1.p2.pic1.2.7.1.1.3" class="ltx_emph ltx_font_italic">does not handle X</em>, verbatim copies of any node’s limitation field,
+or pure scope statements. Each gap text <math id="A6.SS1.p2.pic1.m6" class="ltx_Math" alttext="\geq 40" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≥</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">40</mn></mrow><annotation encoding="application/x-tex">\geq 40</annotation></semantics></math> characters.</span></span></span>
+<span id="A6.SS1.p2.pic1.2.8" class="ltx_p"><span id="A6.SS1.p2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output ONLY valid JSON:</span></span>
+<span id="A6.SS1.p2.pic1.2.9" class="ltx_p"><span id="A6.SS1.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p1.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.10" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p2.1" class="ltx_p">  &quot;paths&quot;: [</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.11" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p3.1" class="ltx_p">    {</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.12" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p4.1" class="ltx_p">      &quot;path_nodes&quot;: [&quot;&lt;ancestor&gt;&quot;, &quot;&lt;frontier&gt;&quot;],</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.13" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p5.1" class="ltx_p">      &quot;persistent_gap&quot;: {</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.14" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p6.1" class="ltx_p">        &quot;gap_text&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.15" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p7.1" class="ltx_p">        &quot;structural_property_name&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.16" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p8.1" class="ltx_p">        &quot;ancestor_assumption_blocking_it&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.17" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p9.1" class="ltx_p">        &quot;why_evolution_did_not_close_it&quot;: &quot;...&quot;</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.18" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p10.1" class="ltx_p">      },</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.19" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p11.1" class="ltx_p">      &quot;why_not_resolved&quot;: &quot;...&quot;</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.20" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p12.1" class="ltx_p">    }</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.21" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p13.1" class="ltx_p">  ],</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.22" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p14.1" class="ltx_p">  &quot;cross_path_join&quot;: {</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.23" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p15.1" class="ltx_p">    &quot;branches_covered&quot;: [&quot;A: ...&quot;, &quot;B: ...&quot;],</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.24" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p16.1" class="ltx_p">    &quot;shared_residual_gaps&quot;: [</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.25" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p17.1" class="ltx_p">      {</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.26" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p18.1" class="ltx_p">        &quot;gap_text&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.27" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p19.1" class="ltx_p">        &quot;structural_property_name&quot;: &quot;...&quot;,</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.28" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p20.1" class="ltx_p">        &quot;branches_affected&quot;: [&quot;A&quot;,&quot;B&quot;],</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.29" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p21.1" class="ltx_p">        &quot;common_assumption&quot;: &quot;...&quot;</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.30" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p22.1" class="ltx_p">      }</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.31" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p23.1" class="ltx_p">    ],</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.32" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p24.1" class="ltx_p">    &quot;branch_complementarity&quot;: &quot;...&quot;</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.33" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p25.1" class="ltx_p">  }</span>
+</span></span></span></span>
+<span id="A6.SS1.p2.pic1.2.34" class="ltx_p" style="width:451.5pt;"><span id="A6.SS1.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:451.5pt;--ltx-fg-color:#000000;"><span id="A6.SS1.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:451.5pt;">
+<span id="A6.SS1.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A6.SS1.p2.pic1.p26.1" class="ltx_p">}</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
