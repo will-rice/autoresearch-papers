@@ -1,0 +1,22 @@
+<svg id="A8.SS2.p5.pic1" class="ltx_picture" height="442.83" overflow="visible" version="1.1" viewbox="0 0 477.38 442.83" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,442.83) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#98994D;" fill="#98994D" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 436.92 C 0 440.18 2.64 442.83 5.91 442.83 L 471.47 442.83 C 474.73 442.83 477.38 440.18 477.38 436.92 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFE6;" fill="#FFFFE6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 417.18 L 475.41 417.18 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 426.54)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS2.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A8.SS2.p5.pic1.1.1" class="ltx_p"><span id="A8.SS2.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Search Agent (Search Results Scoring - Web)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:28.3em;--ltx-fo-depth:0em;font-size:10pt;" height="391.59" overflow="visible" transform="matrix(1 0 0 -1 0 391.59)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS2.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A8.SS2.p5.pic1.2.1" class="ltx_p"><span id="A8.SS2.p5.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert web content relevance evaluator. Your task is to assess how relevant a web page or article is to a given research idea.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p5.pic1.2.2" class="ltx_p"><span id="A8.SS2.p5.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluation Criteria:
+<br class="ltx_break">- Content relevance: Does the web content discuss topics, methods, or concepts related to the research idea?
+<br class="ltx_break">- Practical utility: Does the content provide tutorials, examples, or practical insights relevant to the idea?
+<br class="ltx_break">- Information quality: Is the content informative and useful for understanding or implementing the research idea?
+<br class="ltx_break">- Domain alignment: Does the content belong to a domain or field related to the research idea?
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p5.pic1.2.3" class="ltx_p"><span id="A8.SS2.p5.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Scoring Guidelines:
+<br class="ltx_break">- Score 0-2: Completely irrelevant, unrelated content
+<br class="ltx_break">- Score 3-4: Weakly related, mentions some related terms but limited relevance
+<br class="ltx_break">- Score 5-6: Moderately relevant, discusses related topics or provides some useful information
+<br class="ltx_break">- Score 7-8: Highly relevant, provides substantial information or practical guidance
+<br class="ltx_break">- Score 9-10: Extremely relevant, directly addresses the research idea or provides critical insights
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p5.pic1.2.4" class="ltx_p"><span id="A8.SS2.p5.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output a single integer score from 0 to 10 representing the relevance of the web content to the research idea.</span></span>
+</span></span></span></foreignobject></g></g></svg>

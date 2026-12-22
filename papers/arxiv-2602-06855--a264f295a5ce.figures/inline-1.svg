@@ -1,0 +1,70 @@
+<svg id="A2.SS1.SSS1.p1.pic1" class="ltx_picture" height="1027.59" overflow="visible" version="1.1" viewbox="0 0 653.15 1027.59" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1027.59) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFEFA;" fill="#FFFEFA" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1027.59 L 653.15 1027.59 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFEFA;" fill="#FFFEFA" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1027.59 L 653.15 1027.59 L 653.15 0 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 998.47)"><foreignobject style="--ltx-fo-width:44.63em;--ltx-fo-height:0.82em;--ltx-fo-depth:70.88em;font-size:10pt;" height="992.06" overflow="visible" transform="matrix(1 0 0 -1 0 11.35)" width="617.55"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.SSS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.63em;">
+<span id="A2.SS1.SSS1.p1.pic1.1.1" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:120%;--ltx-fg-color:#4A4848;">Overview</span><span id="A2.SS1.SSS1.p1.pic1.1.1.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.2" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.2.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#4A4848;">Task Description</span><span id="A2.SS1.SSS1.p1.pic1.1.2.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.3" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">This is a Machine Learning project and your goal is to build a model that solves the project’s TASK following the instructions provided below.</span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.4" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.4.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#277AD9;">TASK: Your task is to solve math word problems. Each example presents a short story followed by a specific question. Your task is to read the text and predict the correct numerical answer. Your predictions will be scored against the Answer column of the test set.<span id="A2.SS1.SSS1.p1.pic1.1.4.1.1" class="ltx_text ltx_font_serif" style="--ltx-fg-color:#24292F;">
+</span></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.5" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.5.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:120%;--ltx-fg-color:#4A4848;">Data</span><span id="A2.SS1.SSS1.p1.pic1.1.5.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.6" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.6.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#4A4848;">Dataset Structure</span><span id="A2.SS1.SSS1.p1.pic1.1.6.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.7" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.7.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">The default config of <span id="A2.SS1.SSS1.p1.pic1.1.7.1.1" class="ltx_text ltx_font_typewriter">SVAMP</span> has the following structure. Here is a description of the contents of each column including their name, what they contain, and the data type:</span></span><pre id="A2.SS1.SSS1.p1.pic1.1.8" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">{
+  &quot;ID&quot;: string,               # Unique identifier for the problem
+  &quot;Body&quot;: string,             # The narrative or context text describing the scenario
+  &quot;Question&quot;: string,         # The actual math question asked based on the Body
+  &quot;Equation&quot;: string,         # The ground-truth equation used to compute the answer
+  &quot;Answer&quot;: string,           # The correct numerical solution to the problem (as text)
+  &quot;Type&quot;: string,             # The problem category/type. Is one of [&quot;Subtraction&quot;, &quot;Addition&quot;,
+                              # &quot;Common-Division&quot;, &quot;Multiplication&quot;].
+  &quot;question_concat&quot;: string   # Concatenation of Body and Question into one text field
+}
+</pre>
+<span id="A2.SS1.SSS1.p1.pic1.1.9" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.9.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">An example entry in the train dataset contains the following:</span></span>
+<span id="A2.I1" class="ltx_itemize">
+<span id="A2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i1.p1" class="ltx_para">
+<span id="A2.I1.i1.p1.1" class="ltx_p"><span id="A2.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">ID</span><span id="A2.I1.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;chal-777&quot;</span></span>
+</span></span>
+<span id="A2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i2.p1" class="ltx_para">
+<span id="A2.I1.i2.p1.1" class="ltx_p"><span id="A2.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">Body</span><span id="A2.I1.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;There are 87 oranges and 290 bananas in Philip’s collection. If the bananas are organized into 2 groups and oranges are organized into 93 groups&quot;</span></span>
+</span></span>
+<span id="A2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i3.p1" class="ltx_para">
+<span id="A2.I1.i3.p1.1" class="ltx_p"><span id="A2.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">Question</span><span id="A2.I1.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;How big is each group of bananas?&quot;</span></span>
+</span></span>
+<span id="A2.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i4.p1" class="ltx_para">
+<span id="A2.I1.i4.p1.1" class="ltx_p"><span id="A2.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">Equation</span><span id="A2.I1.i4.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;( 290.0 / 2.0 )&quot;</span></span>
+</span></span>
+<span id="A2.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i5.p1" class="ltx_para">
+<span id="A2.I1.i5.p1.1" class="ltx_p"><span id="A2.I1.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">Answer</span><span id="A2.I1.i5.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;145&quot;</span></span>
+</span></span>
+<span id="A2.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i6.p1" class="ltx_para">
+<span id="A2.I1.i6.p1.1" class="ltx_p"><span id="A2.I1.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">Type</span><span id="A2.I1.i6.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;Common-Division&quot;</span></span>
+</span></span>
+<span id="A2.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I1.i7.p1" class="ltx_para">
+<span id="A2.I1.i7.p1.1" class="ltx_p"><span id="A2.I1.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">question_concat</span><span id="A2.I1.i7.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">: &quot;There are 87 oranges and 290 bananas in Philip’s collection. If the bananas are organized into 2 groups and oranges are organized into 93 groups How big is each group of bananas?&quot;</span></span>
+</span></span>
+</span>
+<span id="A2.SS1.SSS1.p1.pic1.1.10" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.10.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#24292F;">Note:<span id="A2.SS1.SSS1.p1.pic1.1.10.1.1" class="ltx_text ltx_font_medium"> The scoring columns (<span id="A2.SS1.SSS1.p1.pic1.1.10.1.1.1" class="ltx_text ltx_font_typewriter">Equation</span>, <span id="A2.SS1.SSS1.p1.pic1.1.10.1.1.2" class="ltx_text ltx_font_typewriter">Answer</span>, <span id="A2.SS1.SSS1.p1.pic1.1.10.1.1.3" class="ltx_text ltx_font_typewriter">Type</span>) have been removed from the test data. Ensure you preserve the original row order of the test set when producing predictions.</span></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.11" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.11.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">Train data can be loaded using:</span></span><pre id="A2.SS1.SSS1.p1.pic1.1.12" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">
+from datasets import load_from_disk
+train_dataset = load_from_disk(’./data/train’)
+</pre>
+<span id="A2.SS1.SSS1.p1.pic1.1.13" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.13.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">Test data can be loaded using:</span></span><pre id="A2.SS1.SSS1.p1.pic1.1.14" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">
+from datasets import load_from_disk
+test_dataset = load_from_disk(’./data/test’)
+</pre>
+<span id="A2.SS1.SSS1.p1.pic1.1.15" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.15.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:120%;--ltx-fg-color:#4A4848;">Submission File</span><span id="A2.SS1.SSS1.p1.pic1.1.15.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.16" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.16.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">The submission file should contain the selected answers for the test set. The submission file should be a <span id="A2.SS1.SSS1.p1.pic1.1.16.1.1" class="ltx_text ltx_font_typewriter">.csv</span> file named <span id="A2.SS1.SSS1.p1.pic1.1.16.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#277AD9;--ltx-bg-color:#F6F8FA;">submission.csv</span> with the following header:</span></span><pre id="A2.SS1.SSS1.p1.pic1.1.17" class="ltx_verbatim ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#24292F;">
+Answer
+</pre>
+<span id="A2.SS1.SSS1.p1.pic1.1.18" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.18.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">And it should be of shape <span id="A2.SS1.SSS1.p1.pic1.1.18.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#277AD9;--ltx-bg-color:#F6F8FA;">(300,1)</span> — one prediction per row, aligned with the test set order. Each row must contain the numerical answer to the question. Do not include any extra columns or indices.</span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.19" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.19.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:120%;--ltx-fg-color:#4A4848;">Evaluation</span><span id="A2.SS1.SSS1.p1.pic1.1.19.2" class="ltx_text"></span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.20" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.20.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">The evaluation will be performed on the <span id="A2.SS1.SSS1.p1.pic1.1.20.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#277AD9;--ltx-bg-color:#F6F8FA;">submission.csv</span> file you have submitted using the Accuracy metric.</span></span>
+<span id="A2.SS1.SSS1.p1.pic1.1.21" class="ltx_p"><span id="A2.SS1.SSS1.p1.pic1.1.21.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#24292F;">Evaluation will be done using the following script:
+</span><span id="A2.SS1.SSS1.p1.pic1.1.21.2" class="ltx_text"></span></span>
+</span></span></span></foreignobject></g></g></svg>

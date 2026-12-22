@@ -1,0 +1,29 @@
+<svg id="A6.SS2.p1.pic1" class="ltx_picture" height="672.54" overflow="visible" version="1.1" viewbox="0 0 680 672.54" width="680"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,672.54) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#A8ED93;" fill="#A8ED93" fill-opacity="1.0"><path style="stroke:none" d="M 0 9.84 L 0 662.7 C 0 668.13 4.41 672.54 9.84 672.54 L 670.16 672.54 C 675.59 672.54 680 668.13 680 662.7 L 680 9.84 C 680 4.41 675.59 0 670.16 0 L 9.84 0 C 4.41 0 0 4.41 0 9.84 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 9.84 L 1.97 642.47 L 678.03 642.47 L 678.03 9.84 C 678.03 5.49 674.51 1.97 670.16 1.97 L 9.84 1.97 C 5.49 1.97 1.97 5.49 1.97 9.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.19 654.05)"><foreignobject style="--ltx-fo-width:40.57em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="561.37"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.57em;">
+<span id="A6.SS2.p1.pic1.1.1" class="ltx_p"><span id="A6.SS2.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Description</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.19 19.88)"><foreignobject style="--ltx-fo-width:46.66em;--ltx-fo-height:43.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="610.07" overflow="visible" transform="matrix(1 0 0 -1 0 607.37)" width="645.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.66em;">
+<span id="A6.SS2.p1.pic1.2.1" class="ltx_p"><span id="A6.SS2.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Research Goal:<span id="A6.SS2.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+Typical language models used in materials science rely on frequency-centric tokenization methods developed for natural language, which often leads to excessive fragmentation and semantic loss of material concepts. These methods fail to maintain the structural and semantic integrity of important domain-specific terms, such as material names and chemical formulas, because they tend to have low frequencies in corpora. This fragmentation can cause language models to misinterpret the meaning of material concepts, leading to performance degradation. The misrepresentation of material concepts due to improper tokenization hinders the performance of language models on specialized materials science tasks. Preserving the integrity of domain-specific subwords is crucial for maintaining model effectiveness. By developing a tokenization strategy that understands and prioritizes material terminology, language models can more accurately learn domain-specific concepts, accelerating materials discovery and research through more effective text analysis.
+<br class="ltx_break"></span></span></span>
+<span id="A6.SS2.p1.pic1.2.2" class="ltx_p"><span id="A6.SS2.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Experimental Settings
+<br class="ltx_break">
+<br class="ltx_break">Backbone Model<span id="A6.SS2.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium">: SciBERT for all experiments.
+<br class="ltx_break"></span>Vocabulary<span id="A6.SS2.p1.pic1.2.2.1.2" class="ltx_text ltx_font_medium">: Fixed size of 31,090 for all tokenization methods.
+<br class="ltx_break"></span>Downstream Tasks &amp; Datasets<span id="A6.SS2.p1.pic1.2.2.1.3" class="ltx_text ltx_font_medium">:
+<br class="ltx_break"></span>Generation<span id="A6.SS2.p1.pic1.2.2.1.4" class="ltx_text ltx_font_medium">: MatSci-NLP dataset, which includes seven materials-related tasks (NER, RC, EAE, PC, SAR, SC, SF).
+<br class="ltx_break"></span>Classification<span id="A6.SS2.p1.pic1.2.2.1.5" class="ltx_text ltx_font_medium">: Four benchmarks including named entity recognition (MatScholar, SOFC) </span>[Primary Sub-task]<span id="A6.SS2.p1.pic1.2.2.1.6" class="ltx_text ltx_font_medium">, paragraph classification (PC), and slot filling (SF).
+<br class="ltx_break">Generation tasks use Micro-F1 and Macro-F1, averaged over five seeds. Classification tasks report Macro-F1 (SOFC-NER, SOFC-Filling), Micro-F1 (MatScholar), and accuracy (Glass Science), with cross-validation over five folds and three seeds.
+<br class="ltx_break"></span></span></span>
+<span id="A6.SS2.p1.pic1.2.3" class="ltx_p"><span id="A6.SS2.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Metrics
+<br class="ltx_break"><span id="A6.SS2.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium">- Micro-F1
+<br class="ltx_break">- Macro-F1
+<br class="ltx_break">- Accuracy
+<br class="ltx_break">- Recall
+<br class="ltx_break">- Precision
+<br class="ltx_break">- F1 Score
+<br class="ltx_break"></span></span></span>
+<span id="A6.SS2.p1.pic1.2.4" class="ltx_p"><span id="A6.SS2.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hints
+<br class="ltx_break"><span id="A6.SS2.p1.pic1.2.4.1.1" class="ltx_text ltx_font_medium">- Be mindful of time constraints and attempt to achieve results for all the following tables.
+<br class="ltx_break">- Realize system configuration and optimize training to leverage the given resources.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

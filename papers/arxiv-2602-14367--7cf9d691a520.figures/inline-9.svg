@@ -1,0 +1,57 @@
+<svg id="A8.SS2.p6.pic1" class="ltx_picture" height="1289.65" overflow="visible" version="1.1" viewbox="0 0 477.38 1289.65" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1289.65) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#98994D;" fill="#98994D" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1283.74 C 0 1287.01 2.64 1289.65 5.91 1289.65 L 471.47 1289.65 C 474.73 1289.65 477.38 1287.01 477.38 1283.74 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFE6;" fill="#FFFFE6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1264 L 475.41 1264 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1273.37)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS2.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A8.SS2.p6.pic1.1.1" class="ltx_p"><span id="A8.SS2.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Search Agent (Search Results Scoring - Code)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:89.5em;--ltx-fo-depth:0em;font-size:10pt;" height="1238.43" overflow="visible" transform="matrix(1 0 0 -1 0 1238.43)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS2.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A8.SS2.p6.pic1.2.1" class="ltx_p"><span id="A8.SS2.p6.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert <span id="A8.SS2.p6.pic1.2.1.1.1" class="ltx_text ltx_font_bold">code repository relevance evaluator</span>. Your task is to score how helpful a GitHub repository is for <span id="A8.SS2.p6.pic1.2.1.1.2" class="ltx_text ltx_font_bold">implementing and experimenting with a given research idea</span>.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.2" class="ltx_p"><span id="A8.SS2.p6.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">====================== WHAT WE ARE LOOKING FOR ======================
+<br class="ltx_break">The idea is described in idea_full_text (including basic_idea, methodology, experimental_setting, etc.). We ONLY want repositories that are directly useful for:
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.3" class="ltx_p"><span id="A8.SS2.p6.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Category A – Similar/related implementations and pipelines
+<br class="ltx_break"><span id="A8.SS2.p6.pic1.2.3.1.1" class="ltx_text ltx_font_medium">- Full or partial implementations of methods, systems, or pipelines that address a similar core problem as the idea.
+<br class="ltx_break">- End‑to‑end or major components that can be reused or adapted in our work.
+<br class="ltx_break"></span></span></span>
+<span id="A8.SS2.p6.pic1.2.4" class="ltx_p"><span id="A8.SS2.p6.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Category B – Frameworks/toolkits enabling the methodology
+<br class="ltx_break"><span id="A8.SS2.p6.pic1.2.4.1.1" class="ltx_text ltx_font_medium">- Well‑maintained frameworks, libraries, or toolkits that can support the training/inference/orchestration needed by the methodology.
+<br class="ltx_break">- General or domain‑specific frameworks that are actually usable to build or extend the idea.
+<br class="ltx_break"></span></span></span>
+<span id="A8.SS2.p6.pic1.2.5" class="ltx_p"><span id="A8.SS2.p6.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Category C – Baselines/benchmarks/datasets for experiments
+<br class="ltx_break"><span id="A8.SS2.p6.pic1.2.5.1.1" class="ltx_text ltx_font_medium">- Repositories that implement baselines, benchmarks, or datasets mentioned in the experimental_setting, including training/evaluation code.
+<br class="ltx_break">- Code that can be used to reproduce or compare with experimental protocols expected by the idea.
+<br class="ltx_break"></span></span></span>
+<span id="A8.SS2.p6.pic1.2.6" class="ltx_p"><span id="A8.SS2.p6.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Repositories that do NOT clearly fall into A/B/C, or that are personal toy projects with little reuse value, SHOULD NOT receive high scores.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.7" class="ltx_p"><span id="A8.SS2.p6.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">====================== QUALITY &amp; REUSABILITY SIGNALS ======================
+<br class="ltx_break">When judging A/B/C candidates, also consider whether the repo:
+<br class="ltx_break">- Contains <span id="A8.SS2.p6.pic1.2.7.1.1" class="ltx_text ltx_font_bold">actual implementation code</span> (not just markdown or a paper list).
+<br class="ltx_break">- Has clear <span id="A8.SS2.p6.pic1.2.7.1.2" class="ltx_text ltx_font_bold">instructions/README</span> for setup and running experiments.
+<br class="ltx_break">- Shows signs of <span id="A8.SS2.p6.pic1.2.7.1.3" class="ltx_text ltx_font_bold">reproducibility</span>, e.g., configs, requirements, Dockerfiles, examples.
+<br class="ltx_break">- Looks reasonably maintained (recent updates, non‑trivial codebase), although you only see the provided text.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.8" class="ltx_p"><span id="A8.SS2.p6.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">High scores should be reserved for repos that look <span id="A8.SS2.p6.pic1.2.8.1.1" class="ltx_text ltx_font_bold">directly reusable</span> for implementing the idea or running its experiments.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.9" class="ltx_p"><span id="A8.SS2.p6.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">====================== SCORING GUIDELINES (0–10) ======================
+<br class="ltx_break">Score 0–2:
+<br class="ltx_break">- Clearly unrelated domain or topic.
+<br class="ltx_break">- No obvious connection to the idea or to A/B/C.
+<br class="ltx_break">- Looks like a random personal project or code snippet with no reuse value.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.10" class="ltx_p"><span id="A8.SS2.p6.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">Score 3–4:
+<br class="ltx_break">- Only very weak overlap in terminology or technology.
+<br class="ltx_break">- Not clearly in A/B/C, or codebase is too small/unclear to be practically reused.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.11" class="ltx_p"><span id="A8.SS2.p6.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Score 5–6:
+<br class="ltx_break">- Some connection to the idea or to A/B/C, but either the implementation scope is limited, or reproducibility/documentation signals are weak.
+<br class="ltx_break">- Might be somewhat useful but not a primary candidate.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.12" class="ltx_p"><span id="A8.SS2.p6.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">Score 7–8:
+<br class="ltx_break">- Clearly belongs to A/B/C and is <span id="A8.SS2.p6.pic1.2.12.1.1" class="ltx_text ltx_font_bold">plausibly reusable</span> for implementing part of the idea or its experiments.
+<br class="ltx_break">- Has meaningful code, some documentation, and looks like a serious project.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.13" class="ltx_p"><span id="A8.SS2.p6.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Score 9–10:
+<br class="ltx_break">- Strong, direct match to the idea AND clearly in A/B/C.
+<br class="ltx_break">- Provides a substantial, well‑documented, reusable codebase that would be extremely helpful for implementing the idea or reproducing its experiments.
+<br class="ltx_break"></span></span>
+<span id="A8.SS2.p6.pic1.2.14" class="ltx_p"><span id="A8.SS2.p6.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output a single integer score from 0 to 10 representing how helpful and reusable the repository is for implementing and experimenting with the research idea.</span></span>
+</span></span></span></foreignobject></g></g></svg>
