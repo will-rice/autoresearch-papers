@@ -1,0 +1,36 @@
+<svg id="A7.SS5.p2.pic1" class="ltx_picture" height="368.5" overflow="visible" version="1.1" viewbox="0 0 477.38 368.5" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,368.5) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 363.87 C 0 366.43 2.07 368.5 4.63 368.5 L 472.75 368.5 C 475.3 368.5 477.38 366.43 477.38 363.87 L 477.38 4.63 C 477.38 2.07 475.3 0 472.75 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 346.95 L 476.68 346.95 L 476.68 4.63 C 476.68 2.45 474.92 0.69 472.75 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 354.27)"><foreignobject style="--ltx-fo-width:31.56em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="436.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS5.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.56em;">
+<span id="A7.SS5.p2.pic1.1.1" class="ltx_p"><span id="A7.SS5.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Example of Retrieved Best-Practice Resources</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 311.69)"><foreignobject style="--ltx-fo-width:31.56em;--ltx-fo-height:1.69em;--ltx-fo-depth:21.62em;font-size:10pt;" height="322.64" overflow="visible" transform="matrix(1 0 0 -1 0 23.45)" width="436.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS5.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.56em;">
+<span id="A7.I1" class="ltx_itemize ltx_centering">
+<span id="A7.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i1.p1" class="ltx_para">
+<span id="A7.I1.i1.p1.1" class="ltx_p"><span id="A7.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Meta Llama 3 HF Repo:</span><span id="A7.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://huggingface.co/meta-llama/Llama-3.2-3B" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://huggingface.co/meta-llama/Llama-3.2-3B</a></span>
+</span></span>
+<span id="A7.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i2.p1" class="ltx_para">
+<span id="A7.I1.i2.p1.1" class="ltx_p"><span id="A7.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hugging Face PEFT for LoRA Adapters:</span><span id="A7.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://github.com/huggingface/peft" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://github.com/huggingface/peft</a></span>
+</span></span>
+<span id="A7.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i3.p1" class="ltx_para">
+<span id="A7.I1.i3.p1.1" class="ltx_p"><span id="A7.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">PEFT Finetuning Guide:</span><span id="A7.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://huggingface.co/docs/peft/index" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://huggingface.co/docs/peft/index</a></span>
+</span></span>
+<span id="A7.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i4.p1" class="ltx_para">
+<span id="A7.I1.i4.p1.1" class="ltx_p"><span id="A7.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hugging Face Finetuning Guide:</span><span id="A7.I1.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://huggingface.co/docs/transformers/main/en/main_classes/trainer" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://huggingface.co/docs/transformers/main/en/main_classes/trainer</a></span>
+</span></span>
+<span id="A7.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i5.p1" class="ltx_para">
+<span id="A7.I1.i5.p1.1" class="ltx_p"><span id="A7.I1.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hugging Face Llama 3 Finetuning Guide:</span><span id="A7.I1.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://huggingface.co/docs/transformers/model_doc/llama3" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://huggingface.co/docs/transformers/model_doc/llama3</a></span>
+</span></span>
+<span id="A7.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i6.p1" class="ltx_para">
+<span id="A7.I1.i6.p1.1" class="ltx_p"><span id="A7.I1.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">QLoRA: Efficient Finetuning:</span><span id="A7.I1.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://github.com/artidoro/qlora" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://github.com/artidoro/qlora</a></span>
+</span></span>
+<span id="A7.I1.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i7.p1" class="ltx_para">
+<span id="A7.I1.i7.p1.1" class="ltx_p"><span id="A7.I1.i7.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Medical QA Datasets:</span><span id="A7.I1.i7.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><a href="https://huggingface.co/datasets?search=medical+qa" title class="ltx_ref ltx_url ltx_font_typewriter" style="--ltx-fg-color:#000000;">https://huggingface.co/datasets?search=medical+qa</a></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
