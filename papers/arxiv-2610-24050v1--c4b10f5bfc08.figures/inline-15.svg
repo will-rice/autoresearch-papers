@@ -1,0 +1,33 @@
+<svg id="A2.SS3.p4.pic1" class="ltx_picture" height="334.2" overflow="visible" version="1.1" viewbox="0 0 653.15 334.2" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,334.2) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 334.2 L 653.15 334.2 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 309.17 L 652.04 309.17 L 652.04 1.11 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 309.73 L 1.11 333.1 L 652.04 333.1 L 652.04 309.73 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.41 317.95)"><foreignobject style="--ltx-fo-width:39.86em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="551.55"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.86em;">
+<span id="A2.SS3.p4.pic1.1.1" class="ltx_p"><span id="A2.SS3.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Stage 2c: Make Decision</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.41 10.72)"><foreignobject style="--ltx-fo-width:45.84em;--ltx-fo-height:21.07em;--ltx-fo-depth:0.19em;font-size:10pt;" height="294.23" overflow="visible" transform="matrix(1 0 0 -1 0 291.54)" width="634.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS3.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.84em;">
+<span id="A2.SS3.p4.pic1.2.1" class="ltx_p ltx_align_left"><span id="A2.SS3.p4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task.<span id="A2.SS3.p4.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+You are review agent {agent_name}. After considering the discussion
+feedback and your response, decide how to handle the original comment.</span></span></span>
+<span id="A2.SS3.p4.pic1.2.2" class="ltx_p ltx_align_left"><span id="A2.SS3.p4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Decision labels.<span id="A2.SS3.p4.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A2.I32" class="ltx_itemize ltx_align_left">
+<span id="A2.I32.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I32.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I32.i1.p1.1" class="ltx_p"><span id="A2.I32.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">update:</span><span id="A2.I32.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> the comment has merit but requires revision;</span></span>
+</span></span>
+<span id="A2.I32.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I32.i2.p1" class="ltx_para ltx_noindent">
+<span id="A2.I32.i2.p1.1" class="ltx_p"><span id="A2.I32.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">keep:</span><span id="A2.I32.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> the comment remains correct and should be retained;</span></span>
+</span></span>
+<span id="A2.I32.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I32.i3.p1" class="ltx_para">
+<span id="A2.I32.i3.p1.1" class="ltx_p"><span id="A2.I32.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">abandon:</span><span id="A2.I32.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> the discussion shows that the comment is
+unreasonable or insufficiently supported.</span></span>
+</span></span>
+</span>
+<span id="A2.SS3.p4.pic1.2.3" class="ltx_p ltx_align_left"><span id="A2.SS3.p4.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input.<span id="A2.SS3.p4.pic1.2.3.1.1" class="ltx_text ltx_font_medium">
+The template provides the original perspective and content,
+the critiques received, and your response.</span></span></span>
+<span id="A2.SS3.p4.pic1.2.4" class="ltx_p ltx_align_left"><span id="A2.SS3.p4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output.<span id="A2.SS3.p4.pic1.2.4.1.1" class="ltx_text ltx_font_medium">
+Return a JSON object containing decision, updated_content,
+self_score, and decision_reason. The self_score must be an integer
+from 0 to 100. If the decision is update, provide the revised comment;
+otherwise, repeat the original content.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

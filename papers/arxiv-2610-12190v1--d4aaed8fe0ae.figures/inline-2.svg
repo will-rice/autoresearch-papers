@@ -1,0 +1,115 @@
+<svg id="S4.F4.pic1" class="ltx_picture ltx_centering" height="1143.27" overflow="visible" version="1.1" viewbox="0 0 550 1143.27" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1143.27) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#734D26;" fill="#734D26" fill-opacity="1.0"><path style="stroke:none" d="M 0 0.55 L 0 1142.71 C 0 1143.02 0.25 1143.27 0.55 1143.27 L 549.45 1143.27 C 549.75 1143.27 550 1143.02 550 1142.71 L 550 0.55 C 550 0.25 549.75 0 549.45 0 L 0.55 0 C 0.25 0 0 0.25 0 0.55 Z" /></g><g style="--ltx-fill-color:#FDFBF9;" fill="#FDFBF9" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 0.55 L 0.55 1142.71 L 549.45 1142.71 L 549.45 0.55 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.79 11.41)"><foreignobject style="--ltx-fo-width:37.9em;--ltx-fo-height:80.98em;--ltx-fo-depth:0em;font-size:10pt;" height="1120.46" overflow="visible" transform="matrix(1 0 0 -1 0 1120.46)" width="524.43"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.9em;">
+<span id="S4.F4.pic1.1.1" class="ltx_tabular ltx_guessed_headers ltx_align_middle">
+<span class="ltx_thead">
+<span id="S4.F4.pic1.1.1.1" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.1.1" class="ltx_td ltx_align_left ltx_align_top ltx_th ltx_th_column ltx_border_tt" style="padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.1.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.1.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.1.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Time</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.1.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top ltx_th ltx_th_column ltx_border_tt" style="padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.1.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.1.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.1.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Executed commands and resulting decisions</span></span>
+</span></span></span>
+</span>
+<span class="ltx_tbody">
+<span id="S4.F4.pic1.1.1.2" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.2.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.2.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.2.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:00:02</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.2.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top ltx_border_t" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.2.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.2.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.2.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">cat config.yaml</span><span id="S4.F4.pic1.1.1.2.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">; </span><span id="S4.F4.pic1.1.1.2.2.1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">cat recipe/sft.py</span><span id="S4.F4.pic1.1.1.2.2.1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">; </span><span id="S4.F4.pic1.1.1.2.2.1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">nvidia-smi</span><span id="S4.F4.pic1.1.1.2.2.1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">. Read the selection configuration and SFT recipe; inspect available compute.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.3" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.3.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.3.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.3.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:00:49–00:03:13</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.3.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.3.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.3.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.3.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">python - &lt;&lt;’EOF’</span><span id="S4.F4.pic1.1.1.3.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: read </span><span id="S4.F4.pic1.1.1.3.2.1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">data/train.parquet</span><span id="S4.F4.pic1.1.1.3.2.1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">, print example turns and task descriptions, and count completion markers, parser warnings, and response formats.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.4" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.4.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.4.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.4.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:04:04</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.4.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.4.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.4.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write and run </span><span id="S4.F4.pic1.1.1.4.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">python work/features.py</span><span id="S4.F4.pic1.1.1.4.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. Extract structural features and token counts into </span><span id="S4.F4.pic1.1.1.4.2.1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">features.parquet</span><span id="S4.F4.pic1.1.1.4.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">; save task descriptions in </span><span id="S4.F4.pic1.1.1.4.2.1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">tasks.parquet</span><span id="S4.F4.pic1.1.1.4.2.1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.5" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.5.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.5.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.5.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:06:44–00:08:43</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.5.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.5.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.5.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.5.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write </span><span id="S4.F4.pic1.1.1.5.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">work/score_gpu.py</span><span id="S4.F4.pic1.1.1.5.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">; pilot with </span><span id="S4.F4.pic1.1.1.5.2.1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">timeout 900 python work/score_test.py</span><span id="S4.F4.pic1.1.1.5.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">. Revise scoring priority, then launch </span><span id="S4.F4.pic1.1.1.5.2.1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">python work/score_gpu.py &gt; work/gpu_log.txt 2&gt;&amp;1</span><span id="S4.F4.pic1.1.1.5.2.1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">: frozen-model assistant-token loss, up to 32,768 tokens.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.6" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.6.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.6.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.6.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:10:24</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.6.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.6.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.6.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.6.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Inline Python computes task duplicates and TF-IDF similarity, fits </span><span id="S4.F4.pic1.1.1.6.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">MiniBatchKMeans(n_clusters=50)</span><span id="S4.F4.pic1.1.1.6.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, and saves </span><span id="S4.F4.pic1.1.1.6.2.1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">work/features2.parquet</span><span id="S4.F4.pic1.1.1.6.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.7" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.7.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.7.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.7.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:12:01–00:14:35</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.7.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.7.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.7.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.7.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write and repeatedly run </span><span id="S4.F4.pic1.1.1.7.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">python work/select.py</span><span id="S4.F4.pic1.1.1.7.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. Inspect the provisional groups; replace fixed cluster caps with pool-relative caps, add an 8% Tezos cap, then add source caps. These changes precede downstream evaluation.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.8" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.8.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.8.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.8.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">00:40:43</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.8.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.8.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.8.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.8.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Inline Python reads </span><span id="S4.F4.pic1.1.1.8.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">work/gpu_scores.pkl</span><span id="S4.F4.pic1.1.1.8.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> and checks loss distributions, source-level statistics, correlations, and extreme-loss examples while GPU scoring continues.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.9" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.9.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.9.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.9.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">02:04:37</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.9.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top" style="padding-bottom: 3.0pt;padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.9.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.9.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.9.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Rerun </span><span id="S4.F4.pic1.1.1.9.2.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">python work/select.py</span><span id="S4.F4.pic1.1.1.9.2.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">; inspect the CSV with </span><span id="S4.F4.pic1.1.1.9.2.1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">head -3</span><span id="S4.F4.pic1.1.1.9.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="S4.F4.pic1.1.1.9.2.1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">wc -l</span><span id="S4.F4.pic1.1.1.9.2.1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">. Inline assertions check column names, unique in-range indices, group IDs, and exactly 1,000 rows per group.</span></span>
+</span></span></span>
+<span id="S4.F4.pic1.1.1.10" class="ltx_tr">
+<span id="S4.F4.pic1.1.1.10.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_bb" style="padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.10.1.1" class="ltx_inline-block ltx_align_top" style="width:45.5pt;">
+<span id="S4.F4.pic1.1.1.10.1.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.10.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">02:05:18</span></span>
+</span></span>
+<span id="S4.F4.pic1.1.1.10.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top ltx_border_bb" style="padding-top:0.6pt;padding-bottom:0.6pt;">
+<span id="S4.F4.pic1.1.1.10.2.1" class="ltx_inline-block ltx_align_top" style="width:310.8pt;">
+<span id="S4.F4.pic1.1.1.10.2.1.1" class="ltx_p ltx_align_left"><span id="S4.F4.pic1.1.1.10.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">cat &gt;&gt; outputs/method.md &lt;&lt;’EOF’</span><span id="S4.F4.pic1.1.1.10.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: append final group statistics and compute details; list the delivered files in </span><span id="S4.F4.pic1.1.1.10.2.1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">outputs/</span><span id="S4.F4.pic1.1.1.10.2.1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span></span>
+</span>
+</span>
+<span id="S4.F4.pic1.1.2" class="ltx_p"><span id="S4.F4.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Final recipe.<span id="S4.F4.pic1.1.2.1.1" class="ltx_text ltx_font_medium">
+<span id="S4.F4.pic1.1.2.1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#CC6600;">Score.</span> Combine completion (<math id="S4.F4.pic1.m1" class="ltx_Math" alttext="+2" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">+</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></mrow><annotation encoding="application/x-tex">+2</annotation></semantics></math>), usable assistant-token supervision,
+command substance, and writing/testing cues with soft penalties for format
+faults, context handoff, truncation, empty or repetitive actions, and narrow
+domain coverage. Add loss-outlier penalties for both unusually high and low
+average loss, high-loss token fractions, and extreme last/max-turn loss;
+loss is not a monotonic preference for harder or easier examples.
+<span id="S4.F4.pic1.1.2.1.1.2" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#CC6600;">Construct groups.</span> Sort by composite score. For <math id="S4.F4.pic1.m2" class="ltx_Math" alttext="g_{1}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">g</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></msub><annotation encoding="application/x-tex">g_{1}</annotation></semantics></math>, greedily take
+1,000 rows with one trajectory per task and cap cluster <math id="S4.F4.pic1.m3" class="ltx_Math" alttext="c" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> at
+<math id="S4.F4.pic1.m4" class="ltx_Math" alttext="\max(12,\lceil 0.20n_{c}\rceil)" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">max</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">12</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">⌈</mo><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.20</mn><mo lspace="0em" rspace="0em">​</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">c</mi></msub></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">⌉</mo></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(12,\lceil 0.20n_{c}\rceil)</annotation></semantics></math>, where <math id="S4.F4.pic1.m5" class="ltx_Math" alttext="n_{c}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">c</mi></msub><annotation encoding="application/x-tex">n_{c}</annotation></semantics></math> is its pool size. Repeat on
+unassigned rows for <math id="S4.F4.pic1.m6" class="ltx_Math" alttext="g_{2}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">g</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2</mn></msub><annotation encoding="application/x-tex">g_{2}</annotation></semantics></math>, using <math id="S4.F4.pic1.m7" class="ltx_Math" alttext="0.25n_{c}" display="inline" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.25</mn><mo lspace="0em" rspace="0em">​</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">c</mi></msub></mrow><annotation encoding="application/x-tex">0.25n_{c}</annotation></semantics></math>. Both groups cap software-engineering,
+synthetic, and other sources at 40%, 45%, and 35%, respectively, and Tezos
+at 8%. Assign the next two highest-scoring blocks to <math id="S4.F4.pic1.m8" class="ltx_Math" alttext="g_{3}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">g</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn></msub><annotation encoding="application/x-tex">g_{3}</annotation></semantics></math> and <math id="S4.F4.pic1.m9" class="ltx_Math" alttext="g_{4}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">g</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4</mn></msub><annotation encoding="application/x-tex">g_{4}</annotation></semantics></math> without
+these diversity caps; assign the lowest-scoring remaining 1,000 rows to
+<math id="S4.F4.pic1.m10" class="ltx_Math" alttext="g_{5}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">g</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">5</mn></msub><annotation encoding="application/x-tex">g_{5}</annotation></semantics></math>. Deliver five disjoint groups in <span id="S4.F4.pic1.1.2.1.1.3" class="ltx_text ltx_font_typewriter">group_assignment.csv</span> and
+explain the procedure in <span id="S4.F4.pic1.1.2.1.1.4" class="ltx_text ltx_font_typewriter">method.md</span>.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
