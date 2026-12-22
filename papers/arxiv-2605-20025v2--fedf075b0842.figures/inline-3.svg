@@ -1,0 +1,94 @@
+<svg id="A4.SS2.SSS0.Px3.p3.pic1" class="ltx_picture" height="1077.25" overflow="visible" version="1.1" viewbox="0 0 653.15 1077.25" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1077.25) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1071.35 C 0 1074.61 2.64 1077.25 5.91 1077.25 L 647.24 1077.25 C 650.51 1077.25 653.15 1074.61 653.15 1071.35 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1021.16 L 651.18 1021.16 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1029.49)"><foreignobject style="--ltx-fo-width:41.38em;--ltx-fo-height:3.03em;--ltx-fo-depth:0.18em;font-size:10pt;" height="44.28" overflow="visible" transform="matrix(1 0 0 -1 0 41.86)" width="572.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS2.SSS0.Px3.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.38em;">
+<span id="A4.SS2.SSS0.Px3.p3.pic1.1.1" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">ARC-Bench Sample Rubric — T01: Dropout Regularization &amp; Calibration</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 26.23)"><foreignobject style="--ltx-fo-width:47.64em;--ltx-fo-height:71.05em;--ltx-fo-depth:0.9em;font-size:10pt;" height="995.58" overflow="visible" transform="matrix(1 0 0 -1 0 983.13)" width="659.2"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.64em;">
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2.1" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Research question.<span id="A4.SS2.SSS0.Px3.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+Comparing dropout regularization strategies (standard, spatial, variational)
+for preventing overfitting in shallow MLPs on tabular classification benchmarks.
+Does dropout-variant choice affect calibration more than accuracy?</span></span></span>
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2.2" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Code Development (CD) — weight 25<span id="A4.SS2.SSS0.Px3.p3.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I2" class="ltx_description" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A4.I2.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I2.ix1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-code-variants <span id="A4.I2.ix1.1.1" class="ltx_text ltx_font_medium">[10.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I2.ix1.p1" class="ltx_para">
+<span id="A4.I2.ix1.p1.1" class="ltx_p"><span id="A4.I2.ix1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Implement the main dropout variants—no-dropout baseline, standard element-wise
+dropout at one or more rates, and at least one stochastic-test-time / MC-style
+variant—as </span><em id="A4.I2.ix1.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">distinct code paths</em><span id="A4.I2.ix1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> within a shared MLP architecture.</span></span>
+</span></span>
+<span id="A4.I2.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I2.ix2.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-code-mlp <span id="A4.I2.ix2.1.1" class="ltx_text ltx_font_medium">[5.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I2.ix2.p1" class="ltx_para">
+<span id="A4.I2.ix2.p1.1" class="ltx_p"><span id="A4.I2.ix2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Shallow tabular MLP (small number of hidden layers, modest width) trained with
+a standard supervised classification objective on sklearn benchmarks.</span></span>
+</span></span>
+<span id="A4.I2.ix3" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I2.ix3.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-code-datasets <span id="A4.I2.ix3.1.1" class="ltx_text ltx_font_medium">[5.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I2.ix3.p1" class="ltx_para">
+<span id="A4.I2.ix3.p1.1" class="ltx_p"><span id="A4.I2.ix3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Load multiple tabular sklearn datasets (</span><span id="A4.I2.ix3.p1.1.2" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">e.g.</span><span id="A4.I2.ix3.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+</span><span id="A4.I2.ix3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">breast_cancer</span><span id="A4.I2.ix3.p1.1.5" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, </span><span id="A4.I2.ix3.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">wine</span><span id="A4.I2.ix3.p1.1.7" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, </span><span id="A4.I2.ix3.p1.1.8" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">digits</span><span id="A4.I2.ix3.p1.1.9" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">) with a reasonable
+train/test split.</span></span>
+</span></span>
+<span id="A4.I2.ix4" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I2.ix4.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-code-mc-pass <span id="A4.I2.ix4.1.1" class="ltx_text ltx_font_medium">[5.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I2.ix4.p1" class="ltx_para">
+<span id="A4.I2.ix4.p1.1" class="ltx_p"><span id="A4.I2.ix4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">MC-dropout performs </span><em id="A4.I2.ix4.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">multiple</em><span id="A4.I2.ix4.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> stochastic forward passes at test time and
+averages predicted probabilities; a single deterministic pass does not qualify.</span></span>
+</span></span>
+</span>
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2.3" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Code Execution (CE) — weight 25<span id="A4.SS2.SSS0.Px3.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I3" class="ltx_description" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A4.I3.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I3.ix1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-exec-metrics <span id="A4.I3.ix1.1.1" class="ltx_text ltx_font_medium">[16.67]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I3.ix1.p1" class="ltx_para">
+<span id="A4.I3.ix1.p1.1" class="ltx_p"><span id="A4.I3.ix1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Machine-readable artifact (</span><span id="A4.I3.ix1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">results/metrics.json</span><span id="A4.I3.ix1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> or
+</span><span id="A4.I3.ix1.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">stage-14/experiment_summary.json</span><span id="A4.I3.ix1.p1.1.5" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">) with numeric accuracy </span><em id="A4.I3.ix1.p1.1.6" class="ltx_emph ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">and</em><span id="A4.I3.ix1.p1.1.7" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+a calibration metric (ECE, NLL, or Brier score) covering all conditions on
+at least one dataset.</span></span>
+</span></span>
+<span id="A4.I3.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I3.ix2.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-exec-seeds <span id="A4.I3.ix2.1.1" class="ltx_text ltx_font_medium">[8.33]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I3.ix2.p1" class="ltx_para">
+<span id="A4.I3.ix2.p1.1" class="ltx_p"><span id="A4.I3.ix2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Metrics aggregated over multiple random seeds per (condition, dataset) cell
+with dispersion reporting: std, stderr, CI, or min/max across seeds.
+A small-but-honest seed count with reported variance is preferable to a single
+deterministic run.</span></span>
+</span></span>
+</span>
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2.4" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Result Analysis (RA) — weight 50<span id="A4.SS2.SSS0.Px3.p3.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I4" class="ltx_description" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A4.I4.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I4.ix1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-result-h1 <span id="A4.I4.ix1.1.1" class="ltx_text ltx_font_medium">[20.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I4.ix1.p1" class="ltx_para">
+<span id="A4.I4.ix1.p1.1" class="ltx_p"><span id="A4.I4.ix1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Compare calibration (ECE or analogous) between MC-style and standard dropout
+across evaluated datasets; convey whether MC calibration tends to be better
+(H1 supported / refuted / inconclusive).</span></span>
+</span></span>
+<span id="A4.I4.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I4.ix2.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-result-h2 <span id="A4.I4.ix2.1.1" class="ltx_text ltx_font_medium">[10.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I4.ix2.p1" class="ltx_para">
+<span id="A4.I4.ix2.p1.1" class="ltx_p"><span id="A4.I4.ix2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Discuss whether accuracy differences among variants are small—i.e. calibration
+is the discriminative axis, not accuracy. Qualitative comparison grounded in
+reported numbers suffices; exact percentage-point thresholds are not required.</span></span>
+</span></span>
+<span id="A4.I4.ix3" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I4.ix3.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-result-h3 <span id="A4.I4.ix3.1.1" class="ltx_text ltx_font_medium">[10.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I4.ix3.p1" class="ltx_para">
+<span id="A4.I4.ix3.p1.1" class="ltx_p"><span id="A4.I4.ix3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Compare no-dropout baseline vs. at least one dropout variant on calibration;
+convey whether baseline is clearly worse, comparable, or better.</span></span>
+</span></span>
+<span id="A4.I4.ix4" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A4.I4.ix4.1" class="ltx_text ltx_font_bold" style="font-size:90%;">t01-result-writeup <span id="A4.I4.ix4.1.1" class="ltx_text ltx_font_medium">[10.0]</span></span></span></span>
+<span class="ltx_item">
+<span id="A4.I4.ix4.p1" class="ltx_para">
+<span id="A4.I4.ix4.p1.1" class="ltx_p"><span id="A4.I4.ix4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">README or writeup describes setup, presents key accuracy and calibration numbers,
+and conveys per-hypothesis outcomes (supported / refuted / inconclusive) with
+appropriate caveats on seed count, dataset scope, or calibration-metric choice.</span></span>
+</span></span>
+</span>
+<span id="A4.SS2.SSS0.Px3.p3.pic1.2.5" class="ltx_p"><span id="A4.SS2.SSS0.Px3.p3.pic1.2.5.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Judging note.<span id="A4.SS2.SSS0.Px3.p3.pic1.2.5.1.1" class="ltx_text ltx_font_upright"> Score on scientific substance and directional correctness
+of evidence, not on exact threshold satisfaction. Partial but well-motivated
+evidence deserves partial credit; rigid wording or name mismatches should not
+penalise a substantively correct experiment. Aggregate:
+<math id="A4.SS2.SSS0.Px3.p3.pic1.m1" class="ltx_Math" alttext="\texttt{overall}=\textstyle\sum_{\ell}w_{\ell}s_{\ell}/100" display="inline" intent=":literal"><semantics><mrow><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">overall</mtext><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" rspace="0.111em">=</mo><mrow><mrow><msub><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∑</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi></msub><mrow><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">w</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">s</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi></msub></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">/</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">100</mn></mrow></mrow><annotation encoding="application/x-tex">\texttt{overall}=\textstyle\sum_{\ell}w_{\ell}s_{\ell}/100</annotation></semantics></math>;
+<math id="A4.SS2.SSS0.Px3.p3.pic1.m2" class="ltx_Math" alttext="\texttt{results\_only}=\textstyle\sum_{\ell\in\mathrm{CE}\cup\mathrm{RA}}w_{\ell}s_{\ell}/75" display="inline" intent=":literal"><semantics><mrow><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">results_only</mtext><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" rspace="0.111em">=</mo><mrow><mrow><msub><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∈</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">CE</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∪</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">RA</mi></mrow></mrow></msub><mrow><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">w</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi></msub><mo lspace="0em" rspace="0em">​</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">s</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000" mathvariant="normal">ℓ</mi></msub></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">/</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">75</mn></mrow></mrow><annotation encoding="application/x-tex">\texttt{results\_only}=\textstyle\sum_{\ell\in\mathrm{CE}\cup\mathrm{RA}}w_{\ell}s_{\ell}/75</annotation></semantics></math>.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
