@@ -1,0 +1,49 @@
+<svg id="p1.pic1" class="ltx_picture" height="967.1" overflow="visible" version="1.1" viewbox="0 0 689.68 967.1" width="689.68"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,967.1) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#EEF3F9;" fill="#EEF3F9" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.07 L 0 956.03 C 0 962.15 4.96 967.1 11.07 967.1 L 678.61 967.1 C 684.73 967.1 689.68 962.15 689.68 956.03 L 689.68 11.07 C 689.68 4.96 684.73 0 678.61 0 L 11.07 0 C 4.96 0 0 4.96 0 11.07 Z" /></g><g style="--ltx-fill-color:#EEF3F9;" fill="#EEF3F9" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.07 L 0 956.03 C 0 962.15 4.96 967.1 11.07 967.1 L 678.61 967.1 C 684.73 967.1 689.68 962.15 689.68 956.03 L 689.68 11.07 C 689.68 4.96 684.73 0 678.61 0 L 11.07 0 C 4.96 0 0 4.96 0 11.07 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 28.84 42.99)"><foreignobject style="--ltx-fo-width:45.67em;--ltx-fo-height:64.9em;--ltx-fo-depth:1.42em;font-size:10pt;" height="917.73" overflow="visible" transform="matrix(1 0 0 -1 0 898.05)" width="631.94"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="p1.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:45.67em;">
+<span id="p1.pic1.p3" class="ltx_para">
+<span id="p1.pic1.p3.1" class="ltx_p"><span id="p1.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">From Prose to Properties:
+Testing Research Claims with <span id="p1.pic1.p3.1.1.1" class="ltx_text ltx_font_smallcaps">ARATest</span> for Agent-Native Science</span></span>
+</span>
+<span id="p1.pic1.p1" class="ltx_para ltx_noindent">
+<span id="p1.pic1.p1.1" class="ltx_block ltx_parbox ltx_align_middle" style="width:418.0pt;">
+<span id="p1.pic1.p1.1.1" class="ltx_p ltx_align_left"><span id="p1.pic1.p1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">Yifeng He<sup id="p1.pic1.p1.1.1.1.1" class="ltx_sup">1, 2</sup>, Jiachen Liu<sup id="p1.pic1.p1.1.1.1.2" class="ltx_sup">2</sup>, Hao Chen<sup id="p1.pic1.p1.1.1.1.3" class="ltx_sup">3</sup></span></span>
+<span id="p1.pic1.p1.1.2" class="ltx_p ltx_align_left"><sup id="p1.pic1.p1.1.2.1" class="ltx_sup"><span id="p1.pic1.p1.1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1</span></sup><span id="p1.pic1.p1.1.2.2" class="ltx_text" style="--ltx-fg-color:#000000;">University of California, Davis, </span><sup id="p1.pic1.p1.1.2.3" class="ltx_sup"><span id="p1.pic1.p1.1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">2</span></sup><span id="p1.pic1.p1.1.2.4" class="ltx_text" style="--ltx-fg-color:#000000;">ARA Lab, </span><sup id="p1.pic1.p1.1.2.5" class="ltx_sup"><span id="p1.pic1.p1.1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">3</span></sup><span id="p1.pic1.p1.1.2.6" class="ltx_text" style="--ltx-fg-color:#000000;">The University of Hong Kong</span></span>
+</span>
+<span id="p1.pic1.p1.2" class="ltx_p"><span id="p1.pic1.p1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">
+<span id="p1.pic1.p1.2.1.1" class="ltx_inline-block ltx_markedasmath ltx_align_bottom">
+<span id="p1.pic1.p1.2.1.1.1" class="ltx_p"><img src="arxiv-2610-30495v2--4eb8c01b5924.figures/figure-1.webp" id="p1.pic1.p1.m1.g1" class="ltx_graphics ltx_img_landscape" style="aspect-ratio:37/28;" width="37" height="28" alt="[Uncaptioned image]"></span>
+</span></span></span>
+</span>
+<span id="p1.pic1.p2" class="ltx_para ltx_noindent">
+<span id="p1.pic1.p2.1" class="ltx_p"><span id="p1.pic1.p2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Empirical papers state quantitative claims in prose while the underlying
+tables, logs, and code evolve across drafts and automated research loops.
+One-off scripts can catch discrepancies but may break even when only the
+table’s formatting changes.
+We present </span><span id="p1.pic1.p2.1.2" class="ltx_text ltx_font_smallcaps" style="--ltx-fg-color:#000000;">ARATest</span><span id="p1.pic1.p2.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, a property-based testing library that turns
+quantitative claims into durable, inspectable </span><em id="p1.pic1.p2.1.4" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">executable claim oracles</em><span id="p1.pic1.p2.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">.
+An author or agent records each claim’s operands, scope, unit of evidence,
+and rounding policy in a reviewed declaration over reusable </span><em id="p1.pic1.p2.1.6" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">property
+skeletons</em><span id="p1.pic1.p2.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">. A deterministic checker evaluates recorded evidence or results
+from scoped fresh perturbations, propagates printed-precision rounding
+intervals, and returns </span><span id="p1.pic1.p2.1.8" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">holds</span><span id="p1.pic1.p2.1.9" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><span id="p1.pic1.p2.1.10" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">violated</span><span id="p1.pic1.p2.1.11" class="ltx_text" style="--ltx-fg-color:#000000;">, or </span><span id="p1.pic1.p2.1.12" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">inconclusive</span><span id="p1.pic1.p2.1.13" class="ltx_text" style="--ltx-fg-color:#000000;"> with a
+replayable witness for every violation. Our </span><span id="p1.pic1.p2.1.14" class="ltx_text ltx_font_smallcaps" style="--ltx-fg-color:#000000;">DissClaimer</span><span id="p1.pic1.p2.1.15" class="ltx_text" style="--ltx-fg-color:#000000;"> plugin supplies an
+agent-backed generator and runs these checks as continuous testing.</span></span>
+</span>
+<span id="p1.pic1.p4" class="ltx_para">
+<span id="p1.pic1.p4.1" class="ltx_p"><span id="p1.pic1.p4.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Across 33 research artifacts, <span id="p1.pic1.p4.1.1.1" class="ltx_text ltx_font_smallcaps">ARATest</span> bound
+54 of 243 claims to recorded evidence, decided
+39 (31 <span id="p1.pic1.p4.1.1.2" class="ltx_text ltx_font_typewriter">holds</span>, 8 <span id="p1.pic1.p4.1.1.3" class="ltx_text ltx_font_typewriter">violated</span>),
+and left 15 <span id="p1.pic1.p4.1.1.4" class="ltx_text ltx_font_typewriter">inconclusive</span>.
+The checker flagged two reporting errors that the original authors confirmed
+and three errors in compiled artifacts; an AI panel upheld two further
+findings even though both human readers judged the prose supported, and the
+eighth flag was a false positive from treating rounded prose as exact.
+With the catalog frozen, <span id="p1.pic1.p4.1.1.5" class="ltx_text ltx_font_smallcaps">ARATest</span> bound 9 of 44 headline claims
+(<math id="p1.pic1.m1" class="ltx_Math" alttext="20.5\text{\,}\mathrm{\%}" display="inline" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">20.5</mn><mtext style="--ltx-fg-color:#000000;" mathcolor="#000000"> </mtext><mi style="--ltx-fg-color:#000000;" class="ltx_unit" mathcolor="#000000">%</mi></mrow><annotation encoding="application/x-tex">20.5\text{\,}\mathrm{\%}</annotation></semantics></math>) from USENIX FAST 2025 and decided three (all <span id="p1.pic1.p4.1.1.6" class="ltx_text ltx_font_typewriter">holds</span>).
+Rechecks took a median of <math id="p1.pic1.m2" class="ltx_Math" alttext="0.6\text{\,}\mathrm{s}" display="inline" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.6</mn><mtext style="--ltx-fg-color:#000000;" mathcolor="#000000"> </mtext><mi style="--ltx-fg-color:#000000;" class="ltx_unit" mathcolor="#000000">s</mi></mrow><annotation encoding="application/x-tex">0.6\text{\,}\mathrm{s}</annotation></semantics></math> per artifact without model calls.
+With iteratively developed declarations, the checker refused all 208
+schema-drift edits; in a matched-round comparison with continuous integration
+(CI) scripts, CI scripts equaled or exceeded the declarations’ refusal counts
+in all five runs on shared claims.
+Fresh runs on released code exposed sensitivity to parameters and input order.</span></span>
+<span id="p1.pic1.p4.2" class="ltx_p"><span id="p1.pic1.p4.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Code:<span id="p1.pic1.p4.2.1.1" class="ltx_text ltx_font_medium"> <a href="https://github.com/ARA-Labs/aratest" title class="ltx_ref ltx_url ltx_font_typewriter">https://github.com/ARA-Labs/aratest</a></span></span></span>
+</span></span></span></span></foreignobject></g></g></svg>
