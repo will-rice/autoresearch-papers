@@ -13,7 +13,7 @@ The 30 most recent of 786 papers. Every paper is listed in [papers.csv](papers.c
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 2026-12-22T00:00:00+00:00 | arxiv:2612.37602   | [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602)                                 | huggingface |
+| 2026-12-22T00:00:00+00:00 | arxiv:2612.37602   | [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](papers/arxiv-2612-37602--3e2f2439e649.md)                                 | huggingface |
 | 2026-12-21T06:19:29+00:00 | arxiv:2612.34105v1 | [From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging](papers/arxiv-2612-34105v1--eadee2e8c5be.md)                           | arxiv       |
 | 2026-12-21T00:00:00+00:00 | arxiv:2612.35038   | [Measuring progress in embodied AI for autonomous scientific experimentation](papers/arxiv-2612-35038--0cb22e43a82b.md)                                                    | huggingface |
 | 2026-12-19T14:59:49+00:00 | arxiv:2612.32244v1 | [Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch](papers/arxiv-2612-32244v1--1bb868e882e1.md)                                              | arxiv       |
