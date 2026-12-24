@@ -9,8 +9,8 @@ adapters:
     lookback_days: 8
     backfill_start: 2023-01-01
     backfill_days: 90
-    page_size: 200
-    max_pages: 10
+    page_size: 50
+    max_pages: 40
     max_results: 2000
     filters:
       search_query: "(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.SE OR cat:cs.MA) AND (all:\"MLE-bench\" OR all:\"MLAgentBench\" OR all:\"RE-Bench\" OR all:\"MLE-Dojo\" OR all:\"MLR-Bench\" OR all:\"PaperBench\" OR all:\"DSBench\" OR all:\"ML engineering agent\" OR all:\"machine learning engineering\" OR all:\"ML research agent\" OR all:\"AI research agent\" OR all:\"autonomous research\" OR all:\"AI scientist\" OR all:\"autoresearch\" OR all:\"automated research\" OR all:\"research automation\" OR all:\"automating AI research\" OR all:\"automated machine learning\" OR all:\"AutoML agent\" OR all:\"data science agent\" OR all:\"Kaggle competition\")"
