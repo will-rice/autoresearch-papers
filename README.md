@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 786 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 793 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-23T19:02:38+00:00 | arxiv:2612.39815v1 | [Safe Automated Research](papers/arxiv-2612-39815v1--c5d613564433.md)                                                                                                      | arxiv       |
+| 2026-12-23T19:00:11+00:00 | arxiv:2612.39806v1 | [CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data](papers/arxiv-2612-39806v1--1117dd7061f1.md)                                    | arxiv       |
+| 2026-12-22T18:55:53+00:00 | arxiv:2612.37726v1 | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](papers/arxiv-2612-37726v1--b5d0efef1d5b.md)                              | arxiv       |
+| 2026-12-22T06:11:51+00:00 | arxiv:2612.36359v1 | [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](papers/arxiv-2612-36359v1--f74ecf96497c.md)                                      | arxiv       |
+| 2026-12-22T05:21:21+00:00 | arxiv:2612.36309v1 | [Use, but Verify: The Promise and Limits of AI in Psychological Research](https://arxiv.org/abs/2612.36309v1)                                                              | arxiv       |
 | 2026-12-22T00:00:00+00:00 | arxiv:2612.37602   | [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](papers/arxiv-2612-37602--3e2f2439e649.md)                                 | huggingface |
 | 2026-12-21T06:19:29+00:00 | arxiv:2612.34105v1 | [From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging](papers/arxiv-2612-34105v1--eadee2e8c5be.md)                           | arxiv       |
 | 2026-12-21T00:00:00+00:00 | arxiv:2612.35038   | [Measuring progress in embodied AI for autonomous scientific experimentation](papers/arxiv-2612-35038--0cb22e43a82b.md)                                                    | huggingface |
@@ -38,11 +43,6 @@ The 30 most recent of 786 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-10T01:25:08+00:00 | arxiv:2612.15967v1 | [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](papers/arxiv-2612-15967v1--6dcbdf0c7151.md)                                           | arxiv       |
 | 2026-12-09T18:59:03+00:00 | arxiv:2612.15488v1 | [On the science of autonomous research and discovery I](papers/arxiv-2612-15488v1--a003310c1d8d.md)                                                                        | arxiv       |
 | 2026-12-08T08:21:18+00:00 | arxiv:2612.12718v1 | [BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization](papers/arxiv-2612-12718v1--fe9f1d7c28d6.md)                                                          | arxiv       |
-| 2026-12-07T06:53:20+00:00 | arxiv:2612.10458v1 | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](papers/arxiv-2612-10458v1--5e6fef98bcfc.md)                                          | arxiv       |
-| 2026-12-07T05:56:09+00:00 | arxiv:2612.10395v1 | [AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](papers/arxiv-2612-10395v1--52a8a8d216fa.md)                                                    | arxiv       |
-| 2026-12-06T17:33:11+00:00 | arxiv:2612.09905v1 | [ResearchWorld: Evaluating and Improving AI Research Agents](papers/arxiv-2612-09905v1--0d60827f7d2b.md)                                                                   | arxiv       |
-| 2026-12-06T10:02:15+00:00 | arxiv:2612.09581v1 | [Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth](papers/arxiv-2612-09581v1--cf3a18e765b0.md)                              | arxiv       |
-| 2026-12-06T07:57:21+00:00 | arxiv:2612.09490v1 | [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](papers/arxiv-2612-09490v1--e0e085f4e33a.md)                                          | arxiv       |
 
 <!-- papers-index:end -->
 

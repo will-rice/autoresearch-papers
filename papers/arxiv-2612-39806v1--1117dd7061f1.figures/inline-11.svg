@@ -1,0 +1,14 @@
+<svg id="A5.p4.pic1.p2.pic1" class="ltx_picture" color="#000000" height="150.53" overflow="visible" version="1.1" viewbox="0 0 633.52 150.53" width="633.52"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,150.53) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D6CDE7;" fill="#D6CDE7" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 150.53 L 633.52 150.53 L 633.52 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.62 0.62 L 0.62 129.23 L 632.89 129.23 L 632.89 0.62 Z" /></g><g style="--ltx-fill-color:#F1ECFB;" fill="#F1ECFB" fill-opacity="1.0"><path style="stroke:none" d="M 0.62 129.23 L 0.62 149.91 L 632.89 149.91 L 632.89 129.23 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 134.76)"><foreignobject style="--ltx-fo-width:38.34em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.52"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p4.pic1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.34em;">
+<span id="A5.p4.pic1.p2.pic1.1.1" class="ltx_p"><span id="A5.p4.pic1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#271347;">Methods</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 10.31)"><foreignobject style="--ltx-fo-width:44.09em;--ltx-fo-height:7.89em;--ltx-fo-depth:0em;font-size:10pt;" height="109.24" overflow="visible" transform="matrix(1 0 0 -1 0 109.24)" width="610.08"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p4.pic1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.09em;">
+<span id="A5.p4.pic1.p2.pic1.2.1" class="ltx_p">For each assay and lineage, healthy control donors define an assay-stratified
+baseline profile. A donor-specific compositional null profile is the weighted
+sum of those baselines using the donor’s observed lineage proportions. The
+observed tissue pseudobulk minus this null gives a residual expression profile.
+Per-gene OLS models regress residuals on disease status and assay. As a direct
+comparison, lineage-specific disease effects are combined with cohort-average
+lineage weights. The primary estimand is the genome-wide Spearman correlation
+between residual and within-lineage effect sizes.</span>
+</span></span></span></foreignobject></g></g></svg>
