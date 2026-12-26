@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 793 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 795 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-24T00:00:00+00:00 | arxiv:2612.31967   | [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](papers/arxiv-2612-31967--59368073a1f0.md)                                                      | huggingface |
 | 2026-12-23T19:02:38+00:00 | arxiv:2612.39815v1 | [Safe Automated Research](papers/arxiv-2612-39815v1--c5d613564433.md)                                                                                                      | arxiv       |
 | 2026-12-23T19:00:11+00:00 | arxiv:2612.39806v1 | [CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data](papers/arxiv-2612-39806v1--1117dd7061f1.md)                                    | arxiv       |
 | 2026-12-22T18:55:53+00:00 | arxiv:2612.37726v1 | [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](papers/arxiv-2612-37726v1--b5d0efef1d5b.md)                              | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 793 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                   | arxiv       |
 | 2026-12-10T01:25:08+00:00 | arxiv:2612.15967v1 | [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](papers/arxiv-2612-15967v1--6dcbdf0c7151.md)                                           | arxiv       |
 | 2026-12-09T18:59:03+00:00 | arxiv:2612.15488v1 | [On the science of autonomous research and discovery I](papers/arxiv-2612-15488v1--a003310c1d8d.md)                                                                        | arxiv       |
-| 2026-12-08T08:21:18+00:00 | arxiv:2612.12718v1 | [BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization](papers/arxiv-2612-12718v1--fe9f1d7c28d6.md)                                                          | arxiv       |
 
 <!-- papers-index:end -->
 
