@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 796 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 798 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-26T17:53:42+00:00 | arxiv:2612.42961v1 | [CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering](papers/arxiv-2612-42961v1--b48add8e681f.md)                                                  | arxiv       |
+| 2026-12-25T18:06:36+00:00 | arxiv:2612.42315v1 | [Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons](papers/arxiv-2612-42315v1--421d2818368d.md)                       | arxiv       |
 | 2026-12-24T19:29:52+00:00 | arxiv:2612.41495v1 | [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](papers/arxiv-2612-41495v1--a2e6fb78d96b.md)                                                    | arxiv       |
 | 2026-12-24T00:00:00+00:00 | arxiv:2612.31967   | [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](papers/arxiv-2612-31967--59368073a1f0.md)                                                      | huggingface |
 | 2026-12-23T19:02:38+00:00 | arxiv:2612.39815v1 | [Safe Automated Research](papers/arxiv-2612-39815v1--c5d613564433.md)                                                                                                      | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 796 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-11T17:51:17+00:00 | arxiv:2612.18915v1 | [Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges](papers/arxiv-2612-18915v1--2c4a182fb15e.md)                                                 | arxiv       |
 | 2026-12-11T16:19:19+00:00 | arxiv:2612.18769v1 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](papers/arxiv-2612-18769v1--f2686b590f3d.md)    | arxiv       |
 | 2026-12-11T13:36:29+00:00 | arxiv:2612.18501v1 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/arxiv-2612-18501v1--b5acc63fef9b.md)                                               | arxiv       |
-| 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                   | arxiv       |
-| 2026-12-10T01:25:08+00:00 | arxiv:2612.15967v1 | [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](papers/arxiv-2612-15967v1--6dcbdf0c7151.md)                                           | arxiv       |
 
 <!-- papers-index:end -->
 
