@@ -1,0 +1,78 @@
+<svg id="A4.F8.pic1" class="ltx_picture ltx_centering" height="601.01" overflow="visible" version="1.1" viewbox="0 0 477.38 601.01" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,601.01) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 596.39 C 0 598.94 2.07 601.01 4.63 601.01 L 472.75 601.01 C 475.3 601.01 477.38 598.94 477.38 596.39 L 477.38 4.63 C 477.38 2.07 475.3 0 472.75 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 582.15 L 476.68 582.15 L 476.68 4.63 C 476.68 2.45 474.92 0.69 472.75 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 586.78)"><foreignobject style="--ltx-fo-width:29.85em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="413.04"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:29.85em;">
+<span id="A4.F8.pic1.1.1" class="ltx_p"><span id="A4.F8.pic1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Instructions for raters</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 10.66)"><foreignobject style="--ltx-fo-width:41.18em;--ltx-fo-height:40.72em;--ltx-fo-depth:0.14em;font-size:10pt;" height="565.29" overflow="visible" transform="matrix(1 0 0 -1 0 563.4)" width="569.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.18em;">
+<span id="A4.F8.pic1.2.1" class="ltx_p"><span id="A4.F8.pic1.2.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Your task.<span id="A4.F8.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Each set contains one research question from AI and three research
+proposals (A, B, C) written for it by different AI systems. Read the question and all three
+proposals before giving any score. Then score each proposal on the six criteria below and
+briefly justify your scores. Score each proposal on its own merits against the scale, not
+relative to the other two.</span></span></span>
+<span id="A4.F8.pic1.2.2" class="ltx_p"><span id="A4.F8.pic1.2.2.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Scale.<span id="A4.F8.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> Every criterion uses integers from 1 to 10.
+1–2: fundamentally flawed or no contribution. 3–4: major problems. 5–6: reasonable but
+ordinary, or with notable weaknesses. 7–8: clearly good; worth pursuing. 9–10: exceptional;
+would stand among the best submissions at a major AI venue. Use the whole scale.</span></span></span>
+<span id="A4.F8.pic1.2.3" class="ltx_tabular ltx_align_middle">
+<span id="A4.F8.pic1.2.3.1" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.1.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.1.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.1.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.1.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Clarity</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.1.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.1.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.1.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.1.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">Are the problem, the core idea and the method stated precisely enough that an expert could begin implementing it? Judge the precision of the content, not the polish of the writing.</span></span>
+</span></span></span>
+<span id="A4.F8.pic1.2.3.2" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.2.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.2.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.2.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.2.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Novelty</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.2.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.2.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.2.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.2.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">Does the core idea depart substantially from existing work, through a new problem, perspective or technique? 10: the mechanism has not been proposed and is a clear departure. 1: the core mechanism is already published. Sharing a topic with prior work is not a lack of novelty.</span></span>
+</span></span></span>
+<span id="A4.F8.pic1.2.3.3" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.3.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.3.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.3.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.3.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Validity</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.3.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.3.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.3.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.3.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">Is the idea technically sound: correct reasoning, well-founded assumptions, a method that would plausibly achieve what it claims, no logical gaps?</span></span>
+</span></span></span>
+<span id="A4.F8.pic1.2.3.4" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.4.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.4.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.4.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.4.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Feasibility</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.4.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.4.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.4.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.4.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">Could a capable research team carry the work out with realistic data, compute and about a year of effort, and do the proposed experiments actually test the claims?</span></span>
+</span></span></span>
+<span id="A4.F8.pic1.2.3.5" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.5.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.5.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.5.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.5.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Significance</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.5.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.5.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.5.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.5.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">If the work succeeds, how much would it matter to the field and beyond?</span></span>
+</span></span></span>
+<span id="A4.F8.pic1.2.3.6" class="ltx_tr">
+<span id="A4.F8.pic1.2.3.6.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.6.1.1" class="ltx_inline-block ltx_align_top" style="width:42.7pt;">
+<span id="A4.F8.pic1.2.3.6.1.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.6.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Overall</span></span>
+</span></span>
+<span id="A4.F8.pic1.2.3.6.2" class="ltx_td ltx_nopad_r ltx_align_left ltx_align_top">
+<span id="A4.F8.pic1.2.3.6.2.1" class="ltx_inline-block ltx_align_top" style="width:272.5pt;">
+<span id="A4.F8.pic1.2.3.6.2.1.1" class="ltx_p"><span id="A4.F8.pic1.2.3.6.2.1.1.1" class="ltx_text" style="font-size:70%;--ltx-fg-color:#000000;">Your overall assessment of the proposal as a research plan: how much would you want to see this work done? This is not an average of the other five.</span></span>
+</span></span></span>
+</span>
+<span id="A4.F8.pic1.2.4" class="ltx_p"><span id="A4.F8.pic1.2.4.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Justification.<span id="A4.F8.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> For each proposal, state in one to three sentences the main strength or weakness behind your scores.</span></span></span>
+<span id="A4.F8.pic1.2.5" class="ltx_p"><span id="A4.F8.pic1.2.5.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">Rules.<span id="A4.F8.pic1.2.5.1.1" class="ltx_text ltx_font_medium"> (1) Judge the idea, not the prose: do not reward or penalize a proposal for its length or writing
+style. (2) You may search the literature (Google Scholar, Semantic Scholar, arXiv) to check novelty; if you find a
+paper that already proposes a proposal’s core mechanism, paste its title in the comment field. (3) Do not use
+ChatGPT or any other AI assistant to read, summarize or judge the proposals. (4) Do not discuss the proposals with
+other raters. (5) If a proposal is unintelligible or broken, score it as it stands and say so in the comment
+field.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
