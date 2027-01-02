@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a0d96b-f1ba-713d-9ce6-97538c9bbf0b
 
 # Papers
 
-The 30 most recent of 803 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 806 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                       | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-31T09:57:09+00:00 | arxiv:2612.50156v1 | [GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving](papers/arxiv-2612-50156v1--1dd61b149905.md)                                                  | arxiv       |
+| 2026-12-31T09:33:11+00:00 | arxiv:2612.50127v1 | [ReThink: Hierarchical Recurrent Thinking for Autonomous Research](papers/arxiv-2612-50127v1--601c7e027c15.md)                                                              | arxiv       |
 | 2026-12-30T16:40:34+00:00 | arxiv:2612.48820v1 | [FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers](papers/arxiv-2612-48820v1--236872bcdc29.md)                                                   | arxiv       |
 | 2026-12-30T11:40:10+00:00 | arxiv:2612.48285v1 | [ChemScientistBench: can AI agents work as computational chemists?](papers/arxiv-2612-48285v1--b4fae02cf5f6.md)                                                             | arxiv       |
 | 2026-12-29T04:20:48+00:00 | arxiv:2612.45905v1 | [CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation](papers/arxiv-2612-45905v1--ada7ccd3c096.md)                                                      | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 803 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-12-16T02:58:32+00:00 | arxiv:2612.25794v2 | [Emergent Effective Physics Inside Frozen Neural World Models](papers/arxiv-2612-25794v2--53a681f5f32c.md)                                                                  | arxiv       |
 | 2026-12-15T07:45:01+00:00 | arxiv:2612.23943v1 | [An AI scientist for verifiable wireless communications research](papers/arxiv-2612-23943v1--3d0b1243a55e.md)                                                               | arxiv       |
 | 2026-12-15T02:55:24+00:00 | arxiv:2612.23623v1 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](papers/arxiv-2612-23623v1--b8e65fc48a7c.md)                                               | arxiv       |
-| 2026-12-14T08:29:30+00:00 | arxiv:2612.21750v1 | [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](papers/arxiv-2612-21750v1--e2a80763bc5f.md)                                                 | arxiv       |
-| 2026-12-13T17:57:40+00:00 | arxiv:2612.21016v1 | [El Agente Creativo: The Many Ways an Idea Begins](papers/arxiv-2612-21016v1--8afbd3320869.md)                                                                              | arxiv       |
 
 <!-- papers-index:end -->
 
